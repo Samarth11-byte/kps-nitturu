@@ -115,10 +115,10 @@ export default function Home() {
       {/* 4. Head teacher, narrow column */}
       <section className="bg-cream-50">
         <div className="wrap band">
-          <div className="max-w-[34rem] lg:ml-16">
+          <div className="max-w-[40rem] lg:ml-16">
             <p className="eyebrow">{t(home.messageEyebrow)}</p>
             <blockquote className="mt-6">
-              <p className="font-serif text-[1.25rem] leading-[1.6] text-forest-900 sm:text-[1.5rem]">
+              <p className="font-serif text-[1.25rem] leading-[1.55] text-forest-900 sm:text-[1.45rem]">
                 {t(home.messageBody)}
               </p>
               <footer className="mt-6 flex max-w-[26rem] items-start gap-3 text-[10.5px] uppercase leading-[1.7] tracking-[0.16em] text-ink-soft">
@@ -138,7 +138,7 @@ export default function Home() {
         <div className="wrap grid gap-8 py-12 md:grid-cols-[1.3fr_0.7fr] md:items-end md:py-16">
           <div>
             <p className="eyebrow">{t(home.freeBandEyebrow)}</p>
-            <h2 className="mt-4 max-w-[24ch] text-[clamp(1.55rem,2.8vw,2.25rem)] leading-[1.12]">
+            <h2 className="mt-4 max-w-[30ch] text-[clamp(1.55rem,2.8vw,2.25rem)] leading-[1.12]">
               {t(home.freeBandTitle)}
             </h2>
             <p className="mt-5 max-w-[56ch] text-[14.5px] leading-[1.8] text-ink-soft">
