@@ -213,6 +213,7 @@ export const about = {
   facts: {
     established: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
     classes: { en: "Classes", kn: "ತರಗತಿಗಳು" },
+    medium: { en: "Medium", kn: "ಮಾಧ್ಯಮ" },
     hours: { en: "School hours", kn: "ಶಾಲಾ ಸಮಯ" },
     code: { en: "KSEAB index", kn: "KSEAB ಸೂಚ್ಯಂಕ" },
   },

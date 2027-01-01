@@ -12,10 +12,11 @@ export default function About() {
       <PageHeader title={t(about.title)} intro={t(about.intro)} eyebrow={t(config.department)} />
 
       <section className="border-b border-forest-900/10 bg-cream-50">
-        <dl className="wrap grid grid-cols-2 gap-x-6 gap-y-6 py-8 sm:grid-cols-4 sm:gap-x-0 sm:divide-x sm:divide-forest-900/12">
+        <dl className="wrap grid grid-cols-2 gap-x-6 gap-y-6 py-8 sm:grid-cols-3 sm:gap-x-0 sm:divide-x sm:divide-forest-900/12 lg:grid-cols-5">
           {[
             { label: about.facts.established, value: config.established },
             { label: about.facts.classes, value: config.classes },
+            { label: about.facts.medium, value: config.medium },
             { label: about.facts.hours, value: config.classTimings },
             { label: about.facts.code, value: { en: config.kseabCode, kn: config.kseabCode } },
           ].map((fact, index) => (
