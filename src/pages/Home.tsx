@@ -4,14 +4,13 @@ import {
   contactPage,
   home,
   notices,
-  toppersSection,
   ui,
 } from "../content/site";
+import { asset } from "../lib/asset";
 import { useLanguage } from "../lib/language";
 import { useDocumentTitle } from "../lib/useDocumentTitle";
 import { NoticeList, NoticesLink } from "../components/NoticeList";
 import { ResultsBand } from "../components/ResultsBand";
-import { ToppersList } from "../components/ToppersList";
 
 export default function Home() {
   const { t } = useLanguage();
@@ -32,8 +31,8 @@ export default function Home() {
       <section className="bg-forest-950">
         <div className="h-[38vh] min-h-[220px] max-h-[300px] w-full overflow-hidden sm:h-[46vh] sm:max-h-[430px] lg:h-[52vh] lg:max-h-[520px]">
           <img
-            src="/hero-building.webp"
-            srcSet="/hero-building-640.webp 640w, /hero-building.webp 1280w"
+            src={asset("hero-building.webp")}
+            srcSet={`${asset("hero-building-640.webp")} 640w, ${asset("hero-building.webp")} 1280w`}
             sizes="100vw"
             width={1280}
             height={360}
@@ -116,20 +115,6 @@ export default function Home() {
               {t(home.messageLink)} <span aria-hidden="true">&rarr;</span>
             </Link>
           </div>
-        </div>
-      </section>
-
-      {/* 5. Toppers */}
-      <section className="border-y border-forest-900/10 bg-cream-100/70">
-        <div className="wrap grid gap-9 py-14 md:py-20 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-          <div>
-            <p className="eyebrow">{t(toppersSection.eyebrow)}</p>
-            <h2 className="mt-3 text-[1.65rem] sm:text-[2.1rem]">{t(toppersSection.title)}</h2>
-            <p className="mt-4 max-w-sm text-[13.5px] leading-7 text-ink-soft">
-              {t(toppersSection.note)}
-            </p>
-          </div>
-          <ToppersList />
         </div>
       </section>
 

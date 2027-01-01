@@ -90,49 +90,16 @@ export function formatPercent(percent: number): string {
   return `${Number.isInteger(percent) ? percent : percent.toFixed(2)}%`;
 }
 
-/* ── Toppers. Real data, given by the school. ───────────────── */
 
-export type Topper = {
-  name: Localized;
-  marks: number;
-  percent: string;
-  year: string;
-};
-
-export const toppers: Topper[] = [
-  {
-    name: { en: "Satyashri S G", kn: "ಸತ್ಯಶ್ರೀ ಎಸ್. ಜಿ." },
-    marks: 618,
-    percent: "98.88%",
-    year: "2022-23",
-  },
-  {
-    name: { en: "Aksharagowda R N", kn: "ಅಕ್ಷರಗೌಡ ಆರ್. ಎನ್." },
-    marks: 600,
-    percent: "96%",
-    year: "2023-24",
-  },
-  {
-    name: { en: "Anjana", kn: "ಅಂಜನಾ" },
-    marks: 581,
-    percent: "93%",
-    year: "2024-25",
-  },
-  {
-    name: { en: "Kejji", kn: "ಕೆಜ್ಜಿ" },
-    marks: 582,
-    percent: "93.12%",
-    year: "2025-26",
-  },
-];
 
 /* ── Navigation and shared interface words. ─────────────────── */
 
 export const ui = {
   skipToContent: { en: "Skip to content", kn: "ಮುಖ್ಯ ಪಠ್ಯಕ್ಕೆ ಹೋಗಿ" },
+  previewLabel: { en: "Preview", kn: "ಮುನ್ನೋಟ" },
   previewBanner: {
-    en: "The email address and DISE code on this site are still placeholders. Notices, staff and photographs are being added.",
-    kn: "ಈ ತಾಣದಲ್ಲಿ ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು DISE ಸಂಕೇತ ಇನ್ನೂ ತಾತ್ಕಾಲಿಕವಾಗಿವೆ. ಸೂಚನೆಗಳು, ಸಿಬ್ಬಂದಿ ಮತ್ತು ಭಾವಚಿತ್ರಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತಿದೆ.",
+    en: "This is a preview build, not the school's finished site. The notices are samples, and the email address and DISE code are still to be confirmed.",
+    kn: "ಇದು ಮುನ್ನೋಟ ಆವೃತ್ತಿ, ಶಾಲೆಯ ಪೂರ್ಣ ತಾಣವಲ್ಲ. ಸೂಚನೆಗಳು ಮಾದರಿ ಮಾತ್ರ; ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು DISE ಸಂಕೇತ ಇನ್ನೂ ಖಚಿತಪಡಿಸಬೇಕು.",
   },
   languageLabel: { en: "Language", kn: "ಭಾಷೆ" },
   menu: { en: "Menu", kn: "ಮೆನು" },
@@ -249,12 +216,7 @@ export const resultsSection = {
   },
 };
 
-export const toppersSection = {
-  eyebrow: { en: "Our students", kn: "ನಮ್ಮ ವಿದ್ಯಾರ್ಥಿಗಳು" },
-  title: { en: "Toppers, year by year", kn: "ವರ್ಷದಿಂದ ವರ್ಷಕ್ಕೆ ಅಗ್ರಸ್ಥಾನ" },
-  note: { en: "Highest marks in the school, out of 625.", kn: "ಶಾಲೆಯ ಅತ್ಯಧಿಕ ಅಂಕಗಳು, 625ಕ್ಕೆ." },
-  marksLabel: { en: "marks", kn: "ಅಂಕ" },
-};
+
 
 /* ── About. ─────────────────────────────────────────────────── */
 

@@ -1,4 +1,5 @@
 import { config, galleryItems, galleryPage, ui } from "../content/site";
+import { asset } from "../lib/asset";
 import { useLanguage } from "../lib/language";
 import { useDocumentTitle } from "../lib/useDocumentTitle";
 import { Note, PageHeader } from "../components/PageHeader";
@@ -26,7 +27,7 @@ export default function Gallery() {
               <figure>
                 {item.src ? (
                   <img
-                    src={item.src}
+                    src={asset(item.src)}
                     alt={item.alt ? t(item.alt) : t(item.caption)}
                     className="aspect-[4/3] w-full border border-forest-900/15 object-cover"
                   />
