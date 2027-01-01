@@ -32,8 +32,8 @@ export default function About() {
         </dl>
       </section>
 
-      <section className="wrap grid gap-12 py-12 md:py-16 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
-        <div>
+      <section className="wrap py-12 md:py-16">
+        <div className="max-w-3xl">
           <SectionTitle title={t(about.valuesTitle)} />
           <ul className="mt-6 divide-y divide-forest-900/10 border-y border-forest-900/10">
             {about.values.map((value, index) => (
@@ -47,14 +47,6 @@ export default function About() {
           </ul>
         </div>
 
-        <aside>
-          <div className="border border-forest-900/15 bg-cream-100 p-6 sm:p-7">
-            <h2 className="font-serif text-[1.15rem] leading-snug text-forest-900">
-              {t(about.visionTitle)}
-            </h2>
-            <p className="mt-3 text-[14px] leading-7 text-ink-soft">{t(about.visionBody)}</p>
-          </div>
-        </aside>
       </section>
     </>
   );

@@ -217,11 +217,6 @@ export const about = {
     hours: { en: "School hours", kn: "ಶಾಲಾ ಸಮಯ" },
     code: { en: "KSEAB index", kn: "KSEAB ಸೂಚ್ಯಂಕ" },
   },
-  visionTitle: { en: "What we are working towards", kn: "ನಾವು ಯಾವ ಗುರಿಯತ್ತ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದೇವೆ" },
-  visionBody: {
-    en: "That a child from any village here can finish Class 10 with confidence, good marks, and the choice to go on to pre-university, a diploma, or work.",
-    kn: "ಇಲ್ಲಿನ ಯಾವುದೇ ಹಳ್ಳಿಯ ಮಗು ಆತ್ಮವಿಶ್ವಾಸದಿಂದ, ಒಳ್ಳೆಯ ಅಂಕಗಳೊಂದಿಗೆ 10ನೇ ತರಗತಿ ಮುಗಿಸಿ, ಪದವಿಪೂರ್ವ, ಡಿಪ್ಲೊಮಾ ಅಥವಾ ಕೆಲಸವನ್ನು ಆಯ್ಕೆ ಮಾಡುವ ಸಾಮರ್ಥ್ಯ ಪಡೆಯುವುದು.",
-  },
   valuesTitle: { en: "How the school works", kn: "ಶಾಲೆ ಹೇಗೆ ನಡೆಯುತ್ತದೆ" },
   values: [
     {
@@ -233,8 +228,8 @@ export const about = {
       kn: "ಪೋಷಕರು ಯಾವಾಗ ಬೇಕಾದರೂ ಕೇಳಬಹುದಾದ ತರಗತಿ ದಾಖಲೆ ಮತ್ತು ಹಾಜರಾತಿ.",
     },
     {
-      en: "No child turned away for want of a document. The office will tell you what to bring and how to get it.",
-      kn: "ದಾಖಲೆ ಇಲ್ಲ ಎಂದು ಯಾವ ಮಗುವನ್ನೂ ಹಿಂತಿರುಗಿಸುವುದಿಲ್ಲ. ಏನು ತರಬೇಕು, ಅದನ್ನು ಹೇಗೆ ಪಡೆಯಬೇಕು ಎಂದು ಕಚೇರಿ ತಿಳಿಸುತ್ತದೆ.",
+      en: "Bring the documents you have. If something is missing, ask at the office and they will tell you what to do.",
+      kn: "ನಿಮ್ಮ ಬಳಿ ಇರುವ ದಾಖಲೆಗಳನ್ನು ತನ್ನಿ. ಏನಾದರೂ ಇಲ್ಲದಿದ್ದರೆ ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ, ಏನು ಮಾಡಬೇಕೆಂದು ಅವರು ತಿಳಿಸುತ್ತಾರೆ.",
     },
     {
       en: "Meetings with parents each term, and a headmistress who will take your call.",
