@@ -356,16 +356,25 @@ export const admissions = {
 export const facultyPage = {
   title: { en: "Faculty", kn: "ಶಿಕ್ಷಕರು" },
   intro: {
-    en: "The school is led by its headmistress, with a teaching staff for Kannada, English, mathematics, science and social science.",
-    kn: "ಶಾಲೆಯ ನೇತೃತ್ವವನ್ನು ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ವಹಿಸುತ್ತಾರೆ; ಕನ್ನಡ, ಆಂಗ್ಲ, ಗಣಿತ, ವಿಜ್ಞಾನ ಮತ್ತು ಸಮಾಜ ವಿಜ್ಞಾನಕ್ಕೆ ಶಿಕ್ಷಕರಿದ್ದಾರೆ.",
+    en: "The headmistress and the teaching staff of the school.",
+    kn: "ಶಾಲೆಯ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ ಮತ್ತು ಬೋಧನಾ ಸಿಬ್ಬಂದಿ.",
   },
+  degreeLabel: { en: "Qualification", kn: "ಅರ್ಹತೆ" },
   headTitle: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
+  teachersTitle: { en: "Teaching staff", kn: "ಬೋಧನಾ ಸಿಬ್ಬಂದಿ" },
 };
 
-export const staff: { name: string; role: Localized; kn: string }[] = [
+export type StaffMember = {
+  /** Name as the school writes it, in English and in Kannada. */
+  name: { en: string; kn: string };
+  /** Role, and the degree the school lists for them. Leave `degree` out until it is confirmed. */
+  role: Localized;
+  degree?: Localized;
+};
+
+export const staff: StaffMember[] = [
   {
-    name: "Jyothi D",
-    kn: "ಜ್ಯೋತಿ ಡಿ.",
+    name: { en: "Jyothi D", kn: "ಜ್ಯೋತಿ ಡಿ." },
     role: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
   },
 ];
