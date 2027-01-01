@@ -19,7 +19,6 @@ import { LanguageProvider } from "./lib/language";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    // GitHub Pages serves the site from a subpath, so the router must know it.
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <LanguageProvider>
         <App />

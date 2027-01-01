@@ -26,9 +26,12 @@ export function Layout() {
         {t(ui.skipToContent)}
       </a>
 
-      <p className="border-b border-clay-600/25 bg-cream-200/70 px-5 py-2 text-center text-[11.5px] leading-snug text-clay-700 sm:text-[12px]">
-        {t(ui.previewBanner)}
-      </p>
+      <div className="flex items-center justify-center gap-2.5 border-b border-clay-600/25 bg-cream-200/70 px-5 py-2">
+        <span className="shrink-0 border border-clay-600/40 px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.14em] text-clay-700">
+          {t(ui.previewLabel)}
+        </span>
+        <p className="text-[11.5px] leading-snug text-clay-700 sm:text-[12px]">{t(ui.previewBanner)}</p>
+      </div>
 
       <Header />
       <ScrollToTop />

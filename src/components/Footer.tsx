@@ -67,15 +67,6 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-cream-100/15 bg-forest-900">
-        <div className="wrap flex items-start gap-3 py-4">
-          <span className="mt-0.5 shrink-0 border border-sage-300/50 px-2 py-0.5 text-[9.5px] font-semibold uppercase tracking-[0.16em] text-sage-300">
-            {t(ui.previewLabel)}
-          </span>
-          <p className="text-[12.5px] leading-6 text-cream-100/80">{t(ui.previewBanner)}</p>
-        </div>
-      </div>
-
       <div className="border-t border-cream-100/15">
         <div className="wrap py-5 text-[12px] text-cream-200/60">
           <p>{t(ui.rights)}</p>
