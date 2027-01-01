@@ -64,7 +64,7 @@ export const config = {
  * come back together; nothing else has to change.
  */
 export const pageFlags = {
-  faculty: false,
+  faculty: true,
   notices: false,
   gallery: false,
 };
@@ -356,26 +356,79 @@ export const admissions = {
 export const facultyPage = {
   title: { en: "Faculty", kn: "ಶಿಕ್ಷಕರು" },
   intro: {
-    en: "The headmistress and the teaching staff of the school.",
-    kn: "ಶಾಲೆಯ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ ಮತ್ತು ಬೋಧನಾ ಸಿಬ್ಬಂದಿ.",
+    en: "Seven teaching staff, the headmistress among them, and two support staff.",
+    kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರೂ ಸೇರಿ ಏಳು ಬೋಧನಾ ಸಿಬ್ಬಂದಿ, ಮತ್ತು ಇಬ್ಬರು ಸಹಾಯಕ ಸಿಬ್ಬಂದಿ.",
   },
   degreeLabel: { en: "Qualification", kn: "ಅರ್ಹತೆ" },
   headTitle: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
   teachersTitle: { en: "Teaching staff", kn: "ಬೋಧನಾ ಸಿಬ್ಬಂದಿ" },
+  supportTitle: { en: "Support staff", kn: "ಸಹಾಯಕ ಸಿಬ್ಬಂದಿ" },
 };
 
 export type StaffMember = {
   /** Name as the school writes it, in English and in Kannada. */
   name: { en: string; kn: string };
-  /** Role, and the degree the school lists for them. Leave `degree` out until it is confirmed. */
-  role: Localized;
-  degree?: Localized;
+  /** The list the person appears under on the Faculty page. */
+  group: "headmistress" | "teaching" | "support";
+  /** The subject they teach, or the post they hold. Left out for support staff, who have no subject. */
+  line?: Localized;
+  /** Qualification as the school lists it. */
+  degree: Localized;
 };
 
+/** Names, subjects and qualifications as the school gave them. No dates of birth, no staff numbers, no joining dates. */
 export const staff: StaffMember[] = [
   {
     name: { en: "Jyothi D", kn: "ಜ್ಯೋತಿ ಡಿ." },
-    role: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
+    group: "headmistress",
+    line: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
+    degree: { en: "M.A., B.Ed", kn: "M.A., B.Ed" },
+  },
+  {
+    name: { en: "Zakira Banu G N", kn: "ಝಾಕಿರ ಬಾನು ಜಿ.ಎನ್." },
+    group: "teaching",
+    line: { en: "Physical Education", kn: "ದೈಹಿಕ ಶಿಕ್ಷಣ" },
+    degree: { en: "B.A., B.P.Ed", kn: "B.A., B.P.Ed" },
+  },
+  {
+    name: { en: "Vijaykumar M S", kn: "ವಿಜಯಕುಮಾರ ಎಂ.ಎಸ್." },
+    group: "teaching",
+    line: { en: "Social Science", kn: "ಸಾಮಾಜಿಕ ವಿಜ್ಞಾನ" },
+    degree: { en: "M.A., B.Ed", kn: "M.A., B.Ed" },
+  },
+  {
+    name: { en: "Chandrashekhar", kn: "ಚಂದ್ರಶೇಖರ" },
+    group: "teaching",
+    line: { en: "Kannada", kn: "ಕನ್ನಡ" },
+    degree: { en: "M.A., M.Ed", kn: "M.A., M.Ed" },
+  },
+  {
+    name: { en: "Kavitha", kn: "ಕವಿತ" },
+    group: "teaching",
+    line: { en: "English", kn: "ಆಂಗ್ಲ ಭಾಷೆ" },
+    degree: { en: "M.A., M.Ed", kn: "M.A., M.Ed" },
+  },
+  {
+    name: { en: "Goutham K R", kn: "ಗೌತಮ ಕೆ.ಆರ್." },
+    group: "teaching",
+    line: { en: "Mathematics", kn: "ಗಣಿತ" },
+    degree: { en: "M.Sc., B.Ed", kn: "M.Sc., B.Ed" },
+  },
+  {
+    name: { en: "Shailaja C D", kn: "ಶೈಲಜ ಸಿ.ಡಿ." },
+    group: "teaching",
+    line: { en: "Physical Education", kn: "ದೈಹಿಕ ಶಿಕ್ಷಣ" },
+    degree: { en: "M.A., J.O.C.", kn: "M.A., J.O.C." },
+  },
+  {
+    name: { en: "Prabhakar R A", kn: "ಪ್ರಭಾಕರ ಆರ್.ಎ." },
+    group: "support",
+    degree: { en: "S.S.L.C.", kn: "S.S.L.C." },
+  },
+  {
+    name: { en: "Manjula M", kn: "ಮಂಜುಳ ಎಂ." },
+    group: "support",
+    degree: { en: "P.U.C.", kn: "P.U.C." },
   },
 ];
 
