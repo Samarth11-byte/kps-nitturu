@@ -131,8 +131,8 @@ export const ui = {
 
 export const home = {
   heroAlt: {
-    en: "The school building at Nitturu: a long green and white block with a corrugated roof, coconut palms behind it and the school's name painted along the front.",
-    kn: "ನಿಟ್ಟೂರಿನ ಶಾಲಾ ಕಟ್ಟಡ: ಹಸಿರು ಮತ್ತು ಬಿಳಿ ಬಣ್ಣದ ಉದ್ದವಾದ ಕಟ್ಟಡ, ಮೇಲೆ ತಗಡಿನ ಛಾವಣಿ, ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು, ಮುಂಭಾಗದಲ್ಲಿ ಶಾಲೆಯ ಹೆಸರು ಬರೆಯಲಾಗಿದೆ.",
+    en: "The school building at Nitturu with its name painted along the front, coconut palms behind the roof, and students lined up in the ground in front for the morning assembly.",
+    kn: "ನಿಟ್ಟೂರಿನ ಶಾಲಾ ಕಟ್ಟಡ, ಮುಂಭಾಗದಲ್ಲಿ ಶಾಲೆಯ ಹೆಸರು ಬರೆದಿದೆ, ಛಾವಣಿಯ ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು, ಮತ್ತು ಬೆಳಗಿನ ಸಭೆಗೆ ಮುಂದಿನ ಅಂಗಳದಲ್ಲಿ ಸಾಲಾಗಿ ನಿಂತಿರುವ ವಿದ್ಯಾರ್ಥಿಗಳು.",
   },
   plateEyebrow: { en: "Karnataka Public School · Hassan taluk", kn: "ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ · ಹಾಸನ ತಾಲೂಕು" },
   headline: {
@@ -183,7 +183,7 @@ export const resultsSection = {
   latestYear: "2025-26",
   latestLabel: {
     en: "SSLC 2025-26 · pass percentage",
-    kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ 2025-26 · ಉತ್ತೀರ್ಣ ಶೇಕಡಾವಾರು",
+    kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ 2025-26 · ಉತ್ತೀರ್ಣ ಶೇಖಡಾವಾರು",
   },
   title: {
     en: "Every student who sat the SSLC in 2025-26 passed.",
@@ -193,10 +193,10 @@ export const resultsSection = {
     en: "That is the fifth 100% year in the last ten.",
     kn: "ಕಳೆದ ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಇದು ಐದನೇ ಶೇ. 100ರ ವರ್ಷ.",
   },
-  stripLabel: { en: "Pass percentage, year by year", kn: "ವರ್ಷವಾರು ಉತ್ತೀರ್ಣ ಶೇಕಡಾವಾರು" },
+  stripLabel: { en: "Pass percentage, year by year", kn: "ವರ್ಷವಾರು ಉತ್ತೀರ್ಣ ಶೇಖಡಾವಾರು" },
   note: {
     en: "Results as published by the school. Percentages are of students who appeared for the examination.",
-    kn: "ಫಲಿತಾಂಶಗಳು ಶಾಲೆ ಪ್ರಕಟಿಸಿದಂತೆ ಇವೆ. ಶೇಕಡಾವಾರುಗಳು ಪರೀಕ್ಷೆಗೆ ಹಾಜರಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ.",
+    kn: "ಫಲಿತಾಂಶಗಳು ಶಾಲೆ ಪ್ರಕಟಿಸಿದಂತೆ ಇವೆ. ಶೇಖಡಾವಾರುಗಳು ಪರೀಕ್ಷೆಗೆ ಹಾಜರಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ.",
   },
 };
 
@@ -405,7 +405,7 @@ export const achievementsPage = {
   title: { en: "Achievements", kn: "ಸಾಧನೆಗಳು" },
   intro: {
     en: "The school's SSLC results, year by year. Each figure is the percentage of students who appeared for the examination and passed.",
-    kn: "ಶಾಲೆಯ ವರ್ಷವಾರು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶಗಳು. ಪ್ರತಿ ಅಂಕಿಅಂಶವೂ ಪರೀಕ್ಷೆಗೆ ಹಾಜರಾದ ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ ಉತ್ತೀರ್ಣರಾದವರ ಶೇಕಡಾವಾರು ಆಗಿದೆ.",
+    kn: "ಶಾಲೆಯ ವರ್ಷವಾರು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶಗಳು. ಪ್ರತಿ ಅಂಕಿಅಂಶವೂ ಪರೀಕ್ಷೆಗೆ ಹಾಜರಾದ ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ ಉತ್ತೀರ್ಣರಾದವರ ಶೇಖಡಾವಾರು ಆಗಿದೆ.",
   },
   note: {
     en: "Results are as the school published them. Sports and cultural achievements will be added when the school sends them.",
