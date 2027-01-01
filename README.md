@@ -26,9 +26,24 @@ Kannada never falls back to tofu.
 ## Pages
 
 `/` home · `/about` · `/admissions` · `/faculty` · `/notices` · `/achievements`
-· `/gallery` · `/contact`, plus a not-found page. Real URLs, client-side routing;
-`vercel.json` rewrites every path to `index.html` so a refresh or a shared link
-works.
+· `/gallery` · `/contact`, plus a not-found page. Real URLs, client-side routing.
+GitHub Pages has no rewrite rule, so the build copies `index.html` to `404.html`;
+a refresh or a shared deep link then loads the app, which routes to the right
+page. The server still answers 404 for those paths, which browsers and readers
+handle normally but search engines see as not found.
+
+## Deploying
+
+Live at **https://samarth11-byte.github.io/kps-nitturu/**, from the public repo
+`Samarth11-byte/kps-nitturu`.
+
+`.github/workflows/deploy.yml` builds and publishes on every push to `main`, so
+deploying a change is `git push`. The repo pushes over SSH with a deploy key that
+has write access to this repo only.
+
+`vite.config.ts` sets `base: "/kps-nitturu/"` because Pages serves the site from
+a subpath, and the router uses that same value as its basename. Files in
+`public/` are referenced through `src/lib/asset.ts` so they pick up the prefix.
 
 ## Where the words live
 
@@ -56,8 +71,9 @@ values is the whole of the "swap in the real school" job.
    photographs (student photographs only with a parent's written permission).
    The gallery already carries the one building photograph the school sent,
    cropped above the students.
-4. Delete the preview banner (`ui.previewBanner`) from `Layout.tsx` and the
-   footer once the details are real.
+4. Delete the preview strip in `src/components/Footer.tsx` (it renders
+   `ui.previewLabel` and `ui.previewBanner`) once the notices and the remaining
+   details are real.
 5. Have a Kannada speaker read the Kannada copy. It was written for layout and
    tone, not by a native speaker.
 
