@@ -169,10 +169,10 @@ export const home = {
   },
   freeBandCta: { en: "Admission details and documents", kn: "ಪ್ರವೇಶ ವಿವರಗಳು ಮತ್ತು ದಾಖಲೆಗಳು" },
   contactEyebrow: { en: "Visit us", kn: "ನಮ್ಮನ್ನು ಭೇಟಿ ಮಾಡಿ" },
-  contactTitle: { en: "Come to the school office", kn: "ಶಾಲಾ ಕಚೇರಿಗೆ ಬನ್ನಿ" },
+  contactTitle: { en: "Come to the school office", kn: "ಶಾಲಾ ಕಛೇರಿಗೆ ಬನ್ನಿ" },
   contactNote: {
     en: "Parents are welcome without an appointment during office hours. Bring the child along if you are asking about admission.",
-    kn: "ಕಚೇರಿ ಸಮಯದಲ್ಲಿ ಮುಂಚಿತ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ ಇಲ್ಲದೆಯೇ ಪೋಷಕರು ಬರಬಹುದು. ಪ್ರವೇಶದ ಬಗ್ಗೆ ಕೇಳಲು ಬಂದರೆ ಮಗುವನ್ನೂ ಕರೆತನ್ನಿ.",
+    kn: "ಕಛೇರಿ ಸಮಯದಲ್ಲಿ ಮುಂಚಿತ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ ಇಲ್ಲದೆಯೇ ಪೋಷಕರು ಬರಬಹುದು. ಪ್ರವೇಶದ ಬಗ್ಗೆ ಕೇಳಲು ಬಂದರೆ ಮಗುವನ್ನೂ ಕರೆತನ್ನಿ.",
   },
 };
 
@@ -234,7 +234,7 @@ export const about = {
     },
     {
       en: "No child turned away for want of a document. The office will tell you what to bring and how to get it.",
-      kn: "ದಾಖಲೆ ಇಲ್ಲ ಎಂದು ಯಾವ ಮಗುವನ್ನೂ ಹಿಂತಿರುಗಿಸುವುದಿಲ್ಲ. ಏನು ತರಬೇಕು, ಅದನ್ನು ಹೇಗೆ ಪಡೆಯಬೇಕು ಎಂದು ಕಚೇರಿ ತಿಳಿಸುತ್ತದೆ.",
+      kn: "ದಾಖಲೆ ಇಲ್ಲ ಎಂದು ಯಾವ ಮಗುವನ್ನೂ ಹಿಂತಿರುಗಿಸುವುದಿಲ್ಲ. ಏನು ತರಬೇಕು, ಅದನ್ನು ಹೇಗೆ ಪಡೆಯಬೇಕು ಎಂದು ಕಛೇರಿ ತಿಳಿಸುತ್ತದೆ.",
     },
     {
       en: "Meetings with parents each term, and a headmistress who will take your call.",
@@ -268,7 +268,7 @@ export const admissions = {
       title: { en: "Uniform", kn: "ಸಮವಸ್ತ್ರ" },
       body: {
         en: "The school supplies uniform. Tell the office your child's size at admission.",
-        kn: "ಸಮವಸ್ತ್ರವನ್ನು ಶಾಲೆಯೇ ಒದಗಿಸುತ್ತದೆ. ಪ್ರವೇಶದ ಸಮಯದಲ್ಲಿ ಮಗುವಿನ ಅಳತೆಯನ್ನು ಕಚೇರಿಗೆ ತಿಳಿಸಿ.",
+        kn: "ಸಮವಸ್ತ್ರವನ್ನು ಶಾಲೆಯೇ ಒದಗಿಸುತ್ತದೆ. ಪ್ರವೇಶದ ಸಮಯದಲ್ಲಿ ಮಗುವಿನ ಅಳತೆಯನ್ನು ಕಛೇರಿಗೆ ತಿಳಿಸಿ.",
       },
     },
     {
@@ -282,7 +282,7 @@ export const admissions = {
   docsTitle: { en: "Documents to bring", kn: "ತರಬೇಕಾದ ದಾಖಲೆಗಳು" },
   docsNote: {
     en: "Bring what you have. If a document is missing, come anyway and the office will tell you how to get it.",
-    kn: "ನಿಮ್ಮ ಬಳಿ ಇರುವುದನ್ನು ತನ್ನಿ. ಯಾವುದಾದರೂ ದಾಖಲೆ ಇಲ್ಲದಿದ್ದರೂ ಬನ್ನಿ, ಅದನ್ನು ಹೇಗೆ ಪಡೆಯಬೇಕೆಂದು ಕಚೇರಿ ತಿಳಿಸುತ್ತದೆ.",
+    kn: "ನಿಮ್ಮ ಬಳಿ ಇರುವುದನ್ನು ತನ್ನಿ. ಯಾವುದಾದರೂ ದಾಖಲೆ ಇಲ್ಲದಿದ್ದರೂ ಬನ್ನಿ, ಅದನ್ನು ಹೇಗೆ ಪಡೆಯಬೇಕೆಂದು ಕಛೇರಿ ತಿಳಿಸುತ್ತದೆ.",
   },
   docs: [
     { en: "Birth certificate of the child", kn: "ಮಗುವಿನ ಜನನ ಪ್ರಮಾಣಪತ್ರ" },
@@ -297,14 +297,14 @@ export const admissions = {
   stepsTitle: { en: "How to admit your child", kn: "ಮಗುವನ್ನು ಸೇರಿಸುವುದು ಹೇಗೆ" },
   steps: [
     {
-      title: { en: "Come to the school office", kn: "ಶಾಲಾ ಕಚೇರಿಗೆ ಬನ್ನಿ" },
+      title: { en: "Come to the school office", kn: "ಶಾಲಾ ಕಛೇರಿಗೆ ಬನ್ನಿ" },
       body: {
         en: "Come during office hours with the child and the documents you have. No appointment is needed.",
-        kn: "ಕಚೇರಿ ಸಮಯದಲ್ಲಿ ಮಗು ಮತ್ತು ನಿಮ್ಮ ಬಳಿ ಇರುವ ದಾಖಲೆಗಳೊಂದಿಗೆ ಬನ್ನಿ. ಮುಂಚಿತ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ ಬೇಕಿಲ್ಲ.",
+        kn: "ಕಛೇರಿ ಸಮಯದಲ್ಲಿ ಮಗು ಮತ್ತು ನಿಮ್ಮ ಬಳಿ ಇರುವ ದಾಖಲೆಗಳೊಂದಿಗೆ ಬನ್ನಿ. ಮುಂಚಿತ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ ಬೇಕಿಲ್ಲ.",
       },
     },
     {
-      title: { en: "The office fills the admission register", kn: "ಕಚೇರಿ ಪ್ರವೇಶ ನೋಂದಣಿ ಪುಸ್ತಕ ಭರ್ತಿ ಮಾಡುತ್ತದೆ" },
+      title: { en: "The office fills the admission register", kn: "ಕಛೇರಿ ಪ್ರವೇಶ ನೋಂದಣಿ ಪುಸ್ತಕ ಭರ್ತಿ ಮಾಡುತ್ತದೆ" },
       body: {
         en: "A teacher or the headmistress writes the child's details and gives you a receipt for the documents.",
         kn: "ಶಿಕ್ಷಕರು ಅಥವಾ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಮಗುವಿನ ವಿವರಗಳನ್ನು ಬರೆದು ದಾಖಲೆಗಳ ಸ್ವೀಕೃತಿ ಚೀಟಿ ನೀಡುತ್ತಾರೆ.",
@@ -392,7 +392,7 @@ export const noticesPage = {
   title: { en: "Notices", kn: "ಸೂಚನೆಗಳು" },
   intro: {
     en: "Announcements from the school office for parents and students. New notices appear at the top.",
-    kn: "ಪೋಷಕರು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಶಾಲಾ ಕಚೇರಿಯ ಪ್ರಕಟಣೆಗಳು. ಹೊಸ ಸೂಚನೆಗಳು ಮೇಲ್ಭಾಗದಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.",
+    kn: "ಪೋಷಕರು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಶಾಲಾ ಕಛೇರಿಯ ಪ್ರಕಟಣೆಗಳು. ಹೊಸ ಸೂಚನೆಗಳು ಮೇಲ್ಭಾಗದಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.",
   },
   empty: { en: "No notices yet.", kn: "ಇನ್ನೂ ಸೂಚನೆಗಳಿಲ್ಲ." },
 };
@@ -446,7 +446,7 @@ export const contactPage = {
   title: { en: "Contact", kn: "ಸಂಪರ್ಕ" },
   intro: {
     en: "The school office answers questions about admission, documents, attendance and the midday meal. Call us, or come to the school.",
-    kn: "ಪ್ರವೇಶ, ದಾಖಲೆಗಳು, ಹಾಜರಾತಿ ಮತ್ತು ಮಧ್ಯಾಹ್ನದ ಊಟದ ಬಗ್ಗೆ ಶಾಲಾ ಕಚೇರಿ ಉತ್ತರ ನೀಡುತ್ತದೆ. ನಮಗೆ ಕರೆ ಮಾಡಿ, ಅಥವಾ ಶಾಲೆಗೆ ಬನ್ನಿ.",
+    kn: "ಪ್ರವೇಶ, ದಾಖಲೆಗಳು, ಹಾಜರಾತಿ ಮತ್ತು ಮಧ್ಯಾಹ್ನದ ಊಟದ ಬಗ್ಗೆ ಶಾಲಾ ಕಛೇರಿ ಉತ್ತರ ನೀಡುತ್ತದೆ. ನಮಗೆ ಕರೆ ಮಾಡಿ, ಅಥವಾ ಶಾಲೆಗೆ ಬನ್ನಿ.",
   },
   addressTitle: { en: "Address", kn: "ವಿಳಾಸ" },
   phoneTitle: { en: "Phone", kn: "ದೂರವಾಣಿ" },
@@ -455,6 +455,6 @@ export const contactPage = {
   visitTitle: { en: "Visiting the school", kn: "ಶಾಲೆಗೆ ಭೇಟಿ" },
   visitBody: {
     en: "Come to the office first. The headmistress or a teacher will take you to the class you want to see. Visitors are asked to sign the register at the gate.",
-    kn: "ಮೊದಲು ಕಚೇರಿಗೆ ಬನ್ನಿ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಅಥವಾ ಶಿಕ್ಷಕರು ನೀವು ನೋಡಲು ಬಯಸುವ ತರಗತಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಾರೆ. ಸಂದರ್ಶಕರು ಬಾಗಿಲಿನಲ್ಲಿರುವ ದಾಖಲೆ ಪುಸ್ತಕಕ್ಕೆ ಸಹಿ ಹಾಕಬೇಕು.",
+    kn: "ಮೊದಲು ಕಛೇರಿಗೆ ಬನ್ನಿ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಅಥವಾ ಶಿಕ್ಷಕರು ನೀವು ನೋಡಲು ಬಯಸುವ ತರಗತಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಾರೆ. ಸಂದರ್ಶಕರು ಬಾಗಿಲಿನಲ್ಲಿರುವ ದಾಖಲೆ ಪುಸ್ತಕಕ್ಕೆ ಸಹಿ ಹಾಕಬೇಕು.",
   },
 };
