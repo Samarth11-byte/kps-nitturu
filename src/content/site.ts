@@ -151,14 +151,10 @@ export const home = {
   factLatest: { en: "SSLC 2025-26", kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ 2025-26" },
   factPlace: { en: "Location", kn: "ಸ್ಥಳ" },
   factLatestValue: { en: "100% pass", kn: "ಶೇ. 100 ಉತ್ತೀರ್ಣ" },
-  messageEyebrow: { en: "From the Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರಿಂದ" },
+  messageEyebrow: { en: "From the school", kn: "ಶಾಲೆಯಿಂದ" },
   messageBody: {
     en: "Every child who walks through our gate comes from a family that has trusted us with something precious. Our work is to keep that trust: steady teaching, a safe campus, and a word of encouragement on the days a child needs it. You are always welcome to visit, sit in a class, and ask us anything.",
     kn: "ನಮ್ಮ ಬಾಗಿಲು ದಾಟಿ ಒಳಗೆ ಬರುವ ಪ್ರತಿ ಮಗುವಿನ ಮನೆಯವರು ನಮ್ಮ ಮೇಲೆ ಅಮೂಲ್ಯವಾದ ನಂಬಿಕೆಯನ್ನು ಇಟ್ಟಿದ್ದಾರೆ. ಆ ನಂಬಿಕೆಯನ್ನು ಉಳಿಸುವುದೇ ನಮ್ಮ ಕೆಲಸ: ನಿಯಮಿತ ಬೋಧನೆ, ಸುರಕ್ಷಿತ ಆವರಣ, ಮತ್ತು ಮಗುವಿಗೆ ಅಗತ್ಯವಿರುವ ದಿನ ಪ್ರೋತ್ಸಾಹದ ಮಾತು. ನೀವು ಯಾವಾಗಲೂ ಶಾಲೆಗೆ ಬಂದು ತರಗತಿಯಲ್ಲಿ ಕುಳಿತು ನಮಗೆ ಏನನ್ನಾದರೂ ಕೇಳಬಹುದು.",
-  },
-  messageAttribution: {
-    en: "Jyothi D, Headmistress, Karnataka Public School, Nitturu",
-    kn: "ಜ್ಯೋತಿ ಡಿ., ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ನಿಟ್ಟೂರು",
   },
   messageLink: { en: "About the school", kn: "ಶಾಲೆಯ ಬಗ್ಗೆ" },
   freeBandEyebrow: { en: "Admissions", kn: "ಪ್ರವೇಶ" },

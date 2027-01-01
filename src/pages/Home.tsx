@@ -23,10 +23,10 @@ export default function Home() {
         <div className="w-full overflow-hidden">
           <img
             src={asset("hero-building.webp")}
-            srcSet={`${asset("hero-building-640.webp")} 780w, ${asset("hero-building.webp")} 2230w`}
+            srcSet={`${asset("hero-building-640.webp")} 780w, ${asset("hero-building.webp")} 1920w`}
             sizes="100vw"
-            width={1115}
-            height={274}
+            width={1280}
+            height={960}
             alt={t(home.heroAlt)}
             fetchPriority="high"
             className="block h-auto w-full"
@@ -112,20 +112,14 @@ export default function Home() {
       {/* 3. Results */}
       <ResultsBand />
 
-      {/* 4. Head teacher, narrow column */}
+      {/* 4. A short message from the school, narrow column */}
       <section className="bg-cream-50">
         <div className="wrap band">
           <div className="max-w-[40rem] lg:ml-16">
             <p className="eyebrow">{t(home.messageEyebrow)}</p>
-            <blockquote className="mt-6">
-              <p className="font-serif text-[1.25rem] leading-[1.55] text-forest-900 sm:text-[1.45rem]">
-                {t(home.messageBody)}
-              </p>
-              <footer className="mt-6 flex max-w-[26rem] items-start gap-3 text-[10.5px] uppercase leading-[1.7] tracking-[0.16em] text-ink-soft">
-                <span aria-hidden="true" className="mt-[0.6em] h-px w-6 shrink-0 bg-clay-600/45" />
-                {t(home.messageAttribution)}
-              </footer>
-            </blockquote>
+            <p className="mt-6 font-serif text-[1.25rem] leading-[1.55] text-forest-900 sm:text-[1.45rem]">
+              {t(home.messageBody)}
+            </p>
             <Link to="/about" className="link-underline mt-8 text-[13px]">
               {t(home.messageLink)} <span aria-hidden="true">&rarr;</span>
             </Link>
