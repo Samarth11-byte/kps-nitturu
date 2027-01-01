@@ -1,7 +1,9 @@
-import { achievements, achievementsPage, config } from "../content/site";
+import { achievementsPage, config, toppersSection } from "../content/site";
 import { useLanguage } from "../lib/language";
 import { useDocumentTitle } from "../lib/useDocumentTitle";
 import { Note, PageHeader } from "../components/PageHeader";
+import { ResultsBand } from "../components/ResultsBand";
+import { ToppersList } from "../components/ToppersList";
 
 export default function Achievements() {
   const { t } = useLanguage();
@@ -15,26 +17,23 @@ export default function Achievements() {
         eyebrow={t(config.department)}
       />
 
-      <section className="wrap py-12 md:py-16">
+      <ResultsBand />
+
+      <section className="wrap grid gap-9 py-12 md:py-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+        <div>
+          <p className="eyebrow">{t(toppersSection.eyebrow)}</p>
+          <h2 className="mt-3 text-[1.6rem] sm:text-[2rem]">{t(toppersSection.title)}</h2>
+          <p className="mt-4 max-w-sm text-[13.5px] leading-7 text-ink-soft">
+            {t(toppersSection.note)}
+          </p>
+        </div>
+        <ToppersList />
+      </section>
+
+      <section className="wrap pb-14 md:pb-16">
         <div className="max-w-2xl">
           <Note>{t(achievementsPage.note)}</Note>
         </div>
-
-        <ol className="mt-8 divide-y divide-forest-900/10 border-y border-forest-900/10">
-          {achievements.map((entry, index) => (
-            <li key={index} className="grid gap-2 py-6 sm:grid-cols-[8rem_1fr] sm:gap-8 sm:py-7">
-              <span className="font-serif text-[13px] text-clay-700">{t(entry.year)}</span>
-              <div>
-                <h2 className="font-serif text-[1.2rem] leading-snug text-forest-900">
-                  {t(entry.title)}
-                </h2>
-                <p className="mt-2 max-w-2xl text-[14.5px] leading-7 text-ink-soft">
-                  {t(entry.body)}
-                </p>
-              </div>
-            </li>
-          ))}
-        </ol>
       </section>
     </>
   );

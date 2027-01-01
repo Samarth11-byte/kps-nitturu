@@ -18,6 +18,9 @@ export default function Admissions() {
 
       {/* Free provisions */}
       <section aria-labelledby="free" className="wrap py-12 md:py-16">
+        <p className="mb-8 max-w-2xl border-l-2 border-forest-900/20 pl-4 text-[14.5px] leading-7 text-ink">
+          {t(admissions.classesLine)}
+        </p>
         <SectionTitle id="free" title={t(admissions.freeTitle)} />
         <div className="mt-8 grid gap-px border border-forest-900/12 bg-forest-900/12 sm:grid-cols-3">
           {admissions.free.map((item, index) => (

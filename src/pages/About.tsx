@@ -11,6 +11,26 @@ export default function About() {
     <>
       <PageHeader title={t(about.title)} intro={t(about.intro)} eyebrow={t(config.department)} />
 
+      <section className="border-b border-forest-900/10 bg-cream-50">
+        <dl className="wrap grid grid-cols-2 gap-x-6 gap-y-6 py-8 sm:grid-cols-4 sm:gap-x-0 sm:divide-x sm:divide-forest-900/12">
+          {[
+            { label: about.facts.established, value: config.established },
+            { label: about.facts.classes, value: config.classes },
+            { label: about.facts.hours, value: config.classTimings },
+            { label: about.facts.code, value: { en: config.kseabCode, kn: config.kseabCode } },
+          ].map((fact, index) => (
+            <div key={index} className={index === 0 ? "sm:pr-6" : "sm:px-6 sm:last:pr-0"}>
+              <dt className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-ink-soft">
+                {t(fact.label)}
+              </dt>
+              <dd className="mt-1.5 font-serif text-[15px] leading-snug text-forest-900">
+                {t(fact.value)}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
       <section className="wrap grid gap-12 py-12 md:py-16 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
         <div>
           <SectionTitle eyebrow={t(about.historyEyebrow)} title={t(about.historyTitle)} />

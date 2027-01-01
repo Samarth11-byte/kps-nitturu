@@ -71,10 +71,6 @@ export default function Contact() {
                   <span className="text-ink-soft">{t(contactPage.classTimingsLabel)}: </span>
                   {t(config.classTimings)}
                 </span>
-                <span className="block">
-                  <span className="text-ink-soft">{t(contactPage.officeTimingsLabel)}: </span>
-                  {t(config.officeTimings)}
-                </span>
               </dd>
             </div>
           </dl>

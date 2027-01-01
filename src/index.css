@@ -73,6 +73,11 @@
     line-height: 1.85;
   }
 
+  /* Kannada at display size reads heavier than the Latin serif; drop a step. */
+  [lang="kn"] h1 {
+    font-weight: 500;
+  }
+
   /* Kannada has no italic tradition, and a synthesized slant reads badly. */
   [lang="kn"] .italic {
     font-style: normal;

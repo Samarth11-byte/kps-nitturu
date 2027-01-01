@@ -24,11 +24,19 @@ export default function Gallery() {
           {galleryItems.map((item, index) => (
             <li key={index}>
               <figure>
-                <div className="flex aspect-[4/3] items-center justify-center border border-forest-900/15 bg-cream-200/60">
-                  <span className="px-4 text-center text-[10px] uppercase tracking-[0.16em] text-ink-soft">
-                    {t(ui.placeholderPhoto)}
-                  </span>
-                </div>
+                {item.src ? (
+                  <img
+                    src={item.src}
+                    alt={item.alt ? t(item.alt) : t(item.caption)}
+                    className="aspect-[4/3] w-full border border-forest-900/15 object-cover"
+                  />
+                ) : (
+                  <div className="flex aspect-[4/3] items-center justify-center border border-forest-900/15 bg-cream-200/60">
+                    <span className="px-4 text-center text-[10px] uppercase tracking-[0.16em] text-ink-soft">
+                      {t(ui.placeholderPhoto)}
+                    </span>
+                  </div>
+                )}
                 <figcaption className="mt-2.5 text-[13.5px] text-ink-soft">{t(item.caption)}</figcaption>
               </figure>
             </li>

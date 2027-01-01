@@ -76,7 +76,7 @@ export function Header() {
         <Link to="/" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
           <Crest className="h-9 w-9 shrink-0 sm:h-10 sm:w-10" />
           <span className="min-w-0">
-            <span className="block truncate font-serif text-[15px] leading-tight text-forest-900 sm:text-[17px]">
+            <span className="line-clamp-2 font-serif text-[13.5px] leading-[1.2] text-forest-900 sm:line-clamp-1 sm:text-[17px]">
               {t(config.name)}
             </span>
             <span className="mt-0.5 hidden truncate text-[10px] uppercase tracking-[0.14em] text-ink-soft sm:block sm:text-[10.5px]">

@@ -4,21 +4,29 @@
  *  English and Kannada sit side by side for each string, so a
  *  new notice or a changed line only ever has to be added here.
  *
- *  BEFORE LAUNCH: replace everything inside `config`. Every value
- *  there is a placeholder. Do not publish the site with the
- *  square-bracket text still in it.
+ *  The school's identity, address, phone, timings, KSEAB code and SSLC
+ *  results are real. The email and DISE code are still placeholders, and
+ *  the notices, staff and photographs are samples or empty. Replace them
+ *  before this is announced.
  * ─────────────────────────────────────────────────────────────
  */
 
 export type Lang = "en" | "kn";
 export type Localized = { en: string; kn: string };
 
-/* ── School details. Placeholders only, no real data. ───────── */
+/* ── School details. ────────────────────────────────────────── */
 
 export const config = {
   name: {
-    en: "[School name here]",
-    kn: "[ಶಾಲೆಯ ಹೆಸರು ಇಲ್ಲಿ]",
+    en: "Karnataka Public School, Nitturu",
+    kn: "ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ನಿಟ್ಟೂರು",
+  } as Localized,
+  /** The name as it is painted on the building, always shown in Kannada. */
+  nameKannada: "ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ನಿಟ್ಟೂರು",
+  nameEnglish: "Karnataka Public School, Nitturu",
+  place: {
+    en: "Nitturu, Hassan taluk, Hassan district",
+    kn: "ನಿಟ್ಟೂರು, ಹಾಸನ ತಾಲೂಕು, ಹಾಸನ ಜಿಲ್ಲೆ",
   } as Localized,
   department: {
     en: "Government of Karnataka · Department of School Education",
@@ -29,38 +37,102 @@ export const config = {
     en: "Government of Karnataka",
     kn: "ಕರ್ನಾಟಕ ಸರ್ಕಾರ",
   } as Localized,
+  scheme: {
+    en: "A Karnataka Public School (KPSC) under the Department of School Education",
+    kn: "ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಅಡಿಯಲ್ಲಿ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ (KPSC)",
+  } as Localized,
   motto: {
     en: "Learning with character",
     kn: "ಗುಣದೊಂದಿಗೆ ಕಲಿಕೆ",
   } as Localized,
+  /** The email and DISE code are still placeholders. */
   address: {
-    en: ["[Village or town]", "[Taluk, District]", "Karnataka [PIN]"],
-    kn: ["[ಗ್ರಾಮ ಅಥವಾ ಪಟ್ಟಣ]", "[ತಾಲೂಕು, ಜಿಲ್ಲೆ]", "ಕರ್ನಾಟಕ [PIN]"],
+    en: ["Nitturu", "Hassan taluk, Hassan district", "Karnataka"],
+    kn: ["ನಿಟ್ಟೂರು", "ಹಾಸನ ತಾಲೂಕು, ಹಾಸನ ಜಿಲ್ಲೆ", "ಕರ್ನಾಟಕ"],
   },
-  phone: "[+91 00000 00000]",
+  phone: "9483821724",
   email: "[school email address]",
   diseCode: "[DISE code]",
-  kseabCode: "[KSEAB index number]",
-  established: { en: "[Year]", kn: "[ವರ್ಷ]" } as Localized,
-  classes: { en: "[Classes]", kn: "[ತರಗತಿಗಳು]" } as Localized,
+  kseabCode: "124LL",
+  established: { en: "2003-04", kn: "2003-04" } as Localized,
+  classes: { en: "Classes 8 to 10", kn: "8ರಿಂದ 10ನೇ ತರಗತಿ" } as Localized,
   medium: { en: "[Medium]", kn: "[ಮಾಧ್ಯಮ]" } as Localized,
   classTimings: {
-    en: "[e.g. 9:00 am to 4:00 pm]",
-    kn: "[ಉದಾ. ಬೆಳಿಗ್ಗೆ 9 ರಿಂದ ಸಂಜೆ 4]",
+    en: "9:30 am to 4:30 pm",
+    kn: "ಬೆಳಿಗ್ಗೆ 9:30 ರಿಂದ ಸಂಜೆ 4:30",
   } as Localized,
   officeTimings: {
     en: "[e.g. 9:00 am to 5:00 pm, Monday to Saturday]",
-    kn: "[ಉದಾ. ಬೆಳಿಗ್ಗೆ 9 ರಿಂದ ಸಂಜೆ 5, ಸೋಮವಾರದಿಂದ ಶನಿವಾರ]",
+    kn: "[ಉದಾ. ಬೆಳಗ್ಗೆ 9 ರಿಂದ ಸಂಜೆ 5, ಸೋಮವಾರದಿಂದ ಶನಿವಾರ]",
   } as Localized,
 };
+
+/* ── SSLC results. Real data, given by the school. ──────────── */
+
+export type SslcResult = { year: string; percent: number };
+
+export const sslcResults: SslcResult[] = [
+  { year: "2016-17", percent: 68 },
+  { year: "2017-18", percent: 83.72 },
+  { year: "2018-19", percent: 100 },
+  { year: "2019-20", percent: 93 },
+  { year: "2020-21", percent: 100 },
+  { year: "2021-22", percent: 100 },
+  { year: "2022-23", percent: 100 },
+  { year: "2023-24", percent: 98.59 },
+  { year: "2024-25", percent: 88.33 },
+  { year: "2025-26", percent: 100 },
+];
+
+export const hundredYears = sslcResults.filter((result) => result.percent === 100);
+
+export function formatPercent(percent: number): string {
+  return `${Number.isInteger(percent) ? percent : percent.toFixed(2)}%`;
+}
+
+/* ── Toppers. Real data, given by the school. ───────────────── */
+
+export type Topper = {
+  name: Localized;
+  marks: number;
+  percent: string;
+  year: string;
+};
+
+export const toppers: Topper[] = [
+  {
+    name: { en: "Satyashri S G", kn: "ಸತ್ಯಶ್ರೀ ಎಸ್. ಜಿ." },
+    marks: 618,
+    percent: "98.88%",
+    year: "2022-23",
+  },
+  {
+    name: { en: "Aksharagowda R N", kn: "ಅಕ್ಷರಗೌಡ ಆರ್. ಎನ್." },
+    marks: 600,
+    percent: "96%",
+    year: "2023-24",
+  },
+  {
+    name: { en: "Anjana", kn: "ಅಂಜನಾ" },
+    marks: 581,
+    percent: "93%",
+    year: "2024-25",
+  },
+  {
+    name: { en: "Kejji", kn: "ಕೆಜ್ಜಿ" },
+    marks: 582,
+    percent: "93.12%",
+    year: "2025-26",
+  },
+];
 
 /* ── Navigation and shared interface words. ─────────────────── */
 
 export const ui = {
   skipToContent: { en: "Skip to content", kn: "ಮುಖ್ಯ ಪಠ್ಯಕ್ಕೆ ಹೋಗಿ" },
   previewBanner: {
-    en: "Preview build. The school name, address, phone number and codes on this site are placeholders.",
-    kn: "ಮುನ್ನೋಟ ಆವೃತ್ತಿ. ಈ ತಾಣದಲ್ಲಿ ಶಾಲೆಯ ಹೆಸರು, ವಿಳಾಸ, ದೂರವಾಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಸಂಕೇತಗಳು ತಾತ್ಕಾಲಿಕವಾಗಿವೆ.",
+    en: "The email address and DISE code on this site are still placeholders. Notices, staff and photographs are being added.",
+    kn: "ಈ ತಾಣದಲ್ಲಿ ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು DISE ಸಂಕೇತ ಇನ್ನೂ ತಾತ್ಕಾಲಿಕವಾಗಿವೆ. ಸೂಚನೆಗಳು, ಸಿಬ್ಬಂದಿ ಮತ್ತು ಭಾವಚಿತ್ರಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತಿದೆ.",
   },
   languageLabel: { en: "Language", kn: "ಭಾಷೆ" },
   menu: { en: "Menu", kn: "ಮೆನು" },
@@ -101,34 +173,39 @@ export const ui = {
 /* ── Home. ──────────────────────────────────────────────────── */
 
 export const home = {
-  eyebrow: { en: "Government school · Karnataka", kn: "ಸರ್ಕಾರಿ ಶಾಲೆ · ಕರ್ನಾಟಕ" },
-  title: {
-    en: "A government school where every child is expected to do well.",
-    kn: "ಪ್ರತಿ ಮಗುವೂ ಚೆನ್ನಾಗಿ ಕಲಿಯಬೇಕು ಎಂದು ನಿರೀಕ್ಷಿಸುವ ಸರ್ಕಾರಿ ಶಾಲೆ.",
+  heroAlt: {
+    en: "The school building at Nitturu: a long green and white block with a corrugated roof, coconut palms behind it and the school's name painted along the front.",
+    kn: "ನಿಟ್ಟೂರಿನ ಶಾಲಾ ಕಟ್ಟಡ: ಹಸಿರು ಮತ್ತು ಬಿಳಿ ಬಣ್ಣದ ಉದ್ದದ ಕಟ್ಟಡ, ಮೇಲೆ ಶೀಟಿನ ಛಾವಣಿ, ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು, ಮುಂಭಾಗದಲ್ಲಿ ಶಾಲೆಯ ಹೆಸರು ಬರೆಯಲಾಗಿದೆ.",
   },
-  intro: {
-    en: "Education here is free. Textbooks, uniform and a hot midday meal are provided by the school. Admission is open through the year, and the office will help you with the documents.",
-    kn: "ಇಲ್ಲಿ ಶಿಕ್ಷಣ ಉಚಿತ. ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಬಿಸಿ ಮಧ್ಯಾಹ್ನದ ಊಟವನ್ನು ಶಾಲೆಯೇ ಒದಗಿಸುತ್ತದೆ. ವರ್ಷದ ಎಲ್ಲಾ ಸಮಯದಲ್ಲೂ ಪ್ರವೇಶ ತೆರೆದಿದೆ, ದಾಖಲೆಗಳ ವಿಷಯದಲ್ಲಿ ಕಚೇರಿ ನಿಮಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+  plateEyebrow: { en: "Karnataka Public School · Hassan taluk", kn: "ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ · ಹಾಸನ ತಾಲೂಕು" },
+  headline: {
+    en: "Five 100% SSLC results in ten years.",
+    kn: "ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಐದು ಬಾರಿ ಶೇ. 100 ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶ.",
+  },
+  headlineSub: {
+    en: "A government high school for Classes 8 to 10 in Nitturu, Hassan taluk. Education here is free: textbooks, uniform and a hot midday meal, and a record you can check year by year.",
+    kn: "ನಿಟ್ಟೂರಿನ 8ರಿಂದ 10ನೇ ತರಗತಿಗಳ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ, ಹಾಸನ ತಾಲೂಕು. ಇಲ್ಲಿ ಶಿಕ್ಷಣ ಉಚಿತ: ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಬಿಸಿ ಮಧ್ಯಾಹ್ನದ ಊಟ, ಜೊತೆಗೆ ವರ್ಷವಾರು ಪರಿಶೀಲಿಸಬಹುದಾದ ಫಲಿತಾಂಶ.",
   },
   ctaPrimary: { en: "How to admit your child", kn: "ಮಗುವನ್ನು ಸೇರಿಸುವ ಬಗೆ" },
-  ctaSecondary: { en: "Contact the school", kn: "ಶಾಲೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ" },
+  ctaSecondary: { en: "See the results", kn: "ಫಲಿತಾಂಶ ನೋಡಿ" },
   factsLabel: { en: "At a glance", kn: "ಒಂದು ನೋಟದಲ್ಲಿ" },
   factEstablished: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
   factClasses: { en: "Classes", kn: "ತರಗತಿಗಳು" },
-  factMedium: { en: "Medium", kn: "ಮಾಧ್ಯಮ" },
-  factTimings: { en: "School hours", kn: "ಶಾಲಾ ಸಮಯ" },
+  factLatest: { en: "SSLC 2025-26", kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ 2025-26" },
+  factPlace: { en: "Where", kn: "ಸ್ಥಳ" },
+  factLatestValue: { en: "100% pass", kn: "ಶೇ. 100 ಉತ್ತೀರ್ಣ" },
   messageEyebrow: { en: "From the head teacher", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಂದ" },
   messageBody: {
     en: "Every child who walks through our gate comes from a family that has trusted us with something precious. Our work is to keep that trust: steady teaching, a safe campus, and a word of encouragement on the days a child needs it. You are always welcome to visit, sit in a class, and ask us anything.",
     kn: "ನಮ್ಮ ಬಾಗಿಲಿನಿಂದ ಒಳಗೆ ಬರುವ ಪ್ರತಿ ಮಗುವಿನ ಮನೆಯವರು ನಮ್ಮ ಮೇಲೆ ಬೆಲೆಯುಳ್ಳ ನಂಬಿಕೆಯನ್ನು ಇಟ್ಟಿದ್ದಾರೆ. ಆ ನಂಬಿಕೆಯನ್ನು ಉಳಿಸುವುದೇ ನಮ್ಮ ಕೆಲಸ: ನಿಯಮಿತ ಬೋಧನೆ, ಸುರಕ್ಷಿತ ಆವರಣ, ಮತ್ತು ಮಗುವಿಗೆ ಬೇಕಾದ ದಿನ ಒಂದು ಪ್ರೋತ್ಸಾಹದ ಮಾತು. ನೀವು ಯಾವಾಗಲೂ ಶಾಲೆಗೆ ಬಂದು ತರಗತಿಯಲ್ಲಿ ಕುಳಿತು ನಮ್ಮನ್ನು ಏನನ್ನಾದರೂ ಕೇಳಬಹುದು.",
   },
-  messageAttribution: { en: "Head Teacher", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು" },
+  messageAttribution: { en: "Head Teacher, Karnataka Public School, Nitturu", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ನಿಟ್ಟೂರು" },
   messageLink: { en: "About the school", kn: "ಶಾಲೆಯ ಬಗ್ಗೆ" },
   noticesEyebrow: { en: "Latest notices", kn: "ಇತ್ತೀಚಿನ ಸೂಚನೆಗಳು" },
   noticesTitle: { en: "What is happening at school", kn: "ಶಾಲೆಯಲ್ಲಿ ಏನು ನಡೆಯುತ್ತಿದೆ" },
   noticesNote: {
-    en: "Sample notices. Real notices will be published here in the next stage of the site.",
-    kn: "ಮಾದರಿ ಸೂಚನೆಗಳು. ನಿಜವಾದ ಸೂಚನೆಗಳನ್ನು ಮುಂದಿನ ಹಂತದಲ್ಲಿ ಇಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.",
+    en: "Sample notices, shown to set the layout. Real notices replace them in the next stage.",
+    kn: "ಮಾದರಿ ಸೂಚನೆಗಳು, ರಚನೆ ತೋರಿಸಲು ಮಾತ್ರ. ಮುಂದಿನ ಹಂತದಲ್ಲಿ ನಿಜವಾದ ಸೂಚನೆಗಳು ಇವುಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ.",
   },
   freeBandEyebrow: { en: "Admissions", kn: "ಪ್ರವೇಶ" },
   freeBandTitle: { en: "Education here costs nothing.", kn: "ಇಲ್ಲಿ ಶಿಕ್ಷಣಕ್ಕೆ ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ." },
@@ -138,11 +215,42 @@ export const home = {
   },
   freeBandCta: { en: "Admission details and documents", kn: "ಪ್ರವೇಶ ವಿವರಗಳು ಮತ್ತು ದಾಖಲೆಗಳು" },
   contactEyebrow: { en: "Visit us", kn: "ನಮ್ಮನ್ನು ಭೇಟಿ ಮಾಡಿ" },
-  contactTitle: { en: "The office is open six days a week", kn: "ಕಚೇರಿ ವಾರದಲ್ಲಿ ಆರು ದಿನ ತೆರೆದಿರುತ್ತದೆ" },
+  contactTitle: { en: "Come to the school office", kn: "ಶಾಲಾ ಕಚೇರಿಗೆ ಬನ್ನಿ" },
   contactNote: {
     en: "Parents are welcome without an appointment during office hours. Bring the child along if you are asking about admission.",
     kn: "ಕಚೇರಿ ಸಮಯದಲ್ಲಿ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ ಇಲ್ಲದೆಯೇ ಪೋಷಕರು ಬರಬಹುದು. ಪ್ರವೇಶದ ಬಗ್ಗೆ ಕೇಳಲು ಬಂದರೆ ಮಗುವನ್ನೂ ಕರೆತನ್ನಿ.",
   },
+};
+
+/* ── Results section (home and achievements). ───────────────── */
+
+export const resultsSection = {
+  eyebrow: { en: "SSLC results", kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶ" },
+  latestYear: "2025-26",
+  latestLabel: {
+    en: "SSLC 2025-26 · pass percentage",
+    kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ 2025-26 · ಉತ್ತೀರ್ಣ ಶೇಕಡಾವಾರು",
+  },
+  title: {
+    en: "Every student who sat the SSLC in 2025-26 passed.",
+    kn: "2025-26ರಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಪರೀಕ್ಷೆಗೆ ಕುಳಿತ ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಯೂ ಉತ್ತೀರ್ಣ.",
+  },
+  lead: {
+    en: "That is the fifth 100 per cent year in the last ten.",
+    kn: "ಕಳೆದ ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಇದು ಐದನೇ ಶೇ. 100ರ ವರ್ಷ.",
+  },
+  stripLabel: { en: "Pass percentage, year by year", kn: "ವರ್ಷವಾರು ಉತ್ತೀರ್ಣ ಶೇಕಡಾವಾರು" },
+  note: {
+    en: "Results as published by the school. The percentage is of the students who appeared for the examination.",
+    kn: "ಶಾಲೆ ಪ್ರಕಟಿಸಿದ ಫಲಿತಾಂಶಗಳು. ಶೇಕಡಾವಾರು ಪರೀಕ್ಷೆಗೆ ಕುಳಿತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
+  },
+};
+
+export const toppersSection = {
+  eyebrow: { en: "Our students", kn: "ನಮ್ಮ ವಿದ್ಯಾರ್ಥಿಗಳು" },
+  title: { en: "Toppers, year by year", kn: "ವರ್ಷದಿಂದ ವರ್ಷಕ್ಕೆ ಅಗ್ರಸ್ಥಾನ" },
+  note: { en: "Highest marks in the school, out of 625.", kn: "ಶಾಲೆಯ ಅತ್ಯಧಿಕ ಅಂಕಗಳು, 625ಕ್ಕೆ." },
+  marksLabel: { en: "marks", kn: "ಅಂಕ" },
 };
 
 /* ── About. ─────────────────────────────────────────────────── */
@@ -150,14 +258,20 @@ export const home = {
 export const about = {
   title: { en: "About the school", kn: "ಶಾಲೆಯ ಬಗ್ಗೆ" },
   intro: {
-    en: "We are a government school in Karnataka, run by the Department of School Education. Children from the villages around us study here, and the school is free for every one of them.",
-    kn: "ನಾವು ಕರ್ನಾಟಕದ ಸರ್ಕಾರಿ ಶಾಲೆ, ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಅಡಿಯಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ನಮ್ಮ ಸುತ್ತಮುತ್ತಲಿನ ಹಳ್ಳಿಗಳ ಮಕ್ಕಳು ಇಲ್ಲಿ ಓದುತ್ತಾರೆ, ಮತ್ತು ಪ್ರತಿ ಮಗುವಿಗೂ ಶಾಲೆ ಉಚಿತ.",
+    en: "Karnataka Public School, Nitturu is a government high school in Hassan taluk, run by the Department of School Education under the Karnataka Public School scheme. Children from Nitturu and the villages around it study here in Classes 8 to 10, and the school is free for every one of them.",
+    kn: "ನಿಟ್ಟೂರಿನ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ಹಾಸನ ತಾಲೂಕಿನ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ. ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ನಿಟ್ಟೂರು ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಹಳ್ಳಿಗಳ ಮಕ್ಕಳು ಇಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ಓದುತ್ತಾರೆ, ಮತ್ತು ಪ್ರತಿ ಮಗುವಿಗೂ ಶಾಲೆ ಉಚಿತ.",
   },
   historyEyebrow: { en: "The school", kn: "ಶಾಲೆ" },
   historyTitle: { en: "A short history", kn: "ಸಂಕ್ಷಿಪ್ತ ಇತಿಹಾಸ" },
   historyBody: {
-    en: "[Placeholder] The school was started in [year] to serve the villages around it. A short history written by the head teacher will appear here: when the school opened, how it has grown, and what it means to the families nearby.",
-    kn: "[ತಾತ್ಕಾಲಿಕ] ಸುತ್ತಮುತ್ತಲಿನ ಹಳ್ಳಿಗಳಿಗೆ ಶಿಕ್ಷಣ ನೀಡಲು [ವರ್ಷ]ದಲ್ಲಿ ಶಾಲೆ ಆರಂಭವಾಯಿತು. ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು ಬರೆಯುವ ಸಂಕ್ಷಿಪ್ತ ಇತಿಹಾಸ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ: ಶಾಲೆ ಯಾವಾಗ ಆರಂಭವಾಯಿತು, ಹೇಗೆ ಬೆಳೆಯಿತು, ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಕುಟುಂಬಗಳಿಗೆ ಅದರ ಅರ್ಥ ಏನು.",
+    en: "[To be added] The year the school was started, how it grew into a Karnataka Public School, and what it has meant to the families around it. The head teacher can write this in a few lines, and it will sit here.",
+    kn: "[ಸೇರಿಸಬೇಕು] ಶಾಲೆ ಆರಂಭವಾದ ವರ್ಷ, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಆಗಿ ಬೆಳೆದ ಬಗೆ, ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಕುಟುಂಬಗಳಿಗೆ ಅದರ ಅರ್ಥ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು ಕೆಲವು ಸಾಲಿನಲ್ಲಿ ಇದನ್ನು ಬರೆಯಬಹುದು.",
+  },
+  facts: {
+    established: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
+    classes: { en: "Classes", kn: "ತರಗತಿಗಳು" },
+    hours: { en: "School hours", kn: "ಶಾಲಾ ಸಮಯ" },
+    code: { en: "KSEAB index", kn: "KSEAB ಸೂಚ್ಯಂಕ" },
   },
   visionTitle: { en: "What we are working towards", kn: "ನಾವು ಯಾವ ಗುರಿಯತ್ತ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದೇವೆ" },
   visionBody: {
@@ -167,8 +281,8 @@ export const about = {
   valuesTitle: { en: "How the school works", kn: "ಶಾಲೆ ಹೇಗೆ ನಡೆಯುತ್ತದೆ" },
   values: [
     {
-      en: "Teaching in the child's own language first, with English built up steadily.",
-      kn: "ಮೊದಲು ಮಗುವಿನ ಮಾತೃಭಾಷೆಯಲ್ಲಿ ಬೋಧನೆ, ಜೊತೆಗೆ ಆಂಗ್ಲ ಭಾಷೆಯನ್ನು ಹಂತ ಹಂತವಾಗಿ ಬೆಳೆಸುವುದು.",
+      en: "A full school day, 9:30 am to 4:30 pm, with the midday meal in the middle of it.",
+      kn: "ಬೆಳಿಗ್ಗೆ 9:30 ರಿಂದ ಸಂಜೆ 4:30 ರವರೆಗೆ ಪೂರ್ಣ ಶಾಲಾ ದಿನ, ನಡುವೆ ಮಧ್ಯಾಹ್ನದ ಊಟ.",
     },
     {
       en: "A class register and attendance that parents can ask about at any time.",
@@ -206,6 +320,10 @@ export const admissions = {
   intro: {
     en: "Admission to a government school is free. There is no admission fee, no tuition fee and no donation. If anyone asks you for money to admit your child, please tell the head teacher.",
     kn: "ಸರ್ಕಾರಿ ಶಾಲೆಗೆ ಪ್ರವೇಶ ಉಚಿತ. ಪ್ರವೇಶ ಶುಲ್ಕ ಇಲ್ಲ, ಬೋಧನಾ ಶುಲ್ಕ ಇಲ್ಲ, ದೇಣಿಗೆ ಇಲ್ಲ. ಮಗುವನ್ನು ಸೇರಿಸಲು ಯಾರಾದರೂ ಹಣ ಕೇಳಿದರೆ ದಯವಿಟ್ಟು ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಗೆ ತಿಳಿಸಿ.",
+  },
+  classesLine: {
+    en: "The school teaches Classes 8 to 10.",
+    kn: "ಶಾಲೆಯಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ಬೋಧನೆ ಇರುತ್ತದೆ.",
   },
   freeTitle: { en: "What the school provides free", kn: "ಶಾಲೆ ಉಚಿತವಾಗಿ ನೀಡುವುದು" },
   free: [
@@ -312,8 +430,8 @@ export const facultyPage = {
     kn: "ಶಾಲೆಯ ಬೋಧನಾ ಸಿಬ್ಬಂದಿ. ಶಾಲೆ ದೃಢೀಕರಿಸಿದ ನಂತರ ಹೆಸರು, ಅರ್ಹತೆ ಮತ್ತು ಭಾವಚಿತ್ರಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ.",
   },
   note: {
-    en: "Placeholder list. These are the usual posts in a government school, not a confirmed staff list.",
-    kn: "ತಾತ್ಕಾಲಿಕ ಪಟ್ಟಿ. ಇವು ಸರ್ಕಾರಿ ಶಾಲೆಯಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿರುವ ಹುದ್ದೆಗಳು, ದೃಢೀಕೃತ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿಯಲ್ಲ.",
+    en: "Placeholder list. These are the usual posts in a government high school, not a confirmed staff list.",
+    kn: "ತಾತ್ಕಾಲಿಕ ಪಟ್ಟಿ. ಇವು ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆಯಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿರುವ ಹುದ್ದೆಗಳು, ದೃಢೀಕೃತ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿಯಲ್ಲ.",
   },
   headTitle: { en: "Head teacher", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು" },
   teachersTitle: { en: "Teaching staff", kn: "ಬೋಧನಾ ಸಿಬ್ಬಂದಿ" },
@@ -401,41 +519,14 @@ export const notices: Notice[] = [
 export const achievementsPage = {
   title: { en: "Achievements", kn: "ಸಾಧನೆಗಳು" },
   intro: {
-    en: "Results, prizes and recognitions of our students. Entries will be added as the school confirms them.",
-    kn: "ನಮ್ಮ ವಿದ್ಯಾರ್ಥಿಗಳ ಫಲಿತಾಂಶ, ಬಹುಮಾನ ಮತ್ತು ಗೌರವಗಳು. ಶಾಲೆ ದೃಢೀಕರಿಸಿದಂತೆ ವಿವರಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ.",
+    en: "The school's SSLC results, year by year, and the students who topped each year. Results are given as the percentage of students who appeared and passed.",
+    kn: "ಶಾಲೆಯ ವರ್ಷವಾರು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶಗಳು, ಮತ್ತು ಪ್ರತಿ ವರ್ಷ ಅಗ್ರಸ್ಥಾನ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು. ಪರೀಕ್ಷೆಗೆ ಕುಳಿತು ಉತ್ತೀರ್ಣರಾದ ವಿದ್ಯಾರ್ಥಿಗಳ ಶೇಕಡಾವಾರು ಇಲ್ಲಿ ನೀಡಲಾಗಿದೆ.",
   },
   note: {
-    en: "Placeholder entries. No results or numbers are shown until the school provides them.",
-    kn: "ತಾತ್ಕಾಲಿಕ ವಿವರಗಳು. ಶಾಲೆ ನೀಡುವವರೆಗೆ ಯಾವುದೇ ಫಲಿತಾಂಶ ಅಥವಾ ಅಂಕಿಗಳನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.",
+    en: "Results and marks are as the school published them. Sports and cultural achievements will be added when the school sends them.",
+    kn: "ಫಲಿತಾಂಶ ಮತ್ತು ಅಂಕಗಳು ಶಾಲೆ ಪ್ರಕಟಿಸಿದಂತೆ ಇವೆ. ಕ್ರೀಡಾ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಸಾಧನೆಗಳನ್ನು ಶಾಲೆ ಕಳುಹಿಸಿದ ನಂತರ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
   },
 };
-
-export const achievements: { year: Localized; title: Localized; body: Localized }[] = [
-  {
-    year: { en: "[Year]", kn: "[ವರ್ಷ]" },
-    title: { en: "SSLC results", kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶ" },
-    body: {
-      en: "The pass percentage and the number of students with distinction for the last examination will be published here once the school confirms them.",
-      kn: "ಕೊನೆಯ ಪರೀಕ್ಷೆಯ ಉತ್ತೀರ್ಣ ಶೇಕಡಾವಾರು ಮತ್ತು ವಿಶಿಷ್ಟ ಅಂಕ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳ ಸಂಖ್ಯೆಯನ್ನು ಶಾಲೆ ದೃಢೀಕರಿಸಿದ ನಂತರ ಇಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.",
-    },
-  },
-  {
-    year: { en: "[Year]", kn: "[ವರ್ಷ]" },
-    title: { en: "Sports", kn: "ಕ್ರೀಡೆ" },
-    body: {
-      en: "Students who represented the school at taluk and district level events will be listed here, with the event and the result.",
-      kn: "ತಾಲೂಕು ಮತ್ತು ಜಿಲ್ಲಾ ಮಟ್ಟದ ಕ್ರೀಡೆಗಳಲ್ಲಿ ಶಾಲೆಯನ್ನು ಪ್ರತಿನಿಧಿಸಿದ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು, ಸ್ಪರ್ಧೆ ಮತ್ತು ಫಲಿತಾಂಶದೊಂದಿಗೆ ಇಲ್ಲಿ ಪಟ್ಟಿ ಮಾಡಲಾಗುತ್ತದೆ.",
-    },
-  },
-  {
-    year: { en: "[Year]", kn: "[ವರ್ಷ]" },
-    title: { en: "Science and cultural competitions", kn: "ವಿಜ್ಞಾನ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಸ್ಪರ್ಧೆಗಳು" },
-    body: {
-      en: "Prizes won at school, taluk and district level science exhibitions, essay competitions and cultural programmes.",
-      kn: "ಶಾಲೆ, ತಾಲೂಕು ಮತ್ತು ಜಿಲ್ಲಾ ಮಟ್ಟದ ವಿಜ್ಞಾನ ಪ್ರದರ್ಶನ, ಪ್ರಬಂಧ ಸ್ಪರ್ಧೆ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ಗೆದ್ದ ಬಹುಮಾನಗಳು.",
-    },
-  },
-];
 
 /* ── Gallery. ───────────────────────────────────────────────── */
 
@@ -446,13 +537,22 @@ export const galleryPage = {
     kn: "ಶಾಲೆ, ತರಗತಿ ಕೊಠಡಿಗಳು ಮತ್ತು ಶಾಲಾ ಕಾರ್ಯಕ್ರಮಗಳ ಭಾವಚಿತ್ರಗಳು.",
   },
   note: {
-    en: "Placeholder frames. Photographs of the school will be added here. No photographs of students will be published without written permission from a parent.",
-    kn: "ತಾತ್ಕಾಲಿಕ ಚೌಕಟ್ಟುಗಳು. ಶಾಲೆಯ ಭಾವಚಿತ್ರಗಳನ್ನು ಇಲ್ಲಿ ಸೇರಿಸಲಾಗುತ್ತದೆ. ಪೋಷಕರ ಲಿಖಿತ ಅನುಮತಿ ಇಲ್ಲದೆ ವಿದ್ಯಾರ್ಥಿಗಳ ಭಾವಚಿತ್ರಗಳನ್ನು ಪ್ರಕಟಿಸಲಾಗುವುದಿಲ್ಲ.",
+    en: "Only the building photograph is real so far. Photographs of students are not published without written permission from a parent, so the frames below stay empty until the school collects that permission.",
+    kn: "ಸದ್ಯಕ್ಕೆ ಕಟ್ಟಡದ ಭಾವಚಿತ್ರ ಮಾತ್ರ ನಿಜವಾದದ್ದು. ಪೋಷಕರ ಲಿಖಿತ ಅನುಮತಿ ಇಲ್ಲದೆ ವಿದ್ಯಾರ್ಥಿಗಳ ಭಾವಚಿತ್ರಗಳನ್ನು ಪ್ರಕಟಿಸುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಕೆಳಗಿನ ಚೌಕಟ್ಟುಗಳು ಅನುಮತಿ ಸಿಕ್ಕುವವರೆಗೆ ಖಾಲಿ ಇರುತ್ತವೆ.",
   },
 };
 
-export const galleryItems: { caption: Localized }[] = [
-  { caption: { en: "The school building", kn: "ಶಾಲಾ ಕಟ್ಟಡ" } },
+export type GalleryItem = { caption: Localized; src?: string; alt?: Localized };
+
+export const galleryItems: GalleryItem[] = [
+  {
+    caption: { en: "The school building", kn: "ಶಾಲಾ ಕಟ್ಟಡ" },
+    src: "/building-gallery.webp",
+    alt: {
+      en: "The front of the school building, with the school's name painted along the wall and coconut palms behind the roof.",
+      kn: "ಶಾಲಾ ಕಟ್ಟಡದ ಮುಂಭಾಗ, ಗೋಡೆಯ ಮೇಲೆ ಶಾಲೆಯ ಹೆಸರು ಬರೆಯಲಾಗಿದೆ, ಛಾವಣಿಯ ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು.",
+    },
+  },
   { caption: { en: "A classroom", kn: "ಒಂದು ತರಗತಿ ಕೊಠಡಿ" } },
   { caption: { en: "The library", kn: "ಗ್ರಂಥಾಲಯ" } },
   { caption: { en: "The playground", kn: "ಆಟದ ಮೈದಾನ" } },
@@ -491,8 +591,8 @@ export const contactPage = {
   fieldNamePlaceholder: { en: "For example, Lakshmi", kn: "ಉದಾಹರಣೆಗೆ, ಲಕ್ಷ್ಮಿ" },
   fieldPhonePlaceholder: { en: "10-digit mobile number", kn: "10 ಅಂಕಿಗಳ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ" },
   fieldMessagePlaceholder: {
-    en: "For example, I would like to admit my daughter to Class 6.",
-    kn: "ಉದಾಹರಣೆಗೆ, ನನ್ನ ಮಗಳನ್ನು 6ನೇ ತರಗತಿಗೆ ಸೇರಿಸಲು ಬಯಸುತ್ತೇನೆ.",
+    en: "For example, I would like to admit my daughter to Class 8.",
+    kn: "ಉದಾಹರಣೆಗೆ, ನನ್ನ ಮಗಳನ್ನು 8ನೇ ತರಗತಿಗೆ ಸೇರಿಸಲು ಬಯಸುತ್ತೇನೆ.",
   },
   submit: { en: "Send enquiry", kn: "ವಿಚಾರಣೆ ಕಳುಹಿಸಿ" },
   submitDisabledNote: {
