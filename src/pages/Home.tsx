@@ -1,15 +1,8 @@
 import { Link } from "react-router-dom";
-import {
-  config,
-  contactPage,
-  home,
-  notices,
-  ui,
-} from "../content/site";
+import { config, contactPage, home, ui } from "../content/site";
 import { asset } from "../lib/asset";
 import { useLanguage } from "../lib/language";
 import { useDocumentTitle } from "../lib/useDocumentTitle";
-import { NoticeList, NoticesLink } from "../components/NoticeList";
 import { ResultsBand } from "../components/ResultsBand";
 
 export default function Home() {
@@ -23,33 +16,28 @@ export default function Home() {
     { label: home.factPlace, value: config.place },
   ];
 
-  const latest = notices.slice(0, 3);
-
   return (
     <>
       {/* 1. The school, full bleed */}
       <section className="bg-forest-950">
-        <div className="h-[38vh] min-h-[220px] max-h-[300px] w-full overflow-hidden sm:h-[46vh] sm:max-h-[430px] lg:h-[52vh] lg:max-h-[520px]">
+        <div className="h-[340px] w-full overflow-hidden sm:h-[400px] lg:h-[480px]">
           <img
             src={asset("hero-building.webp")}
-            srcSet={`${asset("hero-building-640.webp")} 640w, ${asset("hero-building.webp")} 1280w`}
+            srcSet={`${asset("hero-building-640.webp")} 640w, ${asset("hero-building.webp")} 1160w`}
             sizes="100vw"
-            width={1280}
-            height={360}
+            width={1160}
+            height={390}
             alt={t(home.heroAlt)}
             fetchPriority="high"
-            className="h-full w-full object-cover object-center"
+            className="h-full w-full object-cover object-[center_45%]"
           />
         </div>
-        <div className="wrap relative">
-          <div className="relative -mt-12 inline-block bg-forest-900 px-6 py-5 sm:-mt-16 sm:px-9 sm:py-7">
+        <div className="bg-forest-900">
+          <div className="wrap py-5 sm:py-6">
             <p className="text-[9.5px] font-semibold uppercase tracking-[0.2em] text-sage-300 sm:text-[10px]">
               {t(home.plateEyebrow)}
             </p>
-            <p
-              lang="kn"
-              className="mt-2.5 text-[1.1rem] leading-snug text-cream-50 sm:text-[1.35rem]"
-            >
+            <p lang="kn" className="mt-2 text-[1.15rem] leading-snug text-cream-50 sm:text-[1.4rem]">
               {config.nameKannada}
             </p>
             <p className="mt-1 font-serif text-[0.95rem] text-cream-200/85 sm:text-[1.05rem]">
@@ -114,27 +102,6 @@ export default function Home() {
             <Link to="/about" className="link-underline mt-7 text-[13.5px]">
               {t(home.messageLink)} <span aria-hidden="true">&rarr;</span>
             </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* 6. Notices */}
-      <section aria-labelledby="latest-notices" className="bg-cream-50">
-        <div className="wrap py-14 md:py-16">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <p className="eyebrow">{t(home.noticesEyebrow)}</p>
-              <h2 id="latest-notices" className="mt-3 text-[1.55rem] sm:text-[1.9rem]">
-                {t(home.noticesTitle)}
-              </h2>
-            </div>
-            <NoticesLink />
-          </div>
-          <p className="mt-4 max-w-xl text-[12.5px] leading-6 text-ink-soft">
-            {t(home.noticesNote)}
-          </p>
-          <div className="mt-7">
-            <NoticeList items={latest} clamp />
           </div>
         </div>
       </section>

@@ -2,7 +2,7 @@ import { config, notices, noticesPage } from "../content/site";
 import { useLanguage } from "../lib/language";
 import { useDocumentTitle } from "../lib/useDocumentTitle";
 import { NoticeList } from "../components/NoticeList";
-import { Note, PageHeader } from "../components/PageHeader";
+import { PageHeader } from "../components/PageHeader";
 
 export default function Notices() {
   const { t } = useLanguage();
@@ -20,9 +20,6 @@ export default function Notices() {
 
       <section className="wrap py-12 md:py-16">
         <div className="max-w-2xl">
-          <Note>{t(noticesPage.note)}</Note>
-        </div>
-        <div className="mt-8">
           {sorted.length > 0 ? (
             <NoticeList items={sorted} />
           ) : (

@@ -1,13 +1,10 @@
-import { Link } from "react-router-dom";
-import { ui, type Notice } from "../content/site";
+import { type Notice } from "../content/site";
 import { formatDate, useLanguage } from "../lib/language";
 
 export function NoticeList({ items, clamp = false }: { items: Notice[]; clamp?: boolean }) {
   const { lang, t } = useLanguage();
 
-  if (items.length === 0) {
-    return <p className="text-ink-soft">{t(ui.sample)}</p>;
-  }
+  if (items.length === 0) return null;
 
   return (
     <ol className="divide-y divide-forest-900/10 border-y border-forest-900/10">
@@ -21,11 +18,6 @@ export function NoticeList({ items, clamp = false }: { items: Notice[]; clamp?: 
               >
                 {formatDate(notice.date, lang)}
               </time>
-              {notice.sample && (
-                <span className="rounded-[2px] border border-clay-600/40 px-1.5 py-0.5 text-[10px] uppercase tracking-[0.1em] text-clay-700">
-                  {t(ui.sample)}
-                </span>
-              )}
             </div>
             <div>
               <h3 className="font-serif text-[1.15rem] leading-snug text-forest-900 sm:text-[1.25rem]">
@@ -43,14 +35,5 @@ export function NoticeList({ items, clamp = false }: { items: Notice[]; clamp?: 
         </li>
       ))}
     </ol>
-  );
-}
-
-export function NoticesLink() {
-  const { t } = useLanguage();
-  return (
-    <Link to="/notices" className="link-underline text-[13.5px]">
-      {t(ui.allNotices)} <span aria-hidden="true">&rarr;</span>
-    </Link>
   );
 }

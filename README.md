@@ -61,21 +61,28 @@ notices page and, if it is one of the newest three, on the home page.
 `config` at the top of that file holds the school's details. Replacing those
 values is the whole of the "swap in the real school" job.
 
-## Before launch
+## Pages that are waiting for content
 
-1. Replace the remaining placeholders in `config`: the email address and the
-   DISE code. Confirm the office hours before adding a second timings line.
-2. Replace the sample notices in `notices` with real ones, and drop
-   `sample: true` from them so the "Sample" tag disappears.
-3. Fill in `staff` and `galleryItems` with confirmed details and real
-   photographs (student photographs only with a parent's written permission).
-   The gallery already carries the one building photograph the school sent,
-   cropped above the students.
-4. Delete the preview strip in `src/components/Footer.tsx` (it renders
-   `ui.previewLabel` and `ui.previewBanner`) once the notices and the remaining
-   details are real.
-5. Have a Kannada speaker read the Kannada copy. It was written for layout and
-   tone, not by a native speaker.
+Faculty, Notices and Gallery are built but switched off: they have no nav item
+and no route, so no link leads to an empty page. `pageFlags` in
+`src/content/site.ts` is the single switch.
+
+```ts
+export const pageFlags = { faculty: false, notices: false, gallery: false };
+```
+
+Set a flag to `true` and its nav item and route both come back, together. Each
+page then needs its content: `staff` for Faculty, `notices` for Notices,
+`galleryItems` for Gallery. Nothing else has to change.
+
+## What is not on the site, on purpose
+
+There is no email address and no DISE code, because the school has not confirmed
+them, and no invented value goes on the page. There is no enquiry form yet: a
+form that silently goes nowhere is worse than a phone number that works, so the
+contact page sends parents to 9483821724. Pass two adds the form together with
+the Firebase collection behind it, plus an admin screen so the headmistress can
+post notices herself.
 
 ## Results data
 

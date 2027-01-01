@@ -60,7 +60,6 @@ export function Footer() {
               <span className="block text-[11px] uppercase tracking-[0.12em] text-cream-200/60">
                 {t(ui.footerCodes)}
               </span>
-              <span className="block">{t(ui.diseLabel)}: {config.diseCode}</span>
               <span className="block">{t(ui.kseabLabel)}: {config.kseabCode}</span>
             </li>
           </ul>

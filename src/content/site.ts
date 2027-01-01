@@ -4,10 +4,8 @@
  *  English and Kannada sit side by side for each string, so a
  *  new notice or a changed line only ever has to be added here.
  *
- *  The school's identity, address, phone, timings, KSEAB code and SSLC
- *  results are real. The email and DISE code are still placeholders, and
- *  the notices, staff and photographs are samples or empty. Replace them
- *  before this is announced.
+ *  Everything in this file is real and confirmed by the school. If a fact
+ *  is not known yet, it does not go on the site at all.
  * ─────────────────────────────────────────────────────────────
  */
 
@@ -45,26 +43,30 @@ export const config = {
     en: "Learning with character",
     kn: "ಗುಣದೊಂದಿಗೆ ಕಲಿಕೆ",
   } as Localized,
-  /** The email and DISE code are still placeholders. */
   address: {
     en: ["Nitturu", "Hassan taluk, Hassan district", "Karnataka"],
     kn: ["ನಿಟ್ಟೂರು", "ಹಾಸನ ತಾಲೂಕು, ಹಾಸನ ಜಿಲ್ಲೆ", "ಕರ್ನಾಟಕ"],
   },
   phone: "9483821724",
-  email: "[school email address]",
-  diseCode: "[DISE code]",
   kseabCode: "124LL",
   established: { en: "2003-04", kn: "2003-04" } as Localized,
   classes: { en: "Classes 8 to 10", kn: "8ರಿಂದ 10ನೇ ತರಗತಿ" } as Localized,
-  medium: { en: "[Medium]", kn: "[ಮಾಧ್ಯಮ]" } as Localized,
+  medium: { en: "Kannada and English medium", kn: "ಕನ್ನಡ ಮತ್ತು ಆಂಗ್ಲ ಮಾಧ್ಯಮ" } as Localized,
   classTimings: {
     en: "9:30 am to 4:30 pm",
     kn: "ಬೆಳಿಗ್ಗೆ 9:30 ರಿಂದ ಸಂಜೆ 4:30",
   } as Localized,
-  officeTimings: {
-    en: "[e.g. 9:00 am to 5:00 pm, Monday to Saturday]",
-    kn: "[ಉದಾ. ಬೆಳಗ್ಗೆ 9 ರಿಂದ ಸಂಜೆ 5, ಸೋಮವಾರದಿಂದ ಶನಿವಾರ]",
-  } as Localized,
+};
+
+/**
+ * Pages that are built but not yet in the navigation, because the school has
+ * not sent the content for them. Flip a flag to true and its page and nav item
+ * come back together; nothing else has to change.
+ */
+export const pageFlags = {
+  faculty: false,
+  notices: false,
+  gallery: false,
 };
 
 /* ── SSLC results. Real data, given by the school. ──────────── */
@@ -96,11 +98,6 @@ export function formatPercent(percent: number): string {
 
 export const ui = {
   skipToContent: { en: "Skip to content", kn: "ಮುಖ್ಯ ಪಠ್ಯಕ್ಕೆ ಹೋಗಿ" },
-  previewLabel: { en: "Preview", kn: "ಮುನ್ನೋಟ" },
-  previewBanner: {
-    en: "This is a preview build, not the school's finished site. The notices are samples, and the email address and DISE code are still to be confirmed.",
-    kn: "ಇದು ಮುನ್ನೋಟ ಆವೃತ್ತಿ, ಶಾಲೆಯ ಪೂರ್ಣ ತಾಣವಲ್ಲ. ಸೂಚನೆಗಳು ಮಾದರಿ ಮಾತ್ರ; ಇಮೇಲ್ ವಿಳಾಸ ಮತ್ತು DISE ಸಂಕೇತ ಇನ್ನೂ ಖಚಿತಪಡಿಸಬೇಕು.",
-  },
   languageLabel: { en: "Language", kn: "ಭಾಷೆ" },
   menu: { en: "Menu", kn: "ಮೆನು" },
   close: { en: "Close", kn: "ಮುಚ್ಚಿ" },
@@ -114,17 +111,10 @@ export const ui = {
     gallery: { en: "Gallery", kn: "ಚಿತ್ರಗಳು" },
     contact: { en: "Contact", kn: "ಸಂಪರ್ಕ" },
   },
-  readMore: { en: "Read more", kn: "ಇನ್ನಷ್ಟು ಓದಿ" },
-  viewAll: { en: "View all", kn: "ಎಲ್ಲವನ್ನೂ ನೋಡಿ" },
-  allNotices: { en: "All notices", kn: "ಎಲ್ಲಾ ಸೂಚನೆಗಳು" },
-  sample: { en: "Sample", kn: "ಮಾದರಿ" },
-  placeholderPhoto: { en: "Photo to be added", kn: "ಭಾವಚಿತ್ರ ಸೇರಿಸಬೇಕು" },
-  nameToBeAdded: { en: "Name to be added", kn: "ಹೆಸರು ಸೇರಿಸಬೇಕು" },
   backHome: { en: "Back to home", kn: "ಮುಖಪುಟಕ್ಕೆ ಹಿಂತಿರುಗಿ" },
   footerQuickLinks: { en: "Pages", kn: "ಪುಟಗಳು" },
   footerContact: { en: "Contact", kn: "ಸಂಪರ್ಕ" },
-  footerCodes: { en: "School codes", kn: "ಶಾಲಾ ಸಂಕೇತಗಳು" },
-  diseLabel: { en: "DISE code", kn: "DISE ಸಂಕೇತ" },
+  footerCodes: { en: "School code", kn: "ಶಾಲಾ ಸಂಕೇತ" },
   kseabLabel: { en: "KSEAB index", kn: "KSEAB ಸೂಚ್ಯಂಕ" },
   rights: {
     en: "Government of Karnataka · Department of School Education",
@@ -171,12 +161,6 @@ export const home = {
     kn: "ಜ್ಯೋತಿ ಡಿ., ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ನಿಟ್ಟೂರು",
   },
   messageLink: { en: "About the school", kn: "ಶಾಲೆಯ ಬಗ್ಗೆ" },
-  noticesEyebrow: { en: "Latest notices", kn: "ಇತ್ತೀಚಿನ ಸೂಚನೆಗಳು" },
-  noticesTitle: { en: "What is happening at school", kn: "ಶಾಲೆಯಲ್ಲಿ ಏನು ನಡೆಯುತ್ತಿದೆ" },
-  noticesNote: {
-    en: "Sample notices, shown to set the layout. Real notices replace them in the next stage.",
-    kn: "ಮಾದರಿ ಸೂಚನೆಗಳು, ರಚನೆ ತೋರಿಸಲು ಮಾತ್ರ. ಮುಂದಿನ ಹಂತದಲ್ಲಿ ನಿಜವಾದ ಸೂಚನೆಗಳು ಇವುಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ.",
-  },
   freeBandEyebrow: { en: "Admissions", kn: "ಪ್ರವೇಶ" },
   freeBandTitle: { en: "Education here costs nothing.", kn: "ಇಲ್ಲಿ ಶಿಕ್ಷಣಕ್ಕೆ ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ." },
   freeBandBody: {
@@ -226,12 +210,6 @@ export const about = {
     en: "Karnataka Public School, Nitturu is a government high school in Hassan taluk, run by the Department of School Education under the Karnataka Public School scheme. Children from Nitturu and the villages around it study here in Classes 8 to 10, and the school is free for every one of them.",
     kn: "ನಿಟ್ಟೂರಿನ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ಹಾಸನ ತಾಲೂಕಿನ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ. ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ನಿಟ್ಟೂರು ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಹಳ್ಳಿಗಳ ಮಕ್ಕಳು ಇಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ಓದುತ್ತಾರೆ, ಮತ್ತು ಪ್ರತಿ ಮಗುವಿಗೂ ಶಾಲೆ ಉಚಿತ.",
   },
-  historyEyebrow: { en: "The school", kn: "ಶಾಲೆ" },
-  historyTitle: { en: "A short history", kn: "ಸಂಕ್ಷಿಪ್ತ ಇತಿಹಾಸ" },
-  historyBody: {
-    en: "[To be added] The year the school was started, how it grew into a Karnataka Public School, and what it has meant to the families around it. The headmistress can write this in a few lines, and it will sit here.",
-    kn: "[ಸೇರಿಸಬೇಕು] ಶಾಲೆ ಆರಂಭವಾದ ವರ್ಷ, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಆಗಿ ಬೆಳೆದ ಬಗೆ, ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಕುಟುಂಬಗಳಿಗೆ ಅದರ ಅರ್ಥ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಕೆಲವು ಸಾಲಿನಲ್ಲಿ ಇದನ್ನು ಬರೆಯಬಹುದು.",
-  },
   facts: {
     established: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
     classes: { en: "Classes", kn: "ತರಗತಿಗಳು" },
@@ -261,20 +239,6 @@ export const about = {
       en: "Meetings with parents each term, and a headmistress who will take your call.",
       kn: "ಪ್ರತಿ ಅವಧಿಗೆ ಪೋಷಕರ ಸಭೆ, ಮತ್ತು ನಿಮ್ಮ ಕರೆ ಸ್ವೀಕರಿಸುವ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ.",
     },
-  ] as Localized[],
-  facilitiesTitle: { en: "Facilities", kn: "ಸೌಲಭ್ಯಗಳು" },
-  facilitiesNote: {
-    en: "Placeholder list. Confirm each item with the school before publishing.",
-    kn: "ತಾತ್ಕಾಲಿಕ ಪಟ್ಟಿ. ಪ್ರಕಟಿಸುವ ಮೊದಲು ಪ್ರತಿ ಅಂಶವನ್ನೂ ಶಾಲೆಯೊಂದಿಗೆ ದೃಢೀಕರಿಸಿ.",
-  },
-  facilities: [
-    { en: "Classrooms for every section", kn: "ಪ್ರತಿ ವಿಭಾಗಕ್ಕೂ ತರಗತಿ ಕೊಠಡಿಗಳು" },
-    { en: "Library with Kannada and English books", kn: "ಕನ್ನಡ ಮತ್ತು ಆಂಗ್ಲ ಪುಸ್ತಕಗಳಿರುವ ಗ್ರಂಥಾಲಯ" },
-    { en: "Science laboratory", kn: "ವಿಜ್ಞಾನ ಪ್ರಯೋಗಾಲಯ" },
-    { en: "Computer room", kn: "ಗಣಕಯಂತ್ರ ಕೊಠಡಿ" },
-    { en: "Playground and sports equipment", kn: "ಆಟದ ಮೈದಾನ ಮತ್ತು ಕ್ರೀಡಾ ಸಾಮಗ್ರಿ" },
-    { en: "Drinking water and separate toilets for girls and boys", kn: "ಕುಡಿಯುವ ನೀರು ಮತ್ತು ಹುಡುಗಿಯರು, ಹುಡುಗರಿಗೆ ಪ್ರತ್ಯೇಕ ಶೌಚಾಲಯಗಳು" },
-    { en: "Kitchen and dining space for the midday meal", kn: "ಮಧ್ಯಾಹ್ನದ ಊಟಕ್ಕೆ ಅಡುಗೆ ಕೊಠಡಿ ಮತ್ತು ಊಟದ ಸ್ಥಳ" },
   ] as Localized[],
 };
 
@@ -391,26 +355,18 @@ export const admissions = {
 export const facultyPage = {
   title: { en: "Faculty", kn: "ಶಿಕ್ಷಕರು" },
   intro: {
-    en: "The teaching staff of the school. Names, qualifications and photographs will be added once the school confirms them.",
-    kn: "ಶಾಲೆಯ ಬೋಧನಾ ಸಿಬ್ಬಂದಿ. ಶಾಲೆ ದೃಢೀಕರಿಸಿದ ನಂತರ ಹೆಸರು, ಅರ್ಹತೆ ಮತ್ತು ಭಾವಚಿತ್ರಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತದೆ.",
-  },
-  note: {
-    en: "Placeholder list. These are the usual posts in a government high school, not a confirmed staff list.",
-    kn: "ತಾತ್ಕಾಲಿಕ ಪಟ್ಟಿ. ಇವು ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆಯಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿರುವ ಹುದ್ದೆಗಳು, ದೃಢೀಕೃತ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿಯಲ್ಲ.",
+    en: "The school is led by its headmistress, with a teaching staff for Kannada, English, mathematics, science and social science.",
+    kn: "ಶಾಲೆಯ ನೇತೃತ್ವವನ್ನು ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ವಹಿಸುತ್ತಾರೆ; ಕನ್ನಡ, ಆಂಗ್ಲ, ಗಣಿತ, ವಿಜ್ಞಾನ ಮತ್ತು ಸಮಾಜ ವಿಜ್ಞಾನಕ್ಕೆ ಶಿಕ್ಷಕರಿದ್ದಾರೆ.",
   },
   headTitle: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
-  teachersTitle: { en: "Teaching staff", kn: "ಬೋಧನಾ ಸಿಬ್ಬಂದಿ" },
 };
 
-export const staff: { role: Localized; subject: Localized }[] = [
-  { role: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" }, subject: { en: "School administration", kn: "ಶಾಲಾ ಆಡಳಿತ" } },
-  { role: { en: "Assistant Teacher", kn: "ಸಹ ಶಿಕ್ಷಕರು" }, subject: { en: "Kannada", kn: "ಕನ್ನಡ" } },
-  { role: { en: "Assistant Teacher", kn: "ಸಹ ಶಿಕ್ಷಕರು" }, subject: { en: "English", kn: "ಆಂಗ್ಲ" } },
-  { role: { en: "Assistant Teacher", kn: "ಸಹ ಶಿಕ್ಷಕರು" }, subject: { en: "Mathematics", kn: "ಗಣಿತ" } },
-  { role: { en: "Assistant Teacher", kn: "ಸಹ ಶಿಕ್ಷಕರು" }, subject: { en: "Science", kn: "ವಿಜ್ಞಾನ" } },
-  { role: { en: "Assistant Teacher", kn: "ಸಹ ಶಿಕ್ಷಕರು" }, subject: { en: "Social Science", kn: "ಸಮಾಜ ವಿಜ್ಞಾನ" } },
-  { role: { en: "Physical Education Teacher", kn: "ದೈಹಿಕ ಶಿಕ್ಷಣ ಶಿಕ್ಷಕರು" }, subject: { en: "Sports and games", kn: "ಕ್ರೀಡೆ ಮತ್ತು ಆಟಗಳು" } },
-  { role: { en: "Computer Teacher", kn: "ಗಣಕಯಂತ್ರ ಶಿಕ್ಷಕರು" }, subject: { en: "Computer literacy", kn: "ಗಣಕ ಜ್ಞಾನ" } },
+export const staff: { name: string; role: Localized; kn: string }[] = [
+  {
+    name: "Jyothi D",
+    kn: "ಜ್ಯೋತಿ ಡಿ.",
+    role: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
+  },
 ];
 
 /* ── Notices. ───────────────────────────────────────────────── */
@@ -420,7 +376,6 @@ export type Notice = {
   date: string; // ISO date
   title: Localized;
   body: Localized;
-  sample?: boolean;
 };
 
 export const noticesPage = {
@@ -429,55 +384,10 @@ export const noticesPage = {
     en: "Announcements from the school office for parents and students. New notices appear at the top.",
     kn: "ಪೋಷಕರು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಶಾಲಾ ಕಚೇರಿಯ ಪ್ರಕಟಣೆಗಳು. ಹೊಸ ಸೂಚನೆಗಳು ಮೇಲ್ಭಾಗದಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.",
   },
-  note: {
-    en: "Every notice on this page today is a sample, written to show the layout. Real notices will replace them in the next stage.",
-    kn: "ಇಂದು ಈ ಪುಟದಲ್ಲಿರುವ ಪ್ರತಿ ಸೂಚನೆಯೂ ಮಾದರಿಯಾಗಿದೆ, ರಚನೆಯನ್ನು ತೋರಿಸಲು ಬರೆಯಲಾಗಿದೆ. ಮುಂದಿನ ಹಂತದಲ್ಲಿ ನಿಜವಾದ ಸೂಚನೆಗಳು ಇವುಗಳನ್ನು ಬದಲಾಯಿಸುತ್ತವೆ.",
-  },
   empty: { en: "No notices yet.", kn: "ಇನ್ನೂ ಸೂಚನೆಗಳಿಲ್ಲ." },
 };
 
-export const notices: Notice[] = [
-  {
-    id: "sample-admissions",
-    date: "2027-01-05",
-    sample: true,
-    title: { en: "Admissions open for the coming academic year", kn: "ಮುಂಬರುವ ಶೈಕ್ಷಣಿಕ ವರ್ಷಕ್ಕೆ ಪ್ರವೇಶ ಆರಂಭ" },
-    body: {
-      en: "Sample notice. Parents can admit their child at the school office during office hours. Bring the documents listed on the Admissions page. There is no fee of any kind.",
-      kn: "ಮಾದರಿ ಸೂಚನೆ. ಕಚೇರಿ ಸಮಯದಲ್ಲಿ ಪೋಷಕರು ತಮ್ಮ ಮಗುವನ್ನು ಶಾಲಾ ಕಚೇರಿಯಲ್ಲಿ ಸೇರಿಸಬಹುದು. ಪ್ರವೇಶ ಪುಟದಲ್ಲಿ ತಿಳಿಸಿರುವ ದಾಖಲೆಗಳನ್ನು ತನ್ನಿ. ಯಾವುದೇ ರೀತಿಯ ಶುಲ್ಕ ಇಲ್ಲ.",
-    },
-  },
-  {
-    id: "sample-meeting",
-    date: "2027-01-12",
-    sample: true,
-    title: { en: "Parents' meeting for all classes", kn: "ಎಲ್ಲಾ ತರಗತಿಗಳ ಪೋಷಕರ ಸಭೆ" },
-    body: {
-      en: "Sample notice. A parents' meeting will be held in the school hall. Class teachers will share progress and attendance. A real date and time will be published here.",
-      kn: "ಮಾದರಿ ಸೂಚನೆ. ಶಾಲಾ ಸಭಾಂಗಣದಲ್ಲಿ ಪೋಷಕರ ಸಭೆ ನಡೆಯಲಿದೆ. ತರಗತಿ ಶಿಕ್ಷಕರು ಪ್ರಗತಿ ಮತ್ತು ಹಾಜರಾತಿಯನ್ನು ತಿಳಿಸುತ್ತಾರೆ. ನಿಜವಾದ ದಿನಾಂಕ ಮತ್ತು ಸಮಯವನ್ನು ಇಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.",
-    },
-  },
-  {
-    id: "sample-exam",
-    date: "2027-01-20",
-    sample: true,
-    title: { en: "Revision tests before the annual examination", kn: "ವಾರ್ಷಿಕ ಪರೀಕ್ಷೆಗೆ ಮೊದಲು ಪುನರಾವರ್ತನಾ ಪರೀಕ್ಷೆಗಳು" },
-    body: {
-      en: "Sample notice. Revision tests will be held in every subject. Students should bring their textbooks and notebooks. The timetable will be written on the class board.",
-      kn: "ಮಾದರಿ ಸೂಚನೆ. ಪ್ರತಿ ವಿಷಯದಲ್ಲೂ ಪುನರಾವರ್ತನಾ ಪರೀಕ್ಷೆಗಳು ನಡೆಯಲಿವೆ. ವಿದ್ಯಾರ್ಥಿಗಳು ಪಠ್ಯಪುಸ್ತಕ ಮತ್ತು ನೋಟ್ಬುಕ್ ತರಬೇಕು. ವೇಳಾಪಟ್ಟಿಯನ್ನು ತರಗತಿ ಹಲಗೆಯಲ್ಲಿ ಬರೆಯಲಾಗುತ್ತದೆ.",
-    },
-  },
-  {
-    id: "sample-holiday",
-    date: "2027-01-26",
-    sample: true,
-    title: { en: "Republic Day celebration", kn: "ಗಣರಾಜ್ಯೋತ್ಸವ ಆಚರಣೆ" },
-    body: {
-      en: "Sample notice. Flag hoisting in the school ground in the morning, followed by cultural programmes by students. Parents are welcome to attend.",
-      kn: "ಮಾದರಿ ಸೂಚನೆ. ಬೆಳಿಗ್ಗೆ ಶಾಲಾ ಮೈದಾನದಲ್ಲಿ ಧ್ವಜಾರೋಹಣ, ನಂತರ ವಿದ್ಯಾರ್ಥಿಗಳ ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮಗಳು. ಪೋಷಕರಿಗೆ ಆಹ್ವಾನ.",
-    },
-  },
-];
+export const notices: Notice[] = [];
 
 /* ── Achievements. ──────────────────────────────────────────── */
 
@@ -502,8 +412,8 @@ export const galleryPage = {
     kn: "ಶಾಲೆ, ತರಗತಿ ಕೊಠಡಿಗಳು ಮತ್ತು ಶಾಲಾ ಕಾರ್ಯಕ್ರಮಗಳ ಭಾವಚಿತ್ರಗಳು.",
   },
   note: {
-    en: "Only the building photograph is real so far. Photographs of students are not published without written permission from a parent, so the frames below stay empty until the school collects that permission.",
-    kn: "ಸದ್ಯಕ್ಕೆ ಕಟ್ಟಡದ ಭಾವಚಿತ್ರ ಮಾತ್ರ ನಿಜವಾದದ್ದು. ಪೋಷಕರ ಲಿಖಿತ ಅನುಮತಿ ಇಲ್ಲದೆ ವಿದ್ಯಾರ್ಥಿಗಳ ಭಾವಚಿತ್ರಗಳನ್ನು ಪ್ರಕಟಿಸುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಕೆಳಗಿನ ಚೌಕಟ್ಟುಗಳು ಅನುಮತಿ ಸಿಕ್ಕುವವರೆಗೆ ಖಾಲಿ ಇರುತ್ತವೆ.",
+    en: "Photographs of students are not published without written permission from a parent.",
+    kn: "ಪೋಷಕರ ಲಿಖಿತ ಅನುಮತಿ ಇಲ್ಲದೆ ವಿದ್ಯಾರ್ಥಿಗಳ ಭಾವಚಿತ್ರಗಳನ್ನು ಪ್ರಕಟಿಸುವುದಿಲ್ಲ.",
   },
 };
 
@@ -518,11 +428,6 @@ export const galleryItems: GalleryItem[] = [
       kn: "ಶಾಲಾ ಕಟ್ಟಡದ ಮುಂಭಾಗ, ಗೋಡೆಯ ಮೇಲೆ ಶಾಲೆಯ ಹೆಸರು ಬರೆಯಲಾಗಿದೆ, ಛಾವಣಿಯ ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು.",
     },
   },
-  { caption: { en: "A classroom", kn: "ಒಂದು ತರಗತಿ ಕೊಠಡಿ" } },
-  { caption: { en: "The library", kn: "ಗ್ರಂಥಾಲಯ" } },
-  { caption: { en: "The playground", kn: "ಆಟದ ಮೈದಾನ" } },
-  { caption: { en: "Independence Day", kn: "ಸ್ವಾತಂತ್ರ್ಯ ದಿನಾಚರಣೆ" } },
-  { caption: { en: "Science exhibition", kn: "ವಿಜ್ಞಾನ ಪ್ರದರ್ಶನ" } },
 ];
 
 /* ── Contact. ───────────────────────────────────────────────── */
@@ -530,38 +435,16 @@ export const galleryItems: GalleryItem[] = [
 export const contactPage = {
   title: { en: "Contact", kn: "ಸಂಪರ್ಕ" },
   intro: {
-    en: "The school office answers questions about admission, documents, attendance and the midday meal. Call, visit, or write to us.",
-    kn: "ಪ್ರವೇಶ, ದಾಖಲೆಗಳು, ಹಾಜರಾತಿ ಮತ್ತು ಮಧ್ಯಾಹ್ನದ ಊಟದ ಬಗ್ಗೆ ಶಾಲಾ ಕಚೇರಿ ಉತ್ತರ ನೀಡುತ್ತದೆ. ಕರೆ ಮಾಡಿ, ಭೇಟಿ ನೀಡಿ, ಅಥವಾ ನಮಗೆ ಬರೆಯಿರಿ.",
+    en: "The school office answers questions about admission, documents, attendance and the midday meal. Call us, or come to the school.",
+    kn: "ಪ್ರವೇಶ, ದಾಖಲೆಗಳು, ಹಾಜರಾತಿ ಮತ್ತು ಮಧ್ಯಾಹ್ನದ ಊಟದ ಬಗ್ಗೆ ಶಾಲಾ ಕಚೇರಿ ಉತ್ತರ ನೀಡುತ್ತದೆ. ನಮಗೆ ಕರೆ ಮಾಡಿ, ಅಥವಾ ಶಾಲೆಗೆ ಬನ್ನಿ.",
   },
   addressTitle: { en: "Address", kn: "ವಿಳಾಸ" },
   phoneTitle: { en: "Phone", kn: "ದೂರವಾಣಿ" },
-  emailTitle: { en: "Email", kn: "ಇಮೇಲ್" },
   timingsTitle: { en: "Timings", kn: "ಸಮಯ" },
   classTimingsLabel: { en: "School hours", kn: "ಶಾಲಾ ಸಮಯ" },
-  officeTimingsLabel: { en: "Office hours", kn: "ಕಚೇರಿ ಸಮಯ" },
   visitTitle: { en: "Visiting the school", kn: "ಶಾಲೆಗೆ ಭೇಟಿ" },
   visitBody: {
     en: "Come to the office first. The headmistress or a teacher will take you to the class you want to see. Visitors are asked to sign the register at the gate.",
     kn: "ಮೊದಲು ಕಚೇರಿಗೆ ಬನ್ನಿ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಅಥವಾ ಶಿಕ್ಷಕರು ನೀವು ನೋಡಲು ಬಯಸುವ ತರಗತಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಾರೆ. ಬಾಗಿಲಿನಲ್ಲಿ ಸಂದರ್ಶಕರ ದಾಖಲೆಗೆ ಸಹಿ ಹಾಕಬೇಕು.",
-  },
-  formTitle: { en: "Send an enquiry", kn: "ವಿಚಾರಣೆ ಕಳುಹಿಸಿ" },
-  formNote: {
-    en: "This form is not connected yet. For now, please call the school. The form will start reaching the office in the next stage of the site.",
-    kn: "ಈ ನಮೂನೆ ಇನ್ನೂ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ. ಸದ್ಯಕ್ಕೆ ದಯವಿಟ್ಟು ಶಾಲೆಗೆ ಕರೆ ಮಾಡಿ. ಮುಂದಿನ ಹಂತದಲ್ಲಿ ನಮೂನೆ ಕಚೇರಿಗೆ ತಲುಪಲಿದೆ.",
-  },
-  fieldName: { en: "Your name", kn: "ನಿಮ್ಮ ಹೆಸರು" },
-  fieldPhone: { en: "Phone number", kn: "ದೂರವಾಣಿ ಸಂಖ್ಯೆ" },
-  fieldEmail: { en: "Email (optional)", kn: "ಇಮೇಲ್ (ಐಚ್ಛಿಕ)" },
-  fieldMessage: { en: "Your question", kn: "ನಿಮ್ಮ ಪ್ರಶ್ನೆ" },
-  fieldNamePlaceholder: { en: "For example, Lakshmi", kn: "ಉದಾಹರಣೆಗೆ, ಲಕ್ಷ್ಮಿ" },
-  fieldPhonePlaceholder: { en: "10-digit mobile number", kn: "10 ಅಂಕಿಗಳ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ" },
-  fieldMessagePlaceholder: {
-    en: "For example, I would like to admit my daughter to Class 8.",
-    kn: "ಉದಾಹರಣೆಗೆ, ನನ್ನ ಮಗಳನ್ನು 8ನೇ ತರಗತಿಗೆ ಸೇರಿಸಲು ಬಯಸುತ್ತೇನೆ.",
-  },
-  submit: { en: "Send enquiry", kn: "ವಿಚಾರಣೆ ಕಳುಹಿಸಿ" },
-  submitDisabledNote: {
-    en: "Not yet connected",
-    kn: "ಇನ್ನೂ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ",
   },
 };

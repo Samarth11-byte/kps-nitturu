@@ -1,7 +1,7 @@
 import { about, config } from "../content/site";
 import { useLanguage } from "../lib/language";
 import { useDocumentTitle } from "../lib/useDocumentTitle";
-import { Note, PageHeader, SectionTitle } from "../components/PageHeader";
+import { PageHeader, SectionTitle } from "../components/PageHeader";
 
 export default function About() {
   const { t } = useLanguage();
@@ -33,45 +33,25 @@ export default function About() {
 
       <section className="wrap grid gap-12 py-12 md:py-16 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
         <div>
-          <SectionTitle eyebrow={t(about.historyEyebrow)} title={t(about.historyTitle)} />
-          <p className="mt-4 max-w-xl text-[15px] leading-7 text-ink-soft">{t(about.historyBody)}</p>
-
-          <div className="mt-12">
-            <SectionTitle title={t(about.valuesTitle)} />
-            <ul className="mt-6 divide-y divide-forest-900/10 border-y border-forest-900/10">
-              {about.values.map((value, index) => (
-                <li key={index} className="flex gap-5 py-5">
-                  <span className="mt-1 font-serif text-[13px] text-clay-700">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <p className="text-[14.5px] leading-7 text-ink">{t(value)}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <SectionTitle title={t(about.valuesTitle)} />
+          <ul className="mt-6 divide-y divide-forest-900/10 border-y border-forest-900/10">
+            {about.values.map((value, index) => (
+              <li key={index} className="flex gap-5 py-5">
+                <span className="mt-1 font-serif text-[13px] text-clay-700">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <p className="text-[14.5px] leading-7 text-ink">{t(value)}</p>
+              </li>
+            ))}
+          </ul>
         </div>
 
-        <aside className="space-y-10">
+        <aside>
           <div className="border border-forest-900/15 bg-cream-100 p-6 sm:p-7">
             <h2 className="font-serif text-[1.15rem] leading-snug text-forest-900">
               {t(about.visionTitle)}
             </h2>
             <p className="mt-3 text-[14px] leading-7 text-ink-soft">{t(about.visionBody)}</p>
-          </div>
-
-          <div>
-            <h2 className="font-serif text-[1.15rem] text-forest-900">{t(about.facilitiesTitle)}</h2>
-            <div className="mt-3">
-              <Note>{t(about.facilitiesNote)}</Note>
-            </div>
-            <ul className="mt-4 space-y-2.5">
-              {about.facilities.map((facility, index) => (
-                <li key={index} className="flex gap-3 text-[14px] leading-6 text-ink">
-                  <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 bg-clay-600" />
-                  {t(facility)}
-                </li>
-              ))}
-            </ul>
           </div>
         </aside>
       </section>
