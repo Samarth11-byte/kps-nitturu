@@ -27,7 +27,7 @@ export default function Faculty() {
               </span>
             </div>
             <div>
-              <p className="font-serif text-[1.2rem] text-forest-900">{t(ui.nameToBeAdded)}</p>
+              <p className="font-serif text-[1.2rem] text-forest-900">Jyothi D</p>
               <p className="mt-1 text-[13.5px] uppercase tracking-[0.12em] text-ink-soft">
                 {t(staff[0].role)} · {t(staff[0].subject)}
               </p>

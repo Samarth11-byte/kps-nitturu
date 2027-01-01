@@ -194,12 +194,15 @@ export const home = {
   factLatest: { en: "SSLC 2025-26", kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ 2025-26" },
   factPlace: { en: "Where", kn: "ಸ್ಥಳ" },
   factLatestValue: { en: "100% pass", kn: "ಶೇ. 100 ಉತ್ತೀರ್ಣ" },
-  messageEyebrow: { en: "From the head teacher", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಂದ" },
+  messageEyebrow: { en: "From the Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರಿಂದ" },
   messageBody: {
     en: "Every child who walks through our gate comes from a family that has trusted us with something precious. Our work is to keep that trust: steady teaching, a safe campus, and a word of encouragement on the days a child needs it. You are always welcome to visit, sit in a class, and ask us anything.",
     kn: "ನಮ್ಮ ಬಾಗಿಲಿನಿಂದ ಒಳಗೆ ಬರುವ ಪ್ರತಿ ಮಗುವಿನ ಮನೆಯವರು ನಮ್ಮ ಮೇಲೆ ಬೆಲೆಯುಳ್ಳ ನಂಬಿಕೆಯನ್ನು ಇಟ್ಟಿದ್ದಾರೆ. ಆ ನಂಬಿಕೆಯನ್ನು ಉಳಿಸುವುದೇ ನಮ್ಮ ಕೆಲಸ: ನಿಯಮಿತ ಬೋಧನೆ, ಸುರಕ್ಷಿತ ಆವರಣ, ಮತ್ತು ಮಗುವಿಗೆ ಬೇಕಾದ ದಿನ ಒಂದು ಪ್ರೋತ್ಸಾಹದ ಮಾತು. ನೀವು ಯಾವಾಗಲೂ ಶಾಲೆಗೆ ಬಂದು ತರಗತಿಯಲ್ಲಿ ಕುಳಿತು ನಮ್ಮನ್ನು ಏನನ್ನಾದರೂ ಕೇಳಬಹುದು.",
   },
-  messageAttribution: { en: "Head Teacher, Karnataka Public School, Nitturu", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ನಿಟ್ಟೂರು" },
+  messageAttribution: {
+    en: "Jyothi D, Headmistress, Karnataka Public School, Nitturu",
+    kn: "ಜ್ಯೋತಿ ಡಿ., ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ನಿಟ್ಟೂರು",
+  },
   messageLink: { en: "About the school", kn: "ಶಾಲೆಯ ಬಗ್ಗೆ" },
   noticesEyebrow: { en: "Latest notices", kn: "ಇತ್ತೀಚಿನ ಸೂಚನೆಗಳು" },
   noticesTitle: { en: "What is happening at school", kn: "ಶಾಲೆಯಲ್ಲಿ ಏನು ನಡೆಯುತ್ತಿದೆ" },
@@ -264,8 +267,8 @@ export const about = {
   historyEyebrow: { en: "The school", kn: "ಶಾಲೆ" },
   historyTitle: { en: "A short history", kn: "ಸಂಕ್ಷಿಪ್ತ ಇತಿಹಾಸ" },
   historyBody: {
-    en: "[To be added] The year the school was started, how it grew into a Karnataka Public School, and what it has meant to the families around it. The head teacher can write this in a few lines, and it will sit here.",
-    kn: "[ಸೇರಿಸಬೇಕು] ಶಾಲೆ ಆರಂಭವಾದ ವರ್ಷ, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಆಗಿ ಬೆಳೆದ ಬಗೆ, ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಕುಟುಂಬಗಳಿಗೆ ಅದರ ಅರ್ಥ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು ಕೆಲವು ಸಾಲಿನಲ್ಲಿ ಇದನ್ನು ಬರೆಯಬಹುದು.",
+    en: "[To be added] The year the school was started, how it grew into a Karnataka Public School, and what it has meant to the families around it. The headmistress can write this in a few lines, and it will sit here.",
+    kn: "[ಸೇರಿಸಬೇಕು] ಶಾಲೆ ಆರಂಭವಾದ ವರ್ಷ, ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಆಗಿ ಬೆಳೆದ ಬಗೆ, ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಕುಟುಂಬಗಳಿಗೆ ಅದರ ಅರ್ಥ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಕೆಲವು ಸಾಲಿನಲ್ಲಿ ಇದನ್ನು ಬರೆಯಬಹುದು.",
   },
   facts: {
     established: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
@@ -293,8 +296,8 @@ export const about = {
       kn: "ದಾಖಲೆ ಇಲ್ಲ ಎಂದು ಯಾವ ಮಗುವನ್ನೂ ಹಿಂತಿರುಗಿಸುವುದಿಲ್ಲ. ಏನು ತರಬೇಕು, ಅದನ್ನು ಹೇಗೆ ಪಡೆಯಬೇಕು ಎಂದು ಕಚೇರಿ ತಿಳಿಸುತ್ತದೆ.",
     },
     {
-      en: "Meetings with parents each term, and a head teacher who will take your call.",
-      kn: "ಪ್ರತಿ ಅವಧಿಗೆ ಪೋಷಕರ ಸಭೆ, ಮತ್ತು ನಿಮ್ಮ ಕರೆ ಸ್ವೀಕರಿಸುವ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು.",
+      en: "Meetings with parents each term, and a headmistress who will take your call.",
+      kn: "ಪ್ರತಿ ಅವಧಿಗೆ ಪೋಷಕರ ಸಭೆ, ಮತ್ತು ನಿಮ್ಮ ಕರೆ ಸ್ವೀಕರಿಸುವ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ.",
     },
   ] as Localized[],
   facilitiesTitle: { en: "Facilities", kn: "ಸೌಲಭ್ಯಗಳು" },
@@ -318,8 +321,8 @@ export const about = {
 export const admissions = {
   title: { en: "Admissions", kn: "ಪ್ರವೇಶ" },
   intro: {
-    en: "Admission to a government school is free. There is no admission fee, no tuition fee and no donation. If anyone asks you for money to admit your child, please tell the head teacher.",
-    kn: "ಸರ್ಕಾರಿ ಶಾಲೆಗೆ ಪ್ರವೇಶ ಉಚಿತ. ಪ್ರವೇಶ ಶುಲ್ಕ ಇಲ್ಲ, ಬೋಧನಾ ಶುಲ್ಕ ಇಲ್ಲ, ದೇಣಿಗೆ ಇಲ್ಲ. ಮಗುವನ್ನು ಸೇರಿಸಲು ಯಾರಾದರೂ ಹಣ ಕೇಳಿದರೆ ದಯವಿಟ್ಟು ಮುಖ್ಯೋಪಾಧ್ಯಾಯರಿಗೆ ತಿಳಿಸಿ.",
+    en: "Admission to a government school is free. There is no admission fee, no tuition fee and no donation. If anyone asks you for money to admit your child, please tell the headmistress.",
+    kn: "ಸರ್ಕಾರಿ ಶಾಲೆಗೆ ಪ್ರವೇಶ ಉಚಿತ. ಪ್ರವೇಶ ಶುಲ್ಕ ಇಲ್ಲ, ಬೋಧನಾ ಶುಲ್ಕ ಇಲ್ಲ, ದೇಣಿಗೆ ಇಲ್ಲ. ಮಗುವನ್ನು ಸೇರಿಸಲು ಯಾರಾದರೂ ಹಣ ಕೇಳಿದರೆ ದಯವಿಟ್ಟು ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರಿಗೆ ತಿಳಿಸಿ.",
   },
   classesLine: {
     en: "The school teaches Classes 8 to 10.",
@@ -376,8 +379,8 @@ export const admissions = {
     {
       title: { en: "The office fills the admission register", kn: "ಕಚೇರಿ ಪ್ರವೇಶ ನೋಂದಣಿ ಭರ್ತಿ ಮಾಡುತ್ತದೆ" },
       body: {
-        en: "A teacher or the head teacher writes the child's details and gives you a receipt for the documents.",
-        kn: "ಶಿಕ್ಷಕರು ಅಥವಾ ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು ಮಗುವಿನ ವಿವರಗಳನ್ನು ಬರೆದು ದಾಖಲೆಗಳ ರಸೀದಿ ನೀಡುತ್ತಾರೆ.",
+        en: "A teacher or the headmistress writes the child's details and gives you a receipt for the documents.",
+        kn: "ಶಿಕ್ಷಕರು ಅಥವಾ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಮಗುವಿನ ವಿವರಗಳನ್ನು ಬರೆದು ದಾಖಲೆಗಳ ರಸೀದಿ ನೀಡುತ್ತಾರೆ.",
       },
     },
     {
@@ -433,12 +436,12 @@ export const facultyPage = {
     en: "Placeholder list. These are the usual posts in a government high school, not a confirmed staff list.",
     kn: "ತಾತ್ಕಾಲಿಕ ಪಟ್ಟಿ. ಇವು ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆಯಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿರುವ ಹುದ್ದೆಗಳು, ದೃಢೀಕೃತ ಸಿಬ್ಬಂದಿ ಪಟ್ಟಿಯಲ್ಲ.",
   },
-  headTitle: { en: "Head teacher", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು" },
+  headTitle: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
   teachersTitle: { en: "Teaching staff", kn: "ಬೋಧನಾ ಸಿಬ್ಬಂದಿ" },
 };
 
 export const staff: { role: Localized; subject: Localized }[] = [
-  { role: { en: "Head Teacher", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು" }, subject: { en: "School administration", kn: "ಶಾಲಾ ಆಡಳಿತ" } },
+  { role: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" }, subject: { en: "School administration", kn: "ಶಾಲಾ ಆಡಳಿತ" } },
   { role: { en: "Assistant Teacher", kn: "ಸಹ ಶಿಕ್ಷಕರು" }, subject: { en: "Kannada", kn: "ಕನ್ನಡ" } },
   { role: { en: "Assistant Teacher", kn: "ಸಹ ಶಿಕ್ಷಕರು" }, subject: { en: "English", kn: "ಆಂಗ್ಲ" } },
   { role: { en: "Assistant Teacher", kn: "ಸಹ ಶಿಕ್ಷಕರು" }, subject: { en: "Mathematics", kn: "ಗಣಿತ" } },
@@ -576,8 +579,8 @@ export const contactPage = {
   officeTimingsLabel: { en: "Office hours", kn: "ಕಚೇರಿ ಸಮಯ" },
   visitTitle: { en: "Visiting the school", kn: "ಶಾಲೆಗೆ ಭೇಟಿ" },
   visitBody: {
-    en: "Come to the office first. The head teacher or a teacher will take you to the class you want to see. Visitors are asked to sign the register at the gate.",
-    kn: "ಮೊದಲು ಕಚೇರಿಗೆ ಬನ್ನಿ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯರು ಅಥವಾ ಶಿಕ್ಷಕರು ನೀವು ನೋಡಲು ಬಯಸುವ ತರಗತಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಾರೆ. ಬಾಗಿಲಿನಲ್ಲಿ ಸಂದರ್ಶಕರ ದಾಖಲೆಗೆ ಸಹಿ ಹಾಕಬೇಕು.",
+    en: "Come to the office first. The headmistress or a teacher will take you to the class you want to see. Visitors are asked to sign the register at the gate.",
+    kn: "ಮೊದಲು ಕಚೇರಿಗೆ ಬನ್ನಿ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಅಥವಾ ಶಿಕ್ಷಕರು ನೀವು ನೋಡಲು ಬಯಸುವ ತರಗತಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಾರೆ. ಬಾಗಿಲಿನಲ್ಲಿ ಸಂದರ್ಶಕರ ದಾಖಲೆಗೆ ಸಹಿ ಹಾಕಬೇಕು.",
   },
   formTitle: { en: "Send an enquiry", kn: "ವಿಚಾರಣೆ ಕಳುಹಿಸಿ" },
   formNote: {
