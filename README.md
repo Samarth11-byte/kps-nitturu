@@ -1,0 +1,86 @@
+# Government school website (pass one)
+
+The public website for a Karnataka government school (KPSC). Static React app, no
+backend yet. Kannada and English, switchable in the header without a reload.
+
+**Everything on the site today is placeholder content.** The school name, address,
+phone number, email, DISE code, KSEAB index, timings, staff names, notices,
+achievements and photographs are all placeholders. Do not publish this with the
+square-bracket text still in it.
+
+## Run it
+
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # type-check, then build to dist/
+npm run preview  # serve the built site
+```
+
+Node 20 or newer. Stack: Vite, React 19, TypeScript, Tailwind CSS 4,
+react-router-dom. Fonts (Inter, Source Serif 4, Noto Sans Kannada) are bundled
+through `@fontsource`, so there is no third-party font request at runtime and
+Kannada never falls back to tofu.
+
+## Pages
+
+`/` home · `/about` · `/admissions` · `/faculty` · `/notices` · `/achievements`
+· `/gallery` · `/contact`, plus a not-found page. Real URLs, client-side routing;
+`vercel.json` rewrites every path to `index.html` so a refresh or a shared link
+works.
+
+## Where the words live
+
+**`src/content/site.ts` is the only file with text in it.** Every string is an
+object with an `en` and a `kn` value:
+
+```ts
+title: { en: "Admissions", kn: "ಪ್ರವೇಶ" }
+```
+
+The header toggle swaps the active language in place; nothing reloads. To add a
+notice, add an object to `notices` with both languages — it appears on the
+notices page and, if it is one of the newest three, on the home page.
+
+`config` at the top of that file holds the school's details. Replacing those
+values is the whole of the "swap in the real school" job.
+
+## Before launch
+
+1. Replace every value in `config` (name, address, phone, email, codes,
+   established year, classes, medium, timings).
+2. Replace the sample notices in `notices` with real ones, and drop
+   `sample: true` from them so the "Sample" tag disappears.
+3. Fill in `staff`, `achievements` and `galleryItems` with confirmed details and
+   real photographs (student photographs only with a parent's written
+   permission).
+4. Delete the preview banner (`ui.previewBanner`) from `Layout.tsx` and the
+   footer once the details are real.
+5. Have a Kannada speaker read the Kannada copy. It was written for layout and
+   tone, not by a native speaker.
+
+## Pass two (not built yet)
+
+- **Notices from a database.** Firebase Firestore, a `notices` collection
+  (`titleEn`, `titleKn`, `bodyEn`, `bodyKn`, `date`, `published`), read on the
+  notices page and the home page. This replaces the `notices` array in the
+  content file.
+- **Enquiries.** The contact form is rendered but deliberately disabled; the
+  submit handler and the `PASS TWO` comment in `src/pages/Contact.tsx` mark where
+  it connects. Write each enquiry to an `enquiries` collection and send the
+  school office an email or a WhatsApp alert.
+- **Admin login.** Firebase Authentication (email and password) for the head
+  teacher and one or two teachers, with a small `/admin` area to add, edit and
+  unpublish notices and to read enquiries. Firestore rules so that only signed-in
+  staff can write, and only the office can read enquiries.
+- Optional: a `.in` or `.com` domain (about 800 and 1,100 a year), and moving
+  the site off the free subdomain.
+
+## Accessibility and layout notes
+
+- Semantic landmarks, one `h1` per page, labelled form fields, a skip link,
+  visible focus rings, `aria-pressed` on the language toggle.
+- Colour contrast: deep green `#0d3527` on cream `#fcfaf3`, and cream on green.
+- Tested at 1440px and 390px wide. No horizontal scroll at either width.
+- Kannada headings drop the serif face and tight tracking; body text gets more
+  line height. Italics are suppressed in Kannada, which has no italic tradition.
