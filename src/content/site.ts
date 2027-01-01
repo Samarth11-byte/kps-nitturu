@@ -381,7 +381,7 @@ export const staff: StaffMember[] = [
   {
     name: { en: "Jyothi D", kn: "ಜ್ಯೋತಿ ಡಿ." },
     group: "headmistress",
-    line: { en: "Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ" },
+    line: { en: "Kannada", kn: "ಕನ್ನಡ" },
     degree: { en: "M.A., B.Ed", kn: "M.A., B.Ed" },
   },
   {
