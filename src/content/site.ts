@@ -54,7 +54,7 @@ export const config = {
   medium: { en: "Kannada and English medium", kn: "ಕನ್ನಡ ಮತ್ತು ಆಂಗ್ಲ ಮಾಧ್ಯಮ" } as Localized,
   classTimings: {
     en: "9:30 am to 4:30 pm",
-    kn: "ಬೆಳಿಗ್ಗೆ 9:30 ರಿಂದ ಸಂಜೆ 4:30",
+    kn: "ಬೆಳಿಗ್ಗೆ 9:30ರಿಂದ ಸಂಜೆ 4:30",
   } as Localized,
 };
 
@@ -122,8 +122,8 @@ export const ui = {
   },
   notFoundTitle: { en: "This page does not exist", kn: "ಈ ಪುಟ ಇಲ್ಲ" },
   notFoundBody: {
-    en: "The page you asked for has moved or was never here. The home page has links to everything.",
-    kn: "ನೀವು ಕೇಳಿದ ಪುಟ ಸ್ಥಳಾಂತರಗೊಂಡಿದೆ ಅಥವಾ ಇಲ್ಲಿಯೇ ಇರಲಿಲ್ಲ. ಮುಖಪುಟದಲ್ಲಿ ಎಲ್ಲದಕ್ಕೂ ಕೊಂಡಿಗಳಿವೆ.",
+    en: "The page you asked for has moved, or never existed. The home page has links to everything.",
+    kn: "ನೀವು ಕೇಳಿದ ಪುಟ ಸ್ಥಳಾಂತರಗೊಂಡಿದೆ ಅಥವಾ ಎಂದೂ ಇರಲಿಲ್ಲ. ಮುಖಪುಟದಲ್ಲಿ ಎಲ್ಲದಕ್ಕೂ ಕೊಂಡಿಗಳಿವೆ.",
   },
 };
 
@@ -132,16 +132,16 @@ export const ui = {
 export const home = {
   heroAlt: {
     en: "The school building at Nitturu: a long green and white block with a corrugated roof, coconut palms behind it and the school's name painted along the front.",
-    kn: "ನಿಟ್ಟೂರಿನ ಶಾಲಾ ಕಟ್ಟಡ: ಹಸಿರು ಮತ್ತು ಬಿಳಿ ಬಣ್ಣದ ಉದ್ದದ ಕಟ್ಟಡ, ಮೇಲೆ ಶೀಟಿನ ಛಾವಣಿ, ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು, ಮುಂಭಾಗದಲ್ಲಿ ಶಾಲೆಯ ಹೆಸರು ಬರೆಯಲಾಗಿದೆ.",
+    kn: "ನಿಟ್ಟೂರಿನ ಶಾಲಾ ಕಟ್ಟಡ: ಹಸಿರು ಮತ್ತು ಬಿಳಿ ಬಣ್ಣದ ಉದ್ದವಾದ ಕಟ್ಟಡ, ಮೇಲೆ ಶೀಟಿನ ಛಾವಣಿ, ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು, ಮುಂಭಾಗದಲ್ಲಿ ಶಾಲೆಯ ಹೆಸರು ಬರೆಯಲಾಗಿದೆ.",
   },
   plateEyebrow: { en: "Karnataka Public School · Hassan taluk", kn: "ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ · ಹಾಸನ ತಾಲೂಕು" },
   headline: {
     en: "Five 100% SSLC results in ten years.",
-    kn: "ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಐದು ಬಾರಿ ಶೇ. 100 ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶ.",
+    kn: "ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಐದು ಬಾರಿ ಶೇ. 100ರ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶ.",
   },
   headlineSub: {
-    en: "A government high school for Classes 8 to 10 in Nitturu, Hassan taluk. Education here is free: textbooks, uniform and a hot midday meal, and a record you can check year by year.",
-    kn: "ನಿಟ್ಟೂರಿನ 8ರಿಂದ 10ನೇ ತರಗತಿಗಳ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ, ಹಾಸನ ತಾಲೂಕು. ಇಲ್ಲಿ ಶಿಕ್ಷಣ ಉಚಿತ: ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಬಿಸಿ ಮಧ್ಯಾಹ್ನದ ಊಟ, ಜೊತೆಗೆ ವರ್ಷವಾರು ಪರಿಶೀಲಿಸಬಹುದಾದ ಫಲಿತಾಂಶ.",
+    en: "A government high school for Classes 8 to 10 in Nitturu, Hassan taluk. Education here is free: textbooks, uniform and a hot midday meal. The results are a record you can check year by year.",
+    kn: "ನಿಟ್ಟೂರಿನ 8ರಿಂದ 10ನೇ ತರಗತಿಗಳ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ, ಹಾಸನ ತಾಲೂಕು. ಇಲ್ಲಿ ಶಿಕ್ಷಣ ಉಚಿತ: ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಬಿಸಿ ಮಧ್ಯಾಹ್ನದ ಊಟ. ಫಲಿತಾಂಶವನ್ನು ವರ್ಷವಾರು ಪರಿಶೀಲಿಸಬಹುದು.",
   },
   ctaPrimary: { en: "How to admit your child", kn: "ಮಗುವನ್ನು ಸೇರಿಸುವ ಬಗೆ" },
   ctaSecondary: { en: "See the results", kn: "ಫಲಿತಾಂಶ ನೋಡಿ" },
@@ -149,12 +149,12 @@ export const home = {
   factEstablished: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
   factClasses: { en: "Classes", kn: "ತರಗತಿಗಳು" },
   factLatest: { en: "SSLC 2025-26", kn: "ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ 2025-26" },
-  factPlace: { en: "Where", kn: "ಸ್ಥಳ" },
+  factPlace: { en: "Location", kn: "ಸ್ಥಳ" },
   factLatestValue: { en: "100% pass", kn: "ಶೇ. 100 ಉತ್ತೀರ್ಣ" },
   messageEyebrow: { en: "From the Headmistress", kn: "ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರಿಂದ" },
   messageBody: {
     en: "Every child who walks through our gate comes from a family that has trusted us with something precious. Our work is to keep that trust: steady teaching, a safe campus, and a word of encouragement on the days a child needs it. You are always welcome to visit, sit in a class, and ask us anything.",
-    kn: "ನಮ್ಮ ಬಾಗಿಲಿನಿಂದ ಒಳಗೆ ಬರುವ ಪ್ರತಿ ಮಗುವಿನ ಮನೆಯವರು ನಮ್ಮ ಮೇಲೆ ಬೆಲೆಯುಳ್ಳ ನಂಬಿಕೆಯನ್ನು ಇಟ್ಟಿದ್ದಾರೆ. ಆ ನಂಬಿಕೆಯನ್ನು ಉಳಿಸುವುದೇ ನಮ್ಮ ಕೆಲಸ: ನಿಯಮಿತ ಬೋಧನೆ, ಸುರಕ್ಷಿತ ಆವರಣ, ಮತ್ತು ಮಗುವಿಗೆ ಬೇಕಾದ ದಿನ ಒಂದು ಪ್ರೋತ್ಸಾಹದ ಮಾತು. ನೀವು ಯಾವಾಗಲೂ ಶಾಲೆಗೆ ಬಂದು ತರಗತಿಯಲ್ಲಿ ಕುಳಿತು ನಮ್ಮನ್ನು ಏನನ್ನಾದರೂ ಕೇಳಬಹುದು.",
+    kn: "ನಮ್ಮ ಬಾಗಿಲು ದಾಟಿ ಒಳಗೆ ಬರುವ ಪ್ರತಿ ಮಗುವಿನ ಮನೆಯವರು ನಮ್ಮ ಮೇಲೆ ಅಮೂಲ್ಯವಾದ ನಂಬಿಕೆಯನ್ನು ಇಟ್ಟಿದ್ದಾರೆ. ಆ ನಂಬಿಕೆಯನ್ನು ಉಳಿಸುವುದೇ ನಮ್ಮ ಕೆಲಸ: ನಿಯಮಿತ ಬೋಧನೆ, ಸುರಕ್ಷಿತ ಆವರಣ, ಮತ್ತು ಮಗುವಿಗೆ ಅಗತ್ಯವಿರುವ ದಿನ ಪ್ರೋತ್ಸಾಹದ ಮಾತು. ನೀವು ಯಾವಾಗಲೂ ಶಾಲೆಗೆ ಬಂದು ತರಗತಿಯಲ್ಲಿ ಕುಳಿತು ನಮಗೆ ಏನನ್ನಾದರೂ ಕೇಳಬಹುದು.",
   },
   messageAttribution: {
     en: "Jyothi D, Headmistress, Karnataka Public School, Nitturu",
@@ -172,7 +172,7 @@ export const home = {
   contactTitle: { en: "Come to the school office", kn: "ಶಾಲಾ ಕಚೇರಿಗೆ ಬನ್ನಿ" },
   contactNote: {
     en: "Parents are welcome without an appointment during office hours. Bring the child along if you are asking about admission.",
-    kn: "ಕಚೇರಿ ಸಮಯದಲ್ಲಿ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ ಇಲ್ಲದೆಯೇ ಪೋಷಕರು ಬರಬಹುದು. ಪ್ರವೇಶದ ಬಗ್ಗೆ ಕೇಳಲು ಬಂದರೆ ಮಗುವನ್ನೂ ಕರೆತನ್ನಿ.",
+    kn: "ಕಚೇರಿ ಸಮಯದಲ್ಲಿ ಮುಂಚಿತ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ ಇಲ್ಲದೆಯೇ ಪೋಷಕರು ಬರಬಹುದು. ಪ್ರವೇಶದ ಬಗ್ಗೆ ಕೇಳಲು ಬಂದರೆ ಮಗುವನ್ನೂ ಕರೆತನ್ನಿ.",
   },
 };
 
@@ -190,13 +190,13 @@ export const resultsSection = {
     kn: "2025-26ರಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಪರೀಕ್ಷೆಗೆ ಕುಳಿತ ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಯೂ ಉತ್ತೀರ್ಣ.",
   },
   lead: {
-    en: "That is the fifth 100 per cent year in the last ten.",
+    en: "That is the fifth 100% year in the last ten.",
     kn: "ಕಳೆದ ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಇದು ಐದನೇ ಶೇ. 100ರ ವರ್ಷ.",
   },
   stripLabel: { en: "Pass percentage, year by year", kn: "ವರ್ಷವಾರು ಉತ್ತೀರ್ಣ ಶೇಕಡಾವಾರು" },
   note: {
-    en: "Results as published by the school. The percentage is of the students who appeared for the examination.",
-    kn: "ಶಾಲೆ ಪ್ರಕಟಿಸಿದ ಫಲಿತಾಂಶಗಳು. ಶೇಕಡಾವಾರು ಪರೀಕ್ಷೆಗೆ ಕುಳಿತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
+    en: "Results as published by the school. Percentages are of students who appeared for the examination.",
+    kn: "ಶಾಲೆ ಪ್ರಕಟಿಸಿದ ಫಲಿತಾಂಶಗಳು. ಶೇಕಡಾವಾರುಗಳು ಪರೀಕ್ಷೆಗೆ ಕುಳಿತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ.",
   },
 };
 
@@ -208,7 +208,7 @@ export const about = {
   title: { en: "About the school", kn: "ಶಾಲೆಯ ಬಗ್ಗೆ" },
   intro: {
     en: "Karnataka Public School, Nitturu is a government high school in Hassan taluk, run by the Department of School Education under the Karnataka Public School scheme. Children from Nitturu and the villages around it study here in Classes 8 to 10, and the school is free for every one of them.",
-    kn: "ನಿಟ್ಟೂರಿನ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ಹಾಸನ ತಾಲೂಕಿನ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ. ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ನಿಟ್ಟೂರು ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಹಳ್ಳಿಗಳ ಮಕ್ಕಳು ಇಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ಓದುತ್ತಾರೆ, ಮತ್ತು ಪ್ರತಿ ಮಗುವಿಗೂ ಶಾಲೆ ಉಚಿತ.",
+    kn: "ನಿಟ್ಟೂರಿನ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ಹಾಸನ ತಾಲೂಕಿನ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ. ಇದು ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ನಿಟ್ಟೂರು ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಹಳ್ಳಿಗಳ ಮಕ್ಕಳು ಇಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ಓದುತ್ತಾರೆ, ಮತ್ತು ಪ್ರತಿ ಮಗುವಿಗೂ ಶಾಲೆ ಉಚಿತ.",
   },
   facts: {
     established: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
@@ -226,7 +226,7 @@ export const about = {
   values: [
     {
       en: "A full school day, 9:30 am to 4:30 pm, with the midday meal in the middle of it.",
-      kn: "ಬೆಳಿಗ್ಗೆ 9:30 ರಿಂದ ಸಂಜೆ 4:30 ರವರೆಗೆ ಪೂರ್ಣ ಶಾಲಾ ದಿನ, ನಡುವೆ ಮಧ್ಯಾಹ್ನದ ಊಟ.",
+      kn: "ಬೆಳಿಗ್ಗೆ 9:30ರಿಂದ ಸಂಜೆ 4:30ರವರೆಗೆ ಪೂರ್ಣ ಶಾಲಾ ದಿನ, ನಡುವೆ ಮಧ್ಯಾಹ್ನದ ಊಟ.",
     },
     {
       en: "A class register and attendance that parents can ask about at any time.",
@@ -267,7 +267,7 @@ export const admissions = {
     {
       title: { en: "Uniform", kn: "ಸಮವಸ್ತ್ರ" },
       body: {
-        en: "The school supplies uniform. Tell the office your child's size when you admit them.",
+        en: "The school supplies uniform. Tell the office your child's size at admission.",
         kn: "ಸಮವಸ್ತ್ರವನ್ನು ಶಾಲೆಯೇ ಒದಗಿಸುತ್ತದೆ. ಪ್ರವೇಶದ ಸಮಯದಲ್ಲಿ ಮಗುವಿನ ಅಳತೆಯನ್ನು ಕಚೇರಿಗೆ ತಿಳಿಸಿ.",
       },
     },
@@ -275,7 +275,7 @@ export const admissions = {
       title: { en: "Midday meal", kn: "ಮಧ್ಯಾಹ್ನದ ಊಟ" },
       body: {
         en: "A hot cooked meal is served every school day under PM Poshan, the national midday meal scheme.",
-        kn: "ರಾಷ್ಟ್ರೀಯ ಮಧ್ಯಾಹ್ನದ ಊಟ ಯೋಜನೆ ಪ್ರಧಾನಮಂತ್ರಿ ಪೋಷಣ್ ಅಡಿಯಲ್ಲಿ ಪ್ರತಿ ಶಾಲಾ ದಿನವೂ ಬಿಸಿ ಊಟ ನೀಡಲಾಗುತ್ತದೆ.",
+        kn: "ಪ್ರಧಾನಮಂತ್ರಿ ಪೋಷಣ್ ಎಂಬ ರಾಷ್ಟ್ರೀಯ ಮಧ್ಯಾಹ್ನದ ಊಟ ಯೋಜನೆಯಡಿ ಪ್ರತಿ ಶಾಲಾ ದಿನವೂ ಬಿಸಿ ಊಟ ನೀಡಲಾಗುತ್ತದೆ.",
       },
     },
   ],
@@ -408,8 +408,8 @@ export const achievementsPage = {
     kn: "ಶಾಲೆಯ ವರ್ಷವಾರು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶಗಳು. ಪ್ರತಿ ಅಂಕಿಅಂಶವೂ ಪರೀಕ್ಷೆಗೆ ಕುಳಿತು ಉತ್ತೀರ್ಣರಾದ ವಿದ್ಯಾರ್ಥಿಗಳ ಶೇಕಡಾವಾರು.",
   },
   note: {
-    en: "Results and marks are as the school published them. Sports and cultural achievements will be added when the school sends them.",
-    kn: "ಫಲಿತಾಂಶ ಮತ್ತು ಅಂಕಗಳು ಶಾಲೆ ಪ್ರಕಟಿಸಿದಂತೆ ಇವೆ. ಕ್ರೀಡಾ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಸಾಧನೆಗಳನ್ನು ಶಾಲೆ ಕಳುಹಿಸಿದ ನಂತರ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
+    en: "Results are as the school published them. Sports and cultural achievements will be added when the school sends them.",
+    kn: "ಫಲಿತಾಂಶಗಳು ಶಾಲೆ ಪ್ರಕಟಿಸಿದಂತೆ ಇವೆ. ಕ್ರೀಡಾ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಸಾಧನೆಗಳನ್ನು ಶಾಲೆ ಕಳುಹಿಸಿದ ನಂತರ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
   },
 };
 
