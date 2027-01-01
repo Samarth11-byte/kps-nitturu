@@ -3,10 +3,11 @@
 The public website for a Karnataka government school (KPSC). Static React app, no
 backend yet. Kannada and English, switchable in the header without a reload.
 
-**Everything on the site today is placeholder content.** The school name, address,
-phone number, email, DISE code, KSEAB index, timings, staff names, notices,
-achievements and photographs are all placeholders. Do not publish this with the
-square-bracket text still in it.
+The school's identity, address, phone, timings, KSEAB index, SSLC results and
+toppers are real and live. Still placeholder or sample: the email address, the
+DISE code, the notices, the staff list below the headmistress, most gallery
+frames, and the history and facilities text on About. Do not announce the site
+until those are replaced.
 
 ## Run it
 
@@ -47,17 +48,25 @@ values is the whole of the "swap in the real school" job.
 
 ## Before launch
 
-1. Replace every value in `config` (name, address, phone, email, codes,
-   established year, classes, medium, timings).
+1. Replace the remaining placeholders in `config`: the email address and the
+   DISE code. Confirm the office hours before adding a second timings line.
 2. Replace the sample notices in `notices` with real ones, and drop
    `sample: true` from them so the "Sample" tag disappears.
-3. Fill in `staff`, `achievements` and `galleryItems` with confirmed details and
-   real photographs (student photographs only with a parent's written
-   permission).
+3. Fill in `staff` and `galleryItems` with confirmed details and real
+   photographs (student photographs only with a parent's written permission).
+   The gallery already carries the one building photograph the school sent,
+   cropped above the students.
 4. Delete the preview banner (`ui.previewBanner`) from `Layout.tsx` and the
    footer once the details are real.
 5. Have a Kannada speaker read the Kannada copy. It was written for layout and
    tone, not by a native speaker.
+
+## Results data
+
+`sslcResults` in `src/content/site.ts` is the whole results table: one object per
+year. The home page and the achievements page both render it, so adding a year is
+one line. `toppers` works the same way. No breakdown (distinctions, first class,
+boys and girls) is rendered, by the school's own preference.
 
 ## Pass two (not built yet)
 
