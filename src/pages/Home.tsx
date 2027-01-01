@@ -20,16 +20,16 @@ export default function Home() {
     <>
       {/* 1. The school, full bleed */}
       <section className="bg-forest-950">
-        <div className="h-[320px] w-full overflow-hidden sm:h-[460px] lg:h-[560px]">
+        <div className="w-full overflow-hidden">
           <img
             src={asset("hero-building.webp")}
-            srcSet={`${asset("hero-building-640.webp")} 598w, ${asset("hero-building.webp")} 1194w`}
+            srcSet={`${asset("hero-building-640.webp")} 780w, ${asset("hero-building.webp")} 2230w`}
             sizes="100vw"
-            width={1194}
-            height={796}
+            width={1115}
+            height={274}
             alt={t(home.heroAlt)}
             fetchPriority="high"
-            className="h-full w-full object-cover object-[center_100%]"
+            className="block h-auto w-full"
           />
         </div>
         <div className="bg-forest-900">

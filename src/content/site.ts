@@ -37,7 +37,7 @@ export const config = {
   } as Localized,
   scheme: {
     en: "A Karnataka Public School (KPSC) under the Department of School Education",
-    kn: "ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಅಡಿಯಲ್ಲಿ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ (KPSC)",
+    kn: "ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಅಧೀನದಲ್ಲಿ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ (KPSC)",
   } as Localized,
   motto: {
     en: "Learning with character",
@@ -132,19 +132,19 @@ export const ui = {
 export const home = {
   heroAlt: {
     en: "The school building at Nitturu: a long green and white block with a corrugated roof, coconut palms behind it and the school's name painted along the front.",
-    kn: "ನಿಟ್ಟೂರಿನ ಶಾಲಾ ಕಟ್ಟಡ: ಹಸಿರು ಮತ್ತು ಬಿಳಿ ಬಣ್ಣದ ಉದ್ದವಾದ ಕಟ್ಟಡ, ಮೇಲೆ ಶೀಟಿನ ಛಾವಣಿ, ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು, ಮುಂಭಾಗದಲ್ಲಿ ಶಾಲೆಯ ಹೆಸರು ಬರೆಯಲಾಗಿದೆ.",
+    kn: "ನಿಟ್ಟೂರಿನ ಶಾಲಾ ಕಟ್ಟಡ: ಹಸಿರು ಮತ್ತು ಬಿಳಿ ಬಣ್ಣದ ಉದ್ದವಾದ ಕಟ್ಟಡ, ಮೇಲೆ ತಗಡಿನ ಛಾವಣಿ, ಹಿಂದೆ ತೆಂಗಿನ ಮರಗಳು, ಮುಂಭಾಗದಲ್ಲಿ ಶಾಲೆಯ ಹೆಸರು ಬರೆಯಲಾಗಿದೆ.",
   },
   plateEyebrow: { en: "Karnataka Public School · Hassan taluk", kn: "ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ · ಹಾಸನ ತಾಲೂಕು" },
   headline: {
     en: "Five 100% SSLC results in ten years.",
-    kn: "ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಐದು ಬಾರಿ ಶೇ. 100ರ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶ.",
+    kn: "ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಐದು ಬಾರಿ ಶೇ. 100ರಷ್ಟು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶ.",
   },
   headlineSub: {
     en: "A government high school for Classes 8 to 10 in Nitturu, Hassan taluk. Education here is free: textbooks, uniform and a hot midday meal. The results are a record you can check year by year.",
-    kn: "ನಿಟ್ಟೂರಿನ 8ರಿಂದ 10ನೇ ತರಗತಿಗಳ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ, ಹಾಸನ ತಾಲೂಕು. ಇಲ್ಲಿ ಶಿಕ್ಷಣ ಉಚಿತ: ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಬಿಸಿ ಮಧ್ಯಾಹ್ನದ ಊಟ. ಫಲಿತಾಂಶವನ್ನು ವರ್ಷವಾರು ಪರಿಶೀಲಿಸಬಹುದು.",
+    kn: "ಇದು ಹಾಸನ ತಾಲೂಕಿನ ನಿಟ್ಟೂರಿನಲ್ಲಿರುವ 8ರಿಂದ 10ನೇ ತರಗತಿಗಳ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ. ಇಲ್ಲಿ ಶಿಕ್ಷಣ ಉಚಿತ: ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಬಿಸಿ ಮಧ್ಯಾಹ್ನದ ಊಟ. ಫಲಿತಾಂಶವನ್ನು ವರ್ಷವಾರು ಪರಿಶೀಲಿಸಬಹುದು.",
   },
-  ctaPrimary: { en: "How to admit your child", kn: "ಮಗುವನ್ನು ಸೇರಿಸುವ ಬಗೆ" },
-  ctaSecondary: { en: "See the results", kn: "ಫಲಿತಾಂಶ ನೋಡಿ" },
+  ctaPrimary: { en: "How to admit your child", kn: "ಮಗುವನ್ನು ಸೇರಿಸುವುದು ಹೇಗೆ" },
+  ctaSecondary: { en: "See the results", kn: "ಫಲಿತಾಂಶಗಳನ್ನು ನೋಡಿ" },
   factsLabel: { en: "At a glance", kn: "ಒಂದು ನೋಟದಲ್ಲಿ" },
   factEstablished: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
   factClasses: { en: "Classes", kn: "ತರಗತಿಗಳು" },
@@ -187,7 +187,7 @@ export const resultsSection = {
   },
   title: {
     en: "Every student who sat the SSLC in 2025-26 passed.",
-    kn: "2025-26ರಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಪರೀಕ್ಷೆಗೆ ಕುಳಿತ ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಯೂ ಉತ್ತೀರ್ಣ.",
+    kn: "2025-26ರಲ್ಲಿ ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಪರೀಕ್ಷೆಗೆ ಹಾಜರಾದ ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಯೂ ಉತ್ತೀರ್ಣರಾದರು.",
   },
   lead: {
     en: "That is the fifth 100% year in the last ten.",
@@ -196,7 +196,7 @@ export const resultsSection = {
   stripLabel: { en: "Pass percentage, year by year", kn: "ವರ್ಷವಾರು ಉತ್ತೀರ್ಣ ಶೇಕಡಾವಾರು" },
   note: {
     en: "Results as published by the school. Percentages are of students who appeared for the examination.",
-    kn: "ಶಾಲೆ ಪ್ರಕಟಿಸಿದ ಫಲಿತಾಂಶಗಳು. ಶೇಕಡಾವಾರುಗಳು ಪರೀಕ್ಷೆಗೆ ಕುಳಿತ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ.",
+    kn: "ಫಲಿತಾಂಶಗಳು ಶಾಲೆ ಪ್ರಕಟಿಸಿದಂತೆ ಇವೆ. ಶೇಕಡಾವಾರುಗಳು ಪರೀಕ್ಷೆಗೆ ಹಾಜರಾದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ.",
   },
 };
 
@@ -208,7 +208,7 @@ export const about = {
   title: { en: "About the school", kn: "ಶಾಲೆಯ ಬಗ್ಗೆ" },
   intro: {
     en: "Karnataka Public School, Nitturu is a government high school in Hassan taluk, run by the Department of School Education under the Karnataka Public School scheme. Children from Nitturu and the villages around it study here in Classes 8 to 10, and the school is free for every one of them.",
-    kn: "ನಿಟ್ಟೂರಿನ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ಹಾಸನ ತಾಲೂಕಿನ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ. ಇದು ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ನಿಟ್ಟೂರು ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಹಳ್ಳಿಗಳ ಮಕ್ಕಳು ಇಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ಓದುತ್ತಾರೆ, ಮತ್ತು ಪ್ರತಿ ಮಗುವಿಗೂ ಶಾಲೆ ಉಚಿತ.",
+    kn: "ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್, ನಿಟ್ಟೂರು ಹಾಸನ ತಾಲೂಕಿನ ಸರ್ಕಾರಿ ಪ್ರೌಢಶಾಲೆ. ಇದು ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲಾಖೆಯ ಕರ್ನಾಟಕ ಪಬ್ಲಿಕ್ ಸ್ಕೂಲ್ ಯೋಜನೆಯ ಅಡಿಯಲ್ಲಿ ನಡೆಯುತ್ತದೆ. ನಿಟ್ಟೂರು ಮತ್ತು ಸುತ್ತಮುತ್ತಲಿನ ಹಳ್ಳಿಗಳ ಮಕ್ಕಳು ಇಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ಓದುತ್ತಾರೆ, ಮತ್ತು ಪ್ರತಿ ಮಗುವಿಗೂ ಶಾಲೆ ಉಚಿತ.",
   },
   facts: {
     established: { en: "Established", kn: "ಸ್ಥಾಪನೆ" },
@@ -238,7 +238,7 @@ export const about = {
     },
     {
       en: "Meetings with parents each term, and a headmistress who will take your call.",
-      kn: "ಪ್ರತಿ ಅವಧಿಗೆ ಪೋಷಕರ ಸಭೆ, ಮತ್ತು ನಿಮ್ಮ ಕರೆ ಸ್ವೀಕರಿಸುವ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ.",
+      kn: "ಪ್ರತಿ ಅವಧಿಯಲ್ಲೂ ಪೋಷಕರ ಸಭೆ, ಮತ್ತು ನಿಮ್ಮ ಕರೆ ಸ್ವೀಕರಿಸುವ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿ.",
     },
   ] as Localized[],
 };
@@ -253,7 +253,7 @@ export const admissions = {
   },
   classesLine: {
     en: "The school teaches Classes 8 to 10.",
-    kn: "ಶಾಲೆಯಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ಬೋಧನೆ ಇರುತ್ತದೆ.",
+    kn: "ಶಾಲೆಯಲ್ಲಿ 8ರಿಂದ 10ನೇ ತರಗತಿಯವರೆಗೆ ತರಗತಿಗಳು ನಡೆಯುತ್ತವೆ.",
   },
   freeTitle: { en: "What the school provides free", kn: "ಶಾಲೆ ಉಚಿತವಾಗಿ ನೀಡುವುದು" },
   free: [
@@ -304,14 +304,14 @@ export const admissions = {
       },
     },
     {
-      title: { en: "The office fills the admission register", kn: "ಕಚೇರಿ ಪ್ರವೇಶ ನೋಂದಣಿ ಭರ್ತಿ ಮಾಡುತ್ತದೆ" },
+      title: { en: "The office fills the admission register", kn: "ಕಚೇರಿ ಪ್ರವೇಶ ನೋಂದಣಿ ಪುಸ್ತಕ ಭರ್ತಿ ಮಾಡುತ್ತದೆ" },
       body: {
         en: "A teacher or the headmistress writes the child's details and gives you a receipt for the documents.",
-        kn: "ಶಿಕ್ಷಕರು ಅಥವಾ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಮಗುವಿನ ವಿವರಗಳನ್ನು ಬರೆದು ದಾಖಲೆಗಳ ರಸೀದಿ ನೀಡುತ್ತಾರೆ.",
+        kn: "ಶಿಕ್ಷಕರು ಅಥವಾ ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಮಗುವಿನ ವಿವರಗಳನ್ನು ಬರೆದು ದಾಖಲೆಗಳ ಸ್ವೀಕೃತಿ ಚೀಟಿ ನೀಡುತ್ತಾರೆ.",
       },
     },
     {
-      title: { en: "The child starts class", kn: "ಮಗು ತರಗತಿ ಆರಂಭಿಸುತ್ತದೆ" },
+      title: { en: "The child starts class", kn: "ಮಗು ತರಗತಿಗೆ ಸೇರುತ್ತದೆ" },
       body: {
         en: "Textbooks and uniform are handed over, and the child is taken to the class on the same day or the next working day.",
         kn: "ಪಠ್ಯಪುಸ್ತಕ ಮತ್ತು ಸಮವಸ್ತ್ರ ನೀಡಿ, ಅದೇ ದಿನ ಅಥವಾ ಮುಂದಿನ ಕೆಲಸದ ದಿನ ಮಗುವನ್ನು ತರಗತಿಗೆ ಕರೆದೊಯ್ಯಲಾಗುತ್ತದೆ.",
@@ -321,10 +321,10 @@ export const admissions = {
   questionsTitle: { en: "Questions parents ask", kn: "ಪೋಷಕರು ಕೇಳುವ ಪ್ರಶ್ನೆಗಳು" },
   faq: [
     {
-      q: { en: "Is there any fee at all?", kn: "ಏನಾದರೂ ಶುಲ್ಕ ಇದೆಯೇ?" },
+      q: { en: "Is there any fee at all?", kn: "ಯಾವುದಾದರೂ ಶುಲ್ಕ ಇದೆಯೇ?" },
       a: {
         en: "No. Government schools do not charge admission or tuition fees. Textbooks, uniform and the midday meal are free.",
-        kn: "ಇಲ್ಲ. ಸರ್ಕಾರಿ ಶಾಲೆಗಳು ಪ್ರವೇಶ ಅಥವಾ ಬೋಧನಾ ಶುಲ್ಕ ವಿಧಿಸುವುದಿಲ್ಲ. ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಮಧ್ಯಾಹ್ನದ ಊಟ ಉಚಿತ.",
+        kn: "ಇಲ್ಲ. ಸರ್ಕಾರಿ ಶಾಲೆಗಳು ಪ್ರವೇಶ ಶುಲ್ಕ ಅಥವಾ ಬೋಧನಾ ಶುಲ್ಕ ವಿಧಿಸುವುದಿಲ್ಲ. ಪಠ್ಯಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ಮಧ್ಯಾಹ್ನದ ಊಟ ಉಚಿತ.",
       },
     },
     {
@@ -338,7 +338,7 @@ export const admissions = {
       q: { en: "My child studied in a private school. Will that be a problem?", kn: "ನನ್ನ ಮಗು ಖಾಸಗಿ ಶಾಲೆಯಲ್ಲಿ ಓದಿದೆ. ಅದು ತೊಂದರೆಯೇ?" },
       a: {
         en: "No. Bring the Transfer Certificate and the last marks card, and the child joins the matching class.",
-        kn: "ಇಲ್ಲ. ವರ್ಗಾವಣೆ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಕೊನೆಯ ಅಂಕಪಟ್ಟಿ ತನ್ನಿ, ಮಗುವನ್ನು ಸರಿಯಾದ ತರಗತಿಗೆ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
+        kn: "ಇಲ್ಲ. ವರ್ಗಾವಣೆ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಕೊನೆಯ ಅಂಕಪಟ್ಟಿ ತನ್ನಿ, ಮಗುವನ್ನು ಸೂಕ್ತ ತರಗತಿಗೆ ಸೇರಿಸಲಾಗುತ್ತದೆ.",
       },
     },
     {
@@ -405,7 +405,7 @@ export const achievementsPage = {
   title: { en: "Achievements", kn: "ಸಾಧನೆಗಳು" },
   intro: {
     en: "The school's SSLC results, year by year. Each figure is the percentage of students who appeared for the examination and passed.",
-    kn: "ಶಾಲೆಯ ವರ್ಷವಾರು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶಗಳು. ಪ್ರತಿ ಅಂಕಿಅಂಶವೂ ಪರೀಕ್ಷೆಗೆ ಕುಳಿತು ಉತ್ತೀರ್ಣರಾದ ವಿದ್ಯಾರ್ಥಿಗಳ ಶೇಕಡಾವಾರು.",
+    kn: "ಶಾಲೆಯ ವರ್ಷವಾರು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶಗಳು. ಪ್ರತಿ ಅಂಕಿಅಂಶವೂ ಪರೀಕ್ಷೆಗೆ ಹಾಜರಾದ ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ ಉತ್ತೀರ್ಣರಾದವರ ಶೇಕಡಾವಾರು ಆಗಿದೆ.",
   },
   note: {
     en: "Results are as the school published them. Sports and cultural achievements will be added when the school sends them.",
@@ -419,7 +419,7 @@ export const galleryPage = {
   title: { en: "Gallery", kn: "ಚಿತ್ರಗಳು" },
   intro: {
     en: "Photographs of the school, the classrooms and school events.",
-    kn: "ಶಾಲೆ, ತರಗತಿ ಕೊಠಡಿಗಳು ಮತ್ತು ಶಾಲಾ ಕಾರ್ಯಕ್ರಮಗಳ ಭಾವಚಿತ್ರಗಳು.",
+    kn: "ಶಾಲೆಯ, ತರಗತಿ ಕೊಠಡಿಗಳ ಮತ್ತು ಶಾಲಾ ಕಾರ್ಯಕ್ರಮಗಳ ಭಾವಚಿತ್ರಗಳು.",
   },
   note: {
     en: "Photographs of students are not published without written permission from a parent.",
@@ -455,6 +455,6 @@ export const contactPage = {
   visitTitle: { en: "Visiting the school", kn: "ಶಾಲೆಗೆ ಭೇಟಿ" },
   visitBody: {
     en: "Come to the office first. The headmistress or a teacher will take you to the class you want to see. Visitors are asked to sign the register at the gate.",
-    kn: "ಮೊದಲು ಕಚೇರಿಗೆ ಬನ್ನಿ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಅಥವಾ ಶಿಕ್ಷಕರು ನೀವು ನೋಡಲು ಬಯಸುವ ತರಗತಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಾರೆ. ಬಾಗಿಲಿನಲ್ಲಿ ಸಂದರ್ಶಕರ ದಾಖಲೆಗೆ ಸಹಿ ಹಾಕಬೇಕು.",
+    kn: "ಮೊದಲು ಕಚೇರಿಗೆ ಬನ್ನಿ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಅಥವಾ ಶಿಕ್ಷಕರು ನೀವು ನೋಡಲು ಬಯಸುವ ತರಗತಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಾರೆ. ಸಂದರ್ಶಕರು ಬಾಗಿಲಿನಲ್ಲಿರುವ ದಾಖಲೆ ಪುಸ್ತಕಕ್ಕೆ ಸಹಿ ಹಾಕಬೇಕು.",
   },
 };
