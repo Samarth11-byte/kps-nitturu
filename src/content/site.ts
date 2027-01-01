@@ -484,8 +484,8 @@ export const notices: Notice[] = [
 export const achievementsPage = {
   title: { en: "Achievements", kn: "ಸಾಧನೆಗಳು" },
   intro: {
-    en: "The school's SSLC results, year by year, and the students who topped each year. Results are given as the percentage of students who appeared and passed.",
-    kn: "ಶಾಲೆಯ ವರ್ಷವಾರು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶಗಳು, ಮತ್ತು ಪ್ರತಿ ವರ್ಷ ಅಗ್ರಸ್ಥಾನ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿಗಳು. ಪರೀಕ್ಷೆಗೆ ಕುಳಿತು ಉತ್ತೀರ್ಣರಾದ ವಿದ್ಯಾರ್ಥಿಗಳ ಶೇಕಡಾವಾರು ಇಲ್ಲಿ ನೀಡಲಾಗಿದೆ.",
+    en: "The school's SSLC results, year by year. Each figure is the percentage of students who appeared for the examination and passed.",
+    kn: "ಶಾಲೆಯ ವರ್ಷವಾರು ಎಸ್‌ಎಸ್‌ಎಲ್‌ಸಿ ಫಲಿತಾಂಶಗಳು. ಪ್ರತಿ ಅಂಕಿಅಂಶವೂ ಪರೀಕ್ಷೆಗೆ ಕುಳಿತು ಉತ್ತೀರ್ಣರಾದ ವಿದ್ಯಾರ್ಥಿಗಳ ಶೇಕಡಾವಾರು.",
   },
   note: {
     en: "Results and marks are as the school published them. Sports and cultural achievements will be added when the school sends them.",
