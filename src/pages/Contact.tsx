@@ -22,14 +22,22 @@ export default function Contact() {
         eyebrow={t(config.department)}
       />
 
-      <section className="wrap grid gap-12 py-12 md:py-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+      <section className="wrap band grid gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
         <div>
-          <dl className="divide-y divide-forest-900/10 border-y border-forest-900/10">
-            <div className="py-5">
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-soft">
+          <p className="eyebrow">{t(contactPage.phoneTitle)}</p>
+          <a
+            href={`tel:${config.phone}`}
+            className="num mt-3 block w-fit font-serif text-[clamp(2rem,4.2vw,2.9rem)] leading-none tracking-[-0.01em] text-forest-900 underline decoration-forest-900/20 decoration-1 underline-offset-[10px] transition-colors hover:decoration-forest-900/60"
+          >
+            {config.phone}
+          </a>
+
+          <dl className="mt-12 border-t border-forest-900/15">
+            <div className="grid gap-1 border-b border-forest-900/12 py-5 sm:grid-cols-[9rem_1fr] sm:gap-6">
+              <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-soft sm:pt-1.5">
                 {t(contactPage.addressTitle)}
               </dt>
-              <dd className="mt-2 text-[15px] leading-7 text-ink">
+              <dd className="text-[14.5px] leading-[1.8] text-ink">
                 {config.address.en.map((line, index) => (
                   <span key={line} className="block">
                     {t({ en: line, kn: config.address.kn[index] })}
@@ -38,41 +46,30 @@ export default function Contact() {
               </dd>
             </div>
 
-            <div className="py-5">
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-soft">
-                {t(contactPage.phoneTitle)}
-              </dt>
-              <dd className="mt-2 text-[15px] leading-7 text-ink">
-                <a href={`tel:${config.phone}`} className="link-underline text-[15px]">
-                  {config.phone}
-                </a>
-              </dd>
-            </div>
-
-            <div className="py-5">
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-soft">
+            <div className="grid gap-1 border-b border-forest-900/12 py-5 sm:grid-cols-[9rem_1fr] sm:gap-6">
+              <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-soft sm:pt-1.5">
                 {t(contactPage.timingsTitle)}
               </dt>
-              <dd className="mt-2 space-y-2 text-[15px] leading-7 text-ink">
-                <span className="block">
-                  <span className="text-ink-soft">{t(contactPage.classTimingsLabel)}: </span>
-                  {t(config.classTimings)}
-                </span>
+              <dd className="text-[14.5px] leading-[1.8] text-ink">
+                <span className="text-ink-soft">{t(contactPage.classTimingsLabel)}: </span>
+                <span className="num">{t(config.classTimings)}</span>
               </dd>
             </div>
           </dl>
 
-          <div className="mt-8">
-            <a href={`tel:${config.phone}`} className="btn btn-primary w-full sm:w-auto">
-              {t(contactPage.phoneTitle)} {config.phone}
-            </a>
-          </div>
+          <a href={`tel:${config.phone}`} className="btn btn-primary mt-9 w-full sm:w-auto">
+            {t(contactPage.phoneTitle)} {config.phone}
+          </a>
         </div>
 
-        <div className="border-l-2 border-forest-900/20 pl-5 lg:pl-8">
-          <h2 className="font-serif text-[1.2rem] text-forest-900">{t(contactPage.visitTitle)}</h2>
-          <p className="mt-2 text-[14.5px] leading-7 text-ink-soft">{t(contactPage.visitBody)}</p>
-        </div>
+        <aside className="self-start border-t-2 border-clay-600/40 bg-cream-100 px-6 py-7 sm:px-8">
+          <h2 className="font-serif text-[1.2rem] leading-snug text-forest-900">
+            {t(contactPage.visitTitle)}
+          </h2>
+          <p className="mt-3 max-w-[46ch] text-[14px] leading-[1.85] text-ink-soft">
+            {t(contactPage.visitBody)}
+          </p>
+        </aside>
       </section>
     </>
   );

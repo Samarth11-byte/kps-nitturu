@@ -6,7 +6,7 @@ import { useDocumentTitle } from "../lib/useDocumentTitle";
 import { ResultsBand } from "../components/ResultsBand";
 
 export default function Home() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   useDocumentTitle(t(ui.nav.home));
 
   const facts = [
@@ -33,29 +33,48 @@ export default function Home() {
           />
         </div>
         <div className="bg-forest-900">
-          <div className="wrap py-5 sm:py-6">
-            <p className="text-[9.5px] font-semibold uppercase tracking-[0.2em] text-sage-300 sm:text-[10px]">
-              {t(home.plateEyebrow)}
-            </p>
-            <p lang="kn" className="mt-2 text-[1.15rem] leading-snug text-cream-50 sm:text-[1.4rem]">
-              {config.nameKannada}
-            </p>
-            <p className="mt-1 font-serif text-[0.95rem] text-cream-200/85 sm:text-[1.05rem]">
-              {config.nameEnglish}
-            </p>
+          <div className="wrap flex flex-col gap-4 py-5 sm:flex-row sm:items-end sm:justify-between sm:py-6">
+            <div>
+              <p className="text-[9.5px] font-semibold uppercase tracking-[0.22em] text-sage-300 sm:text-[10px]">
+                {t(home.plateEyebrow)}
+              </p>
+              <p
+                lang="kn"
+                className="mt-2.5 text-[1.2rem] leading-snug text-cream-50 sm:text-[1.45rem]"
+              >
+                {config.nameKannada}
+              </p>
+              <p className="mt-1 font-serif text-[0.95rem] tracking-[0.01em] text-cream-200/85 sm:text-[1.05rem]">
+                {config.nameEnglish}
+              </p>
+            </div>
+            <div className="hidden shrink-0 border-l border-cream-100/15 pl-6 sm:block">
+              <p className="text-[9.5px] uppercase tracking-[0.2em] text-cream-200/55">
+                {t(home.factEstablished)}
+              </p>
+              <p className="num mt-1.5 font-serif text-[1.1rem] text-cream-50">
+                {t(config.established)}
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 2. The headline */}
       <section className="border-b border-forest-900/10 bg-cream-100">
-        <div className="wrap pb-12 pt-8 sm:pb-16 sm:pt-10">
-          <h1 className="max-w-[19ch] text-[2.1rem] leading-[1.06] tracking-[-0.01em] sm:text-[3rem] lg:text-[3.85rem]">
+        <div className="wrap pb-14 pt-12 sm:pb-16 sm:pt-16">
+          <h1
+            className={`max-w-[19ch] leading-[1.02] ${
+              lang === "kn"
+                ? "text-[clamp(1.8rem,4.1vw,3.15rem)]"
+                : "text-[clamp(2.15rem,5vw,3.9rem)]"
+            }`}
+          >
             {t(home.headline)}
           </h1>
 
-          <div className="mt-7 grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-12">
-            <p className="max-w-2xl text-[15px] leading-7 text-ink-soft sm:text-[16.5px] sm:leading-8">
+          <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end lg:gap-14">
+            <p className="max-w-[54ch] text-[15px] leading-[1.85] text-ink-soft sm:text-[16.5px]">
               {t(home.headlineSub)}
             </p>
             <div className="flex flex-col gap-3 sm:flex-row">
@@ -68,13 +87,20 @@ export default function Home() {
             </div>
           </div>
 
-          <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-forest-900/15 pt-6 sm:grid-cols-4 sm:gap-x-0 sm:divide-x sm:divide-forest-900/12">
+          <dl className="mt-12 grid grid-cols-2 gap-y-7 border-t border-forest-900/15 pt-7 sm:grid-cols-4 sm:gap-y-0">
             {facts.map((fact, index) => (
-              <div key={index} className={index === 0 ? "sm:pr-6" : "sm:px-6 sm:last:pr-0"}>
-                <dt className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-ink-soft">
+              <div
+                key={index}
+                className={
+                  index === 0
+                    ? "sm:pr-6"
+                    : "sm:border-l sm:border-forest-900/12 sm:pl-6 sm:pr-6 sm:last:pr-0"
+                }
+              >
+                <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-soft">
                   {t(fact.label)}
                 </dt>
-                <dd className="mt-1.5 font-serif text-[15px] leading-snug text-forest-900 sm:text-[16.5px]">
+                <dd className="mt-2 font-serif text-[15px] leading-snug text-forest-900 sm:text-[16.5px]">
                   {t(fact.value)}
                 </dd>
               </div>
@@ -88,18 +114,19 @@ export default function Home() {
 
       {/* 4. Head teacher, narrow column */}
       <section className="bg-cream-50">
-        <div className="wrap py-14 md:py-20">
-          <div className="max-w-2xl lg:ml-16">
+        <div className="wrap band">
+          <div className="max-w-[34rem] lg:ml-16">
             <p className="eyebrow">{t(home.messageEyebrow)}</p>
-            <blockquote className="mt-5">
-              <p className="font-serif text-[1.22rem] leading-[1.6] text-forest-900 sm:text-[1.55rem]">
+            <blockquote className="mt-6">
+              <p className="font-serif text-[1.25rem] leading-[1.6] text-forest-900 sm:text-[1.5rem]">
                 {t(home.messageBody)}
               </p>
-              <footer className="mt-5 text-[11px] uppercase tracking-[0.12em] text-ink-soft">
+              <footer className="mt-6 flex max-w-[26rem] items-start gap-3 text-[10.5px] uppercase leading-[1.7] tracking-[0.16em] text-ink-soft">
+                <span aria-hidden="true" className="mt-[0.6em] h-px w-6 shrink-0 bg-clay-600/45" />
                 {t(home.messageAttribution)}
               </footer>
             </blockquote>
-            <Link to="/about" className="link-underline mt-7 text-[13.5px]">
+            <Link to="/about" className="link-underline mt-8 text-[13px]">
               {t(home.messageLink)} <span aria-hidden="true">&rarr;</span>
             </Link>
           </div>
@@ -107,14 +134,14 @@ export default function Home() {
       </section>
 
       {/* 7. Admissions */}
-      <section className="border-y border-forest-900/15 bg-cream-200/50">
-        <div className="wrap grid gap-8 py-12 md:grid-cols-[1.25fr_0.75fr] md:items-center md:py-16">
+      <section className="border-y border-forest-900/12 bg-cream-100">
+        <div className="wrap grid gap-8 py-12 md:grid-cols-[1.3fr_0.7fr] md:items-end md:py-16">
           <div>
             <p className="eyebrow">{t(home.freeBandEyebrow)}</p>
-            <h2 className="mt-3 font-serif text-[1.7rem] leading-tight text-forest-900 sm:text-[2.15rem]">
+            <h2 className="mt-4 max-w-[24ch] text-[clamp(1.55rem,2.8vw,2.25rem)] leading-[1.12]">
               {t(home.freeBandTitle)}
             </h2>
-            <p className="mt-4 max-w-xl text-[14.5px] leading-7 text-ink-soft">
+            <p className="mt-5 max-w-[56ch] text-[14.5px] leading-[1.8] text-ink-soft">
               {t(home.freeBandBody)}
             </p>
           </div>
@@ -128,26 +155,26 @@ export default function Home() {
 
       {/* 8. Contact strip */}
       <section aria-labelledby="visit" className="bg-cream-50">
-        <div className="wrap grid gap-10 py-12 md:py-16 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
+        <div className="wrap band grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-20">
           <div>
             <p className="eyebrow">{t(home.contactEyebrow)}</p>
-            <h2 id="visit" className="mt-3 text-[1.5rem] sm:text-[1.85rem]">
+            <h2 id="visit" className="mt-4 text-[clamp(1.5rem,2.4vw,1.95rem)] leading-[1.15]">
               {t(home.contactTitle)}
             </h2>
-            <p className="mt-4 max-w-md text-[14.5px] leading-7 text-ink-soft">
+            <p className="mt-5 max-w-[46ch] text-[14.5px] leading-[1.8] text-ink-soft">
               {t(home.contactNote)}
             </p>
-            <Link to="/contact" className="link-underline mt-6 text-[13.5px]">
+            <Link to="/contact" className="link-underline mt-7 text-[13px]">
               {t(ui.nav.contact)} <span aria-hidden="true">&rarr;</span>
             </Link>
           </div>
 
-          <dl className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
+          <dl className="grid gap-x-10 gap-y-7 border-t border-forest-900/15 pt-7 sm:grid-cols-2">
             <div className="sm:col-span-2">
-              <dt className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-ink-soft">
+              <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-soft">
                 {t(contactPage.addressTitle)}
               </dt>
-              <dd className="mt-2 text-[14.5px] leading-7 text-ink">
+              <dd className="mt-2 text-[14.5px] leading-[1.8] text-ink">
                 {config.address.en.map((line, index) => (
                   <span key={line} className="block">
                     {t({ en: line, kn: config.address.kn[index] })}
@@ -155,11 +182,13 @@ export default function Home() {
                 ))}
               </dd>
             </div>
-            <div>
-              <dt className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-ink-soft">
+            <div className="border-t border-forest-900/10 pt-6 sm:col-span-2">
+              <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-soft">
                 {t(contactPage.classTimingsLabel)}
               </dt>
-              <dd className="mt-2 text-[14.5px] leading-7 text-ink">{t(config.classTimings)}</dd>
+              <dd className="num mt-2 text-[14.5px] leading-[1.8] text-ink">
+                {t(config.classTimings)}
+              </dd>
             </div>
           </dl>
         </div>

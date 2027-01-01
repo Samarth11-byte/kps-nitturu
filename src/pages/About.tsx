@@ -7,24 +7,33 @@ export default function About() {
   const { t } = useLanguage();
   useDocumentTitle(t(about.title));
 
+  const facts = [
+    { label: about.facts.established, value: config.established },
+    { label: about.facts.classes, value: config.classes },
+    { label: about.facts.medium, value: config.medium },
+    { label: about.facts.hours, value: config.classTimings },
+    { label: about.facts.code, value: { en: config.kseabCode, kn: config.kseabCode } },
+  ];
+
   return (
     <>
       <PageHeader title={t(about.title)} intro={t(about.intro)} eyebrow={t(config.department)} />
 
       <section className="border-b border-forest-900/10 bg-cream-50">
-        <dl className="wrap grid grid-cols-2 gap-x-6 gap-y-6 py-8 sm:grid-cols-3 sm:gap-x-0 sm:divide-x sm:divide-forest-900/12 lg:grid-cols-5">
-          {[
-            { label: about.facts.established, value: config.established },
-            { label: about.facts.classes, value: config.classes },
-            { label: about.facts.medium, value: config.medium },
-            { label: about.facts.hours, value: config.classTimings },
-            { label: about.facts.code, value: { en: config.kseabCode, kn: config.kseabCode } },
-          ].map((fact, index) => (
-            <div key={index} className={index === 0 ? "sm:pr-6" : "sm:px-6 sm:last:pr-0"}>
-              <dt className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-ink-soft">
+        <dl className="wrap grid grid-cols-2 gap-y-7 py-9 sm:grid-cols-3 lg:grid-cols-5 lg:gap-y-0">
+          {facts.map((fact, index) => (
+            <div
+              key={index}
+              className={
+                index === 0
+                  ? "lg:pr-6"
+                  : "lg:border-l lg:border-forest-900/12 lg:pl-6 lg:pr-6 lg:last:pr-0"
+              }
+            >
+              <dt className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-soft">
                 {t(fact.label)}
               </dt>
-              <dd className="mt-1.5 font-serif text-[15px] leading-snug text-forest-900">
+              <dd className="mt-2 font-serif text-[15px] leading-snug text-forest-900">
                 {t(fact.value)}
               </dd>
             </div>
@@ -32,27 +41,30 @@ export default function About() {
         </dl>
       </section>
 
-      <section className="wrap grid gap-12 py-12 md:py-16 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
+      <section className="wrap grid gap-14 py-14 md:py-20 lg:grid-cols-[1.35fr_1fr] lg:gap-20">
         <div>
           <SectionTitle title={t(about.valuesTitle)} />
-          <ul className="mt-6 divide-y divide-forest-900/10 border-y border-forest-900/10">
+          <ul className="mt-8 border-t border-forest-900/12">
             {about.values.map((value, index) => (
-              <li key={index} className="flex gap-5 py-5">
-                <span className="mt-1 font-serif text-[13px] text-clay-700">
+              <li
+                key={index}
+                className="grid grid-cols-[2.5rem_1fr] gap-x-5 border-b border-forest-900/12 py-6"
+              >
+                <span className="num pt-1 text-[11.5px] tracking-[0.08em] text-clay-700">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <p className="text-[14.5px] leading-7 text-ink">{t(value)}</p>
+                <p className="max-w-[58ch] text-[14.5px] leading-[1.85] text-ink">{t(value)}</p>
               </li>
             ))}
           </ul>
         </div>
 
         <aside>
-          <div className="border border-forest-900/15 bg-cream-100 p-6 sm:p-7">
+          <div className="border-t-2 border-clay-600/40 bg-cream-100 px-6 py-7 sm:px-8">
             <h2 className="font-serif text-[1.15rem] leading-snug text-forest-900">
               {t(about.visionTitle)}
             </h2>
-            <p className="mt-3 text-[14px] leading-7 text-ink-soft">{t(about.visionBody)}</p>
+            <p className="mt-3 text-[13.5px] leading-[1.85] text-ink-soft">{t(about.visionBody)}</p>
           </div>
         </aside>
       </section>

@@ -22,13 +22,13 @@ export function LanguageToggle() {
   const { lang, setLang, t } = useLanguage();
 
   const base =
-    "px-2.5 py-1 text-[12px] font-medium transition-colors sm:px-3 sm:text-[13px]";
+    "px-2.5 py-1.5 text-[11.5px] font-medium tracking-[0.01em] transition-colors sm:px-3.5 sm:text-[12.5px]";
 
   return (
     <div
       role="group"
       aria-label={t(ui.languageLabel)}
-      className="flex items-center rounded-[2px] border border-forest-900/25"
+      className="flex items-center rounded-[2px] border border-forest-900/20"
     >
       <button
         type="button"
@@ -72,29 +72,29 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-forest-900/15 bg-cream-50/95 backdrop-blur-sm">
-      <div className="wrap flex h-[66px] items-center justify-between gap-3 xl:h-[78px]">
+      <div className="wrap flex h-[68px] items-center justify-between gap-3 xl:h-[80px]">
         <Link to="/" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
           <Crest className="h-9 w-9 shrink-0 sm:h-10 sm:w-10" />
           <span className="min-w-0">
-            <span className="line-clamp-2 font-serif text-[13.5px] leading-[1.2] text-forest-900 sm:line-clamp-1 sm:text-[17px]">
+            <span className="line-clamp-2 font-serif text-[13.5px] leading-[1.2] tracking-[-0.01em] text-forest-900 sm:line-clamp-1 sm:text-[17.5px]">
               {t(config.name)}
             </span>
-            <span className="mt-0.5 hidden truncate text-[10px] uppercase tracking-[0.14em] text-ink-soft sm:block sm:text-[10.5px]">
+            <span className="mt-1 hidden truncate text-[9.5px] uppercase tracking-[0.19em] text-ink-soft sm:block sm:text-[10px]">
               {t(config.departmentShort)}
             </span>
           </span>
         </Link>
 
-        <nav aria-label={t(ui.menu)} className="hidden items-center gap-5 xl:flex">
+        <nav aria-label={t(ui.menu)} className="hidden items-center gap-6 xl:flex">
           {navItems.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
               end={item.to === "/"}
               className={({ isActive }) =>
-                `relative py-1.5 text-[13px] font-medium transition-colors ${
+                `relative py-1 text-[12.5px] font-medium tracking-[0.01em] transition-colors ${
                   isActive
-                    ? "text-forest-900 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:bg-forest-900"
+                    ? "text-forest-900 after:absolute after:inset-x-0 after:-bottom-1 after:h-px after:bg-forest-900/70"
                     : "text-ink-soft hover:text-forest-900"
                 }`
               }

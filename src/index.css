@@ -48,9 +48,15 @@
   h4 {
     font-family: var(--font-serif);
     color: var(--color-forest-900);
-    font-weight: 600;
+    font-weight: 500;
     line-height: 1.15;
+    letter-spacing: -0.012em;
     text-wrap: balance;
+  }
+
+  /* Large display headings carry a touch more negative tracking. */
+  h1 {
+    letter-spacing: -0.022em;
   }
 
   p {
@@ -97,7 +103,7 @@
 @layer components {
   .wrap {
     width: 100%;
-    max-width: 72rem;
+    max-width: 74rem;
     margin-inline: auto;
     padding-inline: 1.25rem;
   }
@@ -110,11 +116,25 @@
 
   .eyebrow {
     font-family: var(--font-sans);
-    font-size: 0.7rem;
+    font-size: 0.6875rem;
     font-weight: 600;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.19em;
     text-transform: uppercase;
     color: var(--color-clay-700);
+  }
+
+  /* The quiet section rhythm: one vertical measure used by every band. */
+  .band {
+    padding-block: clamp(3.25rem, 5.6vw, 5.5rem);
+  }
+
+  /* Hairlines instead of boxes: the page reads as printed, not as cards. */
+  .hair-t {
+    border-top: 1px solid color-mix(in srgb, var(--color-forest-900) 13%, transparent);
+  }
+
+  .num {
+    font-variant-numeric: lining-nums tabular-nums;
   }
 
   [lang="kn"] .eyebrow {
@@ -132,10 +152,11 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.5rem;
-    padding: 0.85rem 1.35rem;
-    font-size: 0.9rem;
+    gap: 0.55rem;
+    padding: 0.9rem 1.5rem;
+    font-size: 0.875rem;
     font-weight: 600;
+    letter-spacing: 0.01em;
     border-radius: 2px;
     transition:
       background-color 160ms ease,
@@ -168,11 +189,13 @@
   .link-underline {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.5rem;
     font-weight: 600;
+    letter-spacing: 0.005em;
     color: var(--color-forest-800);
-    border-bottom: 1px solid color-mix(in srgb, var(--color-forest-800) 35%, transparent);
-    padding-bottom: 2px;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-forest-800) 28%, transparent);
+    padding-bottom: 3px;
+    transition: border-color 160ms ease, color 160ms ease;
   }
 
   .link-underline:hover {
