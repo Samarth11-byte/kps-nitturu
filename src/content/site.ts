@@ -66,7 +66,10 @@ export const config = {
 export const pageFlags = {
   faculty: true,
   notices: false,
+  events: false,
   gallery: false,
+  /** Off until the school's login service is connected. See docs/admin-backend.md. */
+  admin: false,
 };
 
 /* ── SSLC results. Real data, given by the school. ──────────── */
@@ -107,6 +110,7 @@ export const ui = {
     admissions: { en: "Admissions", kn: "ಪ್ರವೇಶ" },
     faculty: { en: "Faculty", kn: "ಶಿಕ್ಷಕರು" },
     notices: { en: "Notices", kn: "ಸೂಚನೆಗಳು" },
+    events: { en: "Events", kn: "ಕಾರ್ಯಕ್ರಮಗಳು" },
     achievements: { en: "Achievements", kn: "ಸಾಧನೆಗಳು" },
     gallery: { en: "Gallery", kn: "ಚಿತ್ರಗಳು" },
     contact: { en: "Contact", kn: "ಸಂಪರ್ಕ" },
@@ -509,5 +513,75 @@ export const contactPage = {
   visitBody: {
     en: "Come to the office first. The headmistress or a teacher will take you to the class you want to see. Visitors are asked to sign the register at the gate.",
     kn: "ಮೊದಲು ಕಛೇರಿಗೆ ಬನ್ನಿ. ಮುಖ್ಯೋಪಾಧ್ಯಾಯಿನಿಯವರು ಅಥವಾ ಶಿಕ್ಷಕರು ನೀವು ನೋಡಲು ಬಯಸುವ ತರಗತಿಗೆ ಕರೆದೊಯ್ಯುತ್ತಾರೆ. ಸಂದರ್ಶಕರು ಬಾಗಿಲಿನಲ್ಲಿರುವ ದಾಖಲೆ ಪುಸ್ತಕಕ್ಕೆ ಸಹಿ ಹಾಕಬೇಕು.",
+  },
+};
+
+/* ── Events. ────────────────────────────────────────────────── */
+
+export const eventsPage = {
+  title: { en: "Events", kn: "ಕಾರ್ಯಕ್ರಮಗಳು" },
+  intro: {
+    en: "What has happened at the school, added by the teachers as it happens.",
+    kn: "ಶಾಲೆಯಲ್ಲಿ ನಡೆದ ಕಾರ್ಯಕ್ರಮಗಳು, ಶಿಕ್ಷಕರು ಸೇರಿಸಿದಂತೆ.",
+  },
+  empty: { en: "No events yet.", kn: "ಇನ್ನೂ ಕಾರ್ಯಕ್ರಮಗಳಿಲ್ಲ." },
+  addedBy: { en: "Added by the school", kn: "ಶಾಲೆಯಿಂದ ಸೇರಿಸಲಾಗಿದೆ" },
+};
+
+/* ── Faculty sign-in and the event form. ────────────────────── */
+
+export const adminPage = {
+  title: { en: "Faculty sign in", kn: "ಶಿಕ್ಷಕರ ಪ್ರವೇಶ" },
+  intro: {
+    en: "Teachers sign in here to add an event to the school's Events page. Accounts are made by the school office.",
+    kn: "ಶಾಲೆಯ ಕಾರ್ಯಕ್ರಮಗಳ ಪುಟಕ್ಕೆ ಕಾರ್ಯಕ್ರಮ ಸೇರಿಸಲು ಶಿಕ್ಷಕರು ಇಲ್ಲಿ ಪ್ರವೇಶಿಸಿ. ಖಾತೆಗಳನ್ನು ಶಾಲಾ ಕಛೇರಿ ತೆರೆಯುತ್ತದೆ.",
+  },
+  emailLabel: { en: "Email", kn: "ಇಮೇಲ್" },
+  passwordLabel: { en: "Password", kn: "ಗುಪ್ತಪದ" },
+  signIn: { en: "Sign in", kn: "ಪ್ರವೇಶಿಸಿ" },
+  signingIn: { en: "Signing in…", kn: "ಪ್ರವೇಶಿಸಲಾಗುತ್ತಿದೆ…" },
+  signOut: { en: "Sign out", kn: "ಹೊರಬನ್ನಿ" },
+  signedInAs: { en: "Signed in as", kn: "ಪ್ರವೇಶಿಸಿರುವವರು" },
+  forgot: {
+    en: "Forgotten your password? Ask the school office to set a new one.",
+    kn: "ಗುಪ್ತಪದ ಮರೆತಿರಾ? ಹೊಸದನ್ನು ಹಾಕಲು ಶಾಲಾ ಕಛೇರಿಗೆ ಹೇಳಿ.",
+  },
+  newEventTitle: { en: "Add an event", kn: "ಕಾರ್ಯಕ್ರಮ ಸೇರಿಸಿ" },
+  nameLabel: { en: "Event name", kn: "ಕಾರ್ಯಕ್ರಮದ ಹೆಸರು" },
+  nameHint: {
+    en: "Write it in Kannada or in English. The page shows it exactly as you write it.",
+    kn: "ಕನ್ನಡ ಅಥವಾ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಬರೆಯಿರಿ. ನೀವು ಬರೆದಂತೆಯೇ ಪುಟದಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.",
+  },
+  dateLabel: { en: "Date", kn: "ದಿನಾಂಕ" },
+  photoLabel: { en: "Photo", kn: "ಭಾವಚಿತ್ರ" },
+  photoHint: {
+    en: "One photo, JPG or PNG, up to 8 MB. It is shrunk before it goes up.",
+    kn: "ಒಂದು ಭಾವಚಿತ್ರ, JPG ಅಥವಾ PNG, 8 MB ವರೆಗೆ. ಮೇಲೆ ಹೋಗುವ ಮೊದಲು ಗಾತ್ರ ಕಡಿಮೆ ಮಾಡಲಾಗುತ್ತದೆ.",
+  },
+  choosePhoto: { en: "Choose a photo", kn: "ಭಾವಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ" },
+  publish: { en: "Publish", kn: "ಪ್ರಕಟಿಸಿ" },
+  publishing: { en: "Publishing…", kn: "ಪ್ರಕಟಿಸಲಾಗುತ್ತಿದೆ…" },
+  published: { en: "Added to the Events page.", kn: "ಕಾರ್ಯಕ್ರಮಗಳ ಪುಟಕ್ಕೆ ಸೇರಿಸಲಾಗಿದೆ." },
+  onSiteTitle: { en: "Events on the site", kn: "ಸೈಟ್‌ನಲ್ಲಿರುವ ಕಾರ್ಯಕ್ರಮಗಳು" },
+  remove: { en: "Remove", kn: "ತೆಗೆದುಹಾಕಿ" },
+  notConnected: {
+    en: "The school's login service is not connected yet, so this page cannot sign anyone in.",
+    kn: "ಶಾಲೆಯ ಪ್ರವೇಶ ಸೇವೆ ಇನ್ನೂ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ, ಆದ್ದರಿಂದ ಈ ಪುಟ ಯಾರನ್ನೂ ಪ್ರವೇಶಿಸಲು ಬಿಡುವುದಿಲ್ಲ.",
+  },
+  errEmail: { en: "Enter your email address.", kn: "ನಿಮ್ಮ ಇಮೇಲ್ ಬರೆಯಿರಿ." },
+  errPassword: { en: "Enter your password.", kn: "ನಿಮ್ಮ ಗುಪ್ತಪದ ಬರೆಯಿರಿ." },
+  errWrong: {
+    en: "That email and password do not match an account. Check both and try again.",
+    kn: "ಆ ಇಮೇಲ್ ಮತ್ತು ಗುಪ್ತಪದ ಯಾವುದೇ ಖಾತೆಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ. ಎರಡನ್ನೂ ಪರಿಶೀಲಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+  },
+  errName: { en: "Write the event name.", kn: "ಕಾರ್ಯಕ್ರಮದ ಹೆಸರು ಬರೆಯಿರಿ." },
+  errDate: { en: "Pick the date.", kn: "ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ." },
+  errPhoto: { en: "Choose a photo.", kn: "ಭಾವಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ." },
+  errPhotoType: { en: "That file is not a JPG or PNG photo.", kn: "ಆ ಕಡತ JPG ಅಥವಾ PNG ಭಾವಚಿತ್ರವಲ್ಲ." },
+  errPhotoSize: { en: "That photo is over 8 MB. Choose a smaller one.", kn: "ಆ ಭಾವಚಿತ್ರ 8 MB ಗಿಂತ ದೊಡ್ಡದು. ಚಿಕ್ಕದನ್ನು ಆಯ್ಕೆಮಾಡಿ." },
+  errGeneric: { en: "That did not go through. Try again.", kn: "ಅದು ಆಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ." },
+  demoBanner: {
+    en: "Demo build. Nothing here is saved to the school's site.",
+    kn: "ಪ್ರದರ್ಶನ ಆವೃತ್ತಿ. ಇಲ್ಲಿನ ಯಾವುದೂ ಶಾಲೆಯ ಸೈಟ್‌ಗೆ ಉಳಿಯುವುದಿಲ್ಲ.",
   },
 };

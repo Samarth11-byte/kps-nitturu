@@ -11,6 +11,7 @@ const allItems = [
   { to: "/admissions", key: "admissions", on: true },
   { to: "/faculty", key: "faculty", on: pageFlags.faculty },
   { to: "/notices", key: "notices", on: pageFlags.notices },
+  { to: "/events", key: "events", on: pageFlags.events },
   { to: "/achievements", key: "achievements", on: true },
   { to: "/gallery", key: "gallery", on: pageFlags.gallery },
   { to: "/contact", key: "contact", on: true },

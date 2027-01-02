@@ -9,6 +9,8 @@ import Faculty from "./pages/Faculty";
 import Gallery from "./pages/Gallery";
 import Home from "./pages/Home";
 import Notices from "./pages/Notices";
+import Events from "./pages/Events";
+import Admin from "./pages/Admin";
 import NotFound from "./pages/NotFound";
 
 /**
@@ -25,8 +27,10 @@ export default function App() {
         <Route path="admissions" element={<Admissions />} />
         {pageFlags.faculty && <Route path="faculty" element={<Faculty />} />}
         {pageFlags.notices && <Route path="notices" element={<Notices />} />}
+        {pageFlags.events && <Route path="events" element={<Events />} />}
         <Route path="achievements" element={<Achievements />} />
         {pageFlags.gallery && <Route path="gallery" element={<Gallery />} />}
+        {pageFlags.admin && <Route path="admin" element={<Admin />} />}
         <Route path="contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Route>
