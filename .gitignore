@@ -3,3 +3,6 @@ dist
 .vercel
 *.log
 .DS_Store
+
+# screenshots from test/run-e2e.sh
+test/shots/

@@ -115,3 +115,22 @@ not the key. The service role key must never appear in this repo or the build.
 The demo backend (`VITE_ADMIN_DEMO=1`) is for trying the flow in a browser. It
 stores events in localStorage, never leaves the device, and is not part of a
 normal build.
+
+## Checking the wiring before the project exists
+
+`test/` carries a stand-in for Supabase and a browser test that drives the whole
+flow against it, so the code can be proven before there is a project to point at:
+
+    npm ci
+    bash test/run-e2e.sh
+
+It builds the site with the two values pointed at `127.0.0.1`, turns the two page
+flags on for the length of the run and puts them back afterwards, then signs in,
+publishes two events with photos, checks the photos load on the Events page,
+refuses a delete by a teacher who did not create the event, deletes both events,
+and checks the photos go with them. Screenshots land in `test/shots/`.
+
+The stub speaks only the parts of the Supabase API this site uses, with the
+policies above simulated. Nothing in `test/` ever talks to the real project, and
+none of it is part of a build.
+

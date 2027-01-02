@@ -215,6 +215,7 @@ export default function Admin() {
                   <input
                     id="event-name"
                     className={field}
+                    maxLength={120}
                     value={name}
                     onChange={(event) => setName(event.target.value)}
                   />
